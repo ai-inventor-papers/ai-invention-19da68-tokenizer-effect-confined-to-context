@@ -1,0 +1,23 @@
+corpus,contrast,token_mean,token_ci95_lo,token_ci95_hi,token_p_holm,token_verdict,token_n,type_mean,type_ci95_lo,type_ci95_hi,type_p_holm,type_verdict,type_n,status
+wikitext,G_H_order2_20k,0.00333435,-0.0191355,0.0258042,1,undecided,5,0.00545071,-0.0126791,0.0235806,1,equivalent,5,from stored results
+wikitext,G_H_order2_50k,-0.00566169,-0.0282372,0.0169138,1,undecided,5,0.000242586,-0.00470265,0.00518782,1,equivalent,5,from stored results
+wikitext,G_H_order3_200k,0.0719212,0.0350604,0.108782,0.0393899,unigram tokenizer better,5,0.0381021,0.011576,0.0646283,0.0977456,undecided,5,from stored results
+wikitext,G_H_best_20k,0.0473763,0.00174833,0.0930042,0.269311,undecided,5,0.124361,0.0860834,0.162638,0.00669185,unigram tokenizer better,5,from stored results
+wikitext,G_H_best_50k,-0.0452458,-0.101198,0.0107059,0.440566,undecided,5,0.0879872,0.0618623,0.114112,0.0065549,unigram tokenizer better,5,from stored results
+wikitext,G_H_best_200k,-0.00956427,-0.0510916,0.0319631,1,undecided,5,0.0137865,-0.0212018,0.0487749,1,undecided,5,from stored results
+wikitext,I_order2_20k,0.00400457,-0.0324126,0.0404218,1,undecided,5,0.00243682,-0.0112661,0.0161398,1,equivalent,5,from stored results
+wikitext,I_order2_50k,-0.129757,-0.18361,-0.0759043,0.0233706,BPE better,5,0.0123001,-0.0092867,0.0338868,0.94405,undecided,5,from stored results
+wikitext,I_order3_200k,0.0959254,0.0557531,0.136098,0.0233706,unigram tokenizer better,5,0.046363,0.0207949,0.071931,0.0511694,undecided,5,from stored results
+gutenberg,G_H_order2_20k,0.00807622,-0.0241995,0.0403519,1,undecided,5,-0.00326438,-0.025575,0.0190462,1,undecided,5,from stored results
+gutenberg,G_H_order2_50k,0.00538557,-0.0198881,0.0306593,1,undecided,5,0.0414729,0.0181209,0.0648249,0.0629407,undecided,5,from stored results
+gutenberg,G_H_order3_200k,,,,,not evaluable,0,,,,,not evaluable,0,from stored results
+gutenberg,G_H_best_20k,0.0138687,-0.0162708,0.0440083,1,undecided,5,0.105619,0.0877045,0.123534,0.000733805,unigram tokenizer better,5,from stored results
+gutenberg,G_H_best_50k,0.0333104,0.00771035,0.0589104,0.157522,undecided,5,0.0486446,0.00955555,0.0877337,0.155592,undecided,5,from stored results
+gutenberg,G_H_best_200k,0.0597479,0.036397,0.0830988,0.0186666,unigram tokenizer better,5,0.00474047,-0.0271018,0.0365828,1,undecided,5,from stored results
+gutenberg,I_order2_20k,-0.00524014,-0.0502894,0.0398092,1,undecided,5,0.0117597,-0.0118028,0.0353222,1,undecided,5,from stored results
+gutenberg,I_order2_50k,-0.0848751,-0.122624,-0.0471267,0.0268468,BPE better,5,0.0536553,0.0161216,0.0911889,0.115868,undecided,5,from stored results
+gutenberg,I_order3_200k,,,,,not evaluable,0,,,,,not evaluable,0,from stored results
+# source: experiment_2/results/contrasts.csv
+# columns: variant=primary (token_*) and variant=type_weighted (type_*): mean, ci95_lo, ci95_hi, p_holm, verdict, n
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: Type weighting changes training and discount-tuning counts only; the target stays token counts.

@@ -1,0 +1,29 @@
+status,condition,n,rows_on_bound,rows
+diagnostic,bpe_longest,1,5,85
+diagnostic,bpe_longest,2,73,85
+diagnostic,bpe_longest,3,36,85
+diagnostic,bpe_native,1,12,85
+diagnostic,bpe_native,2,75,85
+diagnostic,bpe_native,3,32,85
+diagnostic,bpe_viterbi,1,1,85
+diagnostic,bpe_viterbi,2,73,85
+diagnostic,bpe_viterbi,3,39,85
+diagnostic,char,1,0,10
+diagnostic,char,2,2,10
+diagnostic,char,3,6,10
+diagnostic,char,4,7,10
+diagnostic,char,5,8,10
+diagnostic,char,6,6,10
+diagnostic,char,7,7,10
+diagnostic,unigram_longest,1,6,85
+diagnostic,unigram_longest,2,82,85
+diagnostic,unigram_longest,3,57,85
+diagnostic,unigram_native,1,0,85
+diagnostic,unigram_native,2,78,85
+diagnostic,unigram_native,3,63,85
+diagnostic,unigram_viterbi,1,0,85
+diagnostic,unigram_viterbi,2,82,85
+diagnostic,unigram_viterbi,3,62,85
+# source: experiment_3/results/grid.csv
+# columns: status, condition, n, rows_on_bound, rows
+# note: Kneser-Ney rows of type grid

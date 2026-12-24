@@ -1,0 +1,568 @@
+{
+ "task": 3,
+ "slug": "scoring_and_lost_mass",
+ "values": [
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "reached primary cells",
+   "quantity": "cells with G_all mean inside 95% interval of G",
+   "value": "4 of 5",
+   "expected": "4 of 5",
+   "report": "0 of 3 WikiText, 0 of 2 Gutenberg",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean, ci95_lo, ci95_hi",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "reached primary cells",
+   "quantity": "cells with 90% interval of G_all inside +/-0.02",
+   "value": "0 of 5",
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "ci90_lo, ci90_hi",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "reached primary cells",
+   "quantity": "cells with G_all mean inside 95% interval of G",
+   "value": "2 of 3",
+   "expected": null,
+   "report": "0 of 3 WikiText, 0 of 2 Gutenberg",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean, ci95_lo, ci95_hi",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "reached primary cells",
+   "quantity": "cells with 90% interval of G_all inside +/-0.02",
+   "value": "0 of 3",
+   "expected": "0 of 3",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "ci90_lo, ci90_hi",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "reached primary cells",
+   "quantity": "cells with G_all mean inside 95% interval of G",
+   "value": "2 of 2",
+   "expected": null,
+   "report": "0 of 3 WikiText, 0 of 2 Gutenberg",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean, ci95_lo, ci95_hi",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "reached primary cells",
+   "quantity": "cells with 90% interval of G_all inside +/-0.02",
+   "value": "0 of 2",
+   "expected": "0 of 2",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "ci90_lo, ci90_hi",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "reached primary cells",
+   "quantity": "max |G - G_all|",
+   "value": 0.0341679485413951,
+   "expected": "0.034",
+   "report": "at most 0.034",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.00016794854139509652,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "reached primary cells",
+   "quantity": "min |G - G_all|",
+   "value": 0.002458128610915697,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "every cell (equal V and matched size)",
+   "quantity": "max |G - G_all|",
+   "value": 0.18444804775701512,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 20000",
+   "quantity": "unigram lost bits",
+   "value": 0.037222407277449895,
+   "expected": "0.0372",
+   "report": "0.037",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": 2.2407277449898455e-05,
+   "tol": 5e-05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 20000",
+   "quantity": "BPE lost bits",
+   "value": 0.00041238019506228,
+   "expected": "0.0004",
+   "report": "0.037",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": 1.2380195062279954e-05,
+   "tol": 5e-05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 20000",
+   "quantity": "unigram minus BPE lost bits",
+   "value": 0.03681002708238762,
+   "expected": null,
+   "report": "0.037",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 20000",
+   "quantity": "which quantity the quoted number rounds from",
+   "value": "either",
+   "expected": null,
+   "report": "0.037",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 50000",
+   "quantity": "unigram lost bits",
+   "value": 0.030533531917795603,
+   "expected": "0.0305",
+   "report": "0.029",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": 3.3531917795603244e-05,
+   "tol": 5e-05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 50000",
+   "quantity": "BPE lost bits",
+   "value": 0.0012205553060182,
+   "expected": "0.0012",
+   "report": "0.029",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": 2.0555306018200156e-05,
+   "tol": 5e-05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 50000",
+   "quantity": "unigram minus BPE lost bits",
+   "value": 0.029312976611777404,
+   "expected": null,
+   "report": "0.029",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 50000",
+   "quantity": "which quantity the quoted number rounds from",
+   "value": "unigram minus BPE only",
+   "expected": null,
+   "report": "0.029",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 3 / 200000",
+   "quantity": "unigram lost bits",
+   "value": 0.00393042542245992,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 3 / 200000",
+   "quantity": "BPE lost bits",
+   "value": 0.00110841856290256,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 3 / 200000",
+   "quantity": "unigram minus BPE lost bits",
+   "value": 0.00282200685955736,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 20000",
+   "quantity": "unigram lost bits",
+   "value": 0.02293553115968946,
+   "expected": "0.0229",
+   "report": "0.023",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": 3.553115968946141e-05,
+   "tol": 5e-05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 20000",
+   "quantity": "BPE lost bits",
+   "value": 0.0003700067769559,
+   "expected": "0.0004",
+   "report": "0.023",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": 2.999322304410003e-05,
+   "tol": 5e-05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 20000",
+   "quantity": "unigram minus BPE lost bits",
+   "value": 0.02256552438273356,
+   "expected": null,
+   "report": "0.023",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 20000",
+   "quantity": "which quantity the quoted number rounds from",
+   "value": "either",
+   "expected": null,
+   "report": "0.023",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 50000",
+   "quantity": "unigram lost bits",
+   "value": 0.014352101630506658,
+   "expected": "0.0144",
+   "report": "0.013",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": 4.7898369493341517e-05,
+   "tol": 5e-05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 50000",
+   "quantity": "BPE lost bits",
+   "value": 0.00125883938164988,
+   "expected": "0.0013",
+   "report": "0.013",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": 4.116061835011996e-05,
+   "tol": 5e-05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 50000",
+   "quantity": "unigram minus BPE lost bits",
+   "value": 0.01309326224885678,
+   "expected": null,
+   "report": "0.013",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 50000",
+   "quantity": "which quantity the quoted number rounds from",
+   "value": "unigram minus BPE only",
+   "expected": null,
+   "report": "0.013",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 20000",
+   "quantity": "P2 order-2 range 0.02-0.04",
+   "value": "held",
+   "expected": "held",
+   "report": "not reported",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "order 2 / 50000",
+   "quantity": "P2 order-2 range 0.02-0.04",
+   "value": "held",
+   "expected": "held",
+   "report": "not reported",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 50000",
+   "quantity": "P2 order-2 range 0.02-0.04",
+   "value": "failed",
+   "expected": "failed",
+   "report": "not reported",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 20000",
+   "quantity": "P2 order-2 range 0.02-0.04",
+   "value": "held",
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/matched_size.csv",
+   "columns": "neglog2C",
+   "reproduced": null,
+   "abs_diff": null
+  }
+ ],
+ "sentences": [
+  {
+   "key": "marginal_max_change",
+   "section": 4,
+   "report_sentence": "Scoring with marginal likelihood ... changes the gap by at most 0.034 bits.",
+   "status": "confirmed",
+   "level": "value",
+   "facts": [
+    "Over the 5 reached primary cells |G - G_all| ranges from 0.0025 to 0.0342 bits.",
+    "The bound applies to the reached primary matched-size cells only; over all equal-vocabulary and matched-size cells of the file the largest |G - G_all| is 0.184 bits (at ('wikitext', 'equal_V', np.int64(1), np.int64(1200))).",
+    "wikitext order 2 / 20000: G -0.0647 [-0.1401, +0.0107]; G_all -0.0305, 90% interval [-0.0878, +0.0267]; |G - G_all| 0.0342; G_all mean inside 95% interval of G: yes (distance to nearest end +0.04125).",
+    "wikitext order 2 / 50000: G +0.1628 [+0.1359, +0.1898]; G_all +0.1904, 90% interval [+0.1688, +0.2120]; |G - G_all| 0.0276; G_all mean inside 95% interval of G: no (distance to nearest end -0.00059).",
+    "wikitext order 3 / 200000: G -0.0341 [-0.0394, -0.0287]; G_all -0.0316, 90% interval [-0.0365, -0.0267]; |G - G_all| 0.0025; G_all mean inside 95% interval of G: yes (distance to nearest end +0.00292).",
+    "gutenberg order 2 / 20000: G -0.0229 [-0.0860, +0.0402]; G_all -0.0038, 90% interval [-0.0511, +0.0435]; |G - G_all| 0.0191; G_all mean inside 95% interval of G: yes (distance to nearest end +0.04399).",
+    "gutenberg order 2 / 50000: G +0.1753 [+0.1565, +0.1942]; G_all +0.1856, 90% interval [+0.1725, +0.1987]; |G - G_all| 0.0103; G_all mean inside 95% interval of G: yes (distance to nearest end +0.00856).",
+    "gutenberg order 3 / 200000 is not reached."
+   ],
+   "tables": [
+    "tables/t3a_marginal_scoring.csv"
+   ],
+   "sources": [
+    "experiment_3/results/decomposition.csv",
+    "experiment_3/src/analyze.py",
+    "experiment_3/results/predictions_frozen.md"
+   ]
+  },
+  {
+   "key": "marginal_rival_cells",
+   "section": 4,
+   "report_sentence": "The alternative explanation that the gap comes only from scoring one segmentation per word is not supported: in 0 of 3 primary WikiText cells and 0 of 2 primary Gutenberg cells does the marginal-scoring gap fall inside the matched-size confidence interval.",
+   "status": "wrong",
+   "level": "finding",
+   "facts": [
+    "Frozen rival test, verbatim: \"If G\\_all has its 90% CI inside +-0.02 at all three primary budgets on both corpora (and order 2-3 equal-V cells agree), the gap is an artifact of scoring one segmentation per word.\"",
+    "The implemented test (src/analyze.py:609; src/analyze.py:610) asks whether the 90% interval of G_all lies inside +/-0.02, not whether G_all lies inside the interval of G.",
+    "Test actually run: passed in 0 of 3 WikiText cells and 0 of 2 reached Gutenberg cells, so the rival (artifact of one-segmentation scoring) is not supported.",
+    "Test described by the report sentence (G_all mean inside the 95% interval of G): true in 4 of 5 reached cells (WikiText 2 of 3, Gutenberg 2 of 2), so the sentence as worded is false.",
+    "wikitext order 2 / 20000: G -0.0647 [-0.1401, +0.0107]; G_all -0.0305, 90% interval [-0.0878, +0.0267]; |G - G_all| 0.0342; G_all mean inside 95% interval of G: yes (distance to nearest end +0.04125).",
+    "wikitext order 2 / 50000: G +0.1628 [+0.1359, +0.1898]; G_all +0.1904, 90% interval [+0.1688, +0.2120]; |G - G_all| 0.0276; G_all mean inside 95% interval of G: no (distance to nearest end -0.00059).",
+    "wikitext order 3 / 200000: G -0.0341 [-0.0394, -0.0287]; G_all -0.0316, 90% interval [-0.0365, -0.0267]; |G - G_all| 0.0025; G_all mean inside 95% interval of G: yes (distance to nearest end +0.00292).",
+    "gutenberg order 2 / 20000: G -0.0229 [-0.0860, +0.0402]; G_all -0.0038, 90% interval [-0.0511, +0.0435]; |G - G_all| 0.0191; G_all mean inside 95% interval of G: yes (distance to nearest end +0.04399).",
+    "gutenberg order 2 / 50000: G +0.1753 [+0.1565, +0.1942]; G_all +0.1856, 90% interval [+0.1725, +0.1987]; |G - G_all| 0.0103; G_all mean inside 95% interval of G: yes (distance to nearest end +0.00856)."
+   ],
+   "tables": [
+    "tables/t3a_marginal_scoring.csv"
+   ],
+   "sources": [
+    "experiment_3/results/decomposition.csv",
+    "experiment_3/src/analyze.py",
+    "experiment_3/results/predictions_frozen.md"
+   ]
+  },
+  {
+   "key": "lost_mass_wikitext",
+   "section": 4,
+   "report_sentence": "On WikiText the unigram tokenizer loses 0.037 bits at 20,000 and 0.029 bits at 50,000 stored n-grams, while BPE loses less.",
+   "status": "partly wrong",
+   "level": "value",
+   "facts": [
+    "wikitext order 2 / 20000: BPE loses 0.0004 bits, unigram loses 0.0372 bits, unigram minus BPE 0.0368 [0.0342, 0.0394] (n=5).",
+    "wikitext order 2 / 50000: BPE loses 0.0012 bits, unigram loses 0.0305 bits, unigram minus BPE 0.0293 [0.0279, 0.0308] (n=5).",
+    "wikitext order 3 / 200000: BPE loses 0.0011 bits, unigram loses 0.0039 bits, unigram minus BPE 0.0028 [0.0024, 0.0032] (n=5).",
+    "gutenberg order 2 / 20000: BPE loses 0.0004 bits, unigram loses 0.0229 bits, unigram minus BPE 0.0226 [0.0204, 0.0247] (n=5).",
+    "gutenberg order 2 / 50000: BPE loses 0.0013 bits, unigram loses 0.0144 bits, unigram minus BPE 0.0131 [0.0116, 0.0146] (n=5).",
+    "Which quantity each quoted number rounds from: wikitext 20000 (0.037): either; wikitext 50000 (0.029): unigram minus BPE only; gutenberg 20000 (0.023): either; gutenberg 50000 (0.013): unigram minus BPE only.",
+    "So the report's four numbers are the unigram-minus-BPE differences in lost mass (the only reading that fits all four), not the unigram tokenizer's own loss; the unigram loss itself is larger by BPE's loss.",
+    "Frozen prediction P2, verbatim: \"At the three primary budgets (-log2 C\\_uni) - (-log2 C\\_BPE) > 0, and within 0.02-0.04 bits at order 2; where the unigram tokenizer is nevertheless better, CE\\_canonical widens its lead. (Partly seen in the pilot at V = 1000: C about 0.999 vs 0.980.)\"",
+    "P2 order-2 range (difference 0.02-0.04): wikitext 20000: held; wikitext 50000: held; gutenberg 20000: held; gutenberg 50000: failed."
+   ],
+   "tables": [
+    "tables/t3b_lost_mass.csv"
+   ],
+   "sources": [
+    "experiment_3/results/matched_size.csv",
+    "experiment_3/results/predictions_frozen.md"
+   ]
+  },
+  {
+   "key": "lost_mass_gutenberg",
+   "section": 4,
+   "report_sentence": "On Gutenberg the difference is smaller: the unigram tokenizer loses 0.023 and 0.013 bits.",
+   "status": "partly wrong",
+   "level": "value",
+   "facts": [
+    "wikitext order 2 / 20000: BPE loses 0.0004 bits, unigram loses 0.0372 bits, unigram minus BPE 0.0368 [0.0342, 0.0394] (n=5).",
+    "wikitext order 2 / 50000: BPE loses 0.0012 bits, unigram loses 0.0305 bits, unigram minus BPE 0.0293 [0.0279, 0.0308] (n=5).",
+    "wikitext order 3 / 200000: BPE loses 0.0011 bits, unigram loses 0.0039 bits, unigram minus BPE 0.0028 [0.0024, 0.0032] (n=5).",
+    "gutenberg order 2 / 20000: BPE loses 0.0004 bits, unigram loses 0.0229 bits, unigram minus BPE 0.0226 [0.0204, 0.0247] (n=5).",
+    "gutenberg order 2 / 50000: BPE loses 0.0013 bits, unigram loses 0.0144 bits, unigram minus BPE 0.0131 [0.0116, 0.0146] (n=5).",
+    "Which quantity each quoted number rounds from: wikitext 20000 (0.037): either; wikitext 50000 (0.029): unigram minus BPE only; gutenberg 20000 (0.023): either; gutenberg 50000 (0.013): unigram minus BPE only.",
+    "So the report's four numbers are the unigram-minus-BPE differences in lost mass (the only reading that fits all four), not the unigram tokenizer's own loss; the unigram loss itself is larger by BPE's loss.",
+    "Frozen prediction P2, verbatim: \"At the three primary budgets (-log2 C\\_uni) - (-log2 C\\_BPE) > 0, and within 0.02-0.04 bits at order 2; where the unigram tokenizer is nevertheless better, CE\\_canonical widens its lead. (Partly seen in the pilot at V = 1000: C about 0.999 vs 0.980.)\"",
+    "P2 order-2 range (difference 0.02-0.04): wikitext 20000: held; wikitext 50000: held; gutenberg 20000: held; gutenberg 50000: failed."
+   ],
+   "tables": [
+    "tables/t3b_lost_mass.csv"
+   ],
+   "sources": [
+    "experiment_3/results/matched_size.csv",
+    "experiment_3/results/predictions_frozen.md"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "table": "tables/t3a_marginal_scoring.csv",
+   "sources": [
+    "experiment_3/results/decomposition.csv"
+   ],
+   "columns": "comparison=matched_size, smoothing=kn, quantity G and G_all: mean, ci95, ci90, k, replicates"
+  },
+  {
+   "table": "tables/t3b_lost_mass.csv",
+   "sources": [
+    "experiment_3/results/matched_size.csv"
+   ],
+   "columns": "smoothing=kn, status=reached, condition bpe_native/unigram_native: neglog2C"
+  }
+ ],
+ "disagreements": [],
+ "missing": [],
+ "metrics": {},
+ "extra": {
+  "rival_test": [
+   "src/analyze.py:609: def inside(r):",
+   "src/analyze.py:610: return r[\"ci90_lo\"] is not None and r[\"ci90_lo\"] >= -MARGIN and r[\"ci90_hi\"] <= MARGIN",
+   "src/analyze.py:41: MARGIN = 0.02",
+   "results/predictions_frozen.md:11: - **Rival:** If G\\_all has its 90% CI inside +-0.02 at all three primary budgets on both corpora (and order 2-3 equal-V cells agree), the gap is an artifact of scoring one segmentation per word."
+  ]
+ },
+ "max_recompute_diff": 2.498001805406602e-16,
+ "inputs": {
+  "experiment_3/results/decomposition.csv": "fa2e6f25185af9f58a9afc4b5cee354c8cf8cf9b3904e6b5156aac07fb7985b5",
+  "experiment_3/src/analyze.py": "465349a68e699ebd21c3e2f544cb76dd4cd0920d17e4a3424402f4dcea6c9537",
+  "experiment_3/results/predictions_frozen.md": "267c29e6f5b3ef5aee55ad4033d77a6887001e5fbc2848abbfe06bc7d3c6bd27",
+  "experiment_3/results/matched_size.csv": "2157af1ccad1cf30a9f47360d0560df55d254971bc0e8587927a6014ba4dabf2"
+ }
+}

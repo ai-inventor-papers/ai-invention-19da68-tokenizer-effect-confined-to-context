@@ -1,0 +1,11 @@
+experiment,corpus,revision,record,kind,status
+experiment_1,wikitext,b08601e04326c79dfdd32d625aee71d232d685c3,config.py,pinned in code,from stored records
+experiment_1,gutenberg,28973b04f28fd7be4a6186a042bc26159d4366ca,config.py,pinned in code,from stored records
+experiment_2,wikitext,b08601e04326c79dfdd32d625aee71d232d685c3,prep_data.py,pinned in code,from stored records
+experiment_2,gutenberg,28973b04f28fd7be4a6186a042bc26159d4366ca,prep_data.py,pinned in code,from stored records
+experiment_1,wikitext,b08601e04326c79dfdd32d625aee71d232d685c3,results/data_manifest.json,recorded at download,from stored records
+experiment_1,gutenberg,28973b04f28fd7be4a6186a042bc26159d4366ca,results/data_manifest.json,recorded at download,from stored records
+experiment_3,wikitext,b08601e04326c79dfdd32d625aee71d232d685c3,logs/download.log,recorded at download (not pinned in src/prepare_data.py),from stored records
+experiment_3,gutenberg,28973b04f28fd7be4a6186a042bc26159d4366ca,logs/download.log,recorded at download (not pinned in src/prepare_data.py),from stored records
+# source: experiment_1/config.py; experiment_1/results/data_manifest.json; experiment_2/prep_data.py; experiment_3/logs/download.log
+# columns: revision constants, corpora.*.source.snapshot, snapshot paths in the download log

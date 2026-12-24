@@ -1,0 +1,16 @@
+corpus,contrast,status,mean_gap_bits,ci95_low,ci95_high,bootstrap95_low,bootstrap95_high,n_replicates,verdict
+wikitext,fixed_n2_B20000,pre-registered contrast; bootstrap descriptive,-0.0868312,-0.142322,-0.0313401,-0.0927985,-0.0812908,5,BPE better
+wikitext,fixed_n2_B50000,pre-registered contrast; bootstrap descriptive,0.144902,0.115604,0.1742,0.137309,0.152502,5,unigram tokenizer better
+wikitext,fixed_n3_B200000,pre-registered contrast; bootstrap descriptive,-0.0367938,-0.0468659,-0.0267217,-0.0414233,-0.0318543,5,BPE better
+wikitext,best_B20000,pre-registered contrast; bootstrap descriptive,-0.638661,-0.686944,-0.590378,-0.651758,-0.624976,5,BPE better
+wikitext,best_B50000,pre-registered contrast; bootstrap descriptive,-1.01243,-1.05453,-0.970332,-1.02736,-0.997152,5,BPE better
+wikitext,best_B200000,pre-registered contrast; bootstrap descriptive,0.0263426,0.0215531,0.0311321,0.0226546,0.0301784,5,unigram tokenizer better
+gutenberg,fixed_n2_B20000,pre-registered contrast; bootstrap descriptive,-0.017784,-0.0987615,0.0631935,-0.0236506,-0.0126708,5,undecided
+gutenberg,fixed_n2_B50000,pre-registered contrast; bootstrap descriptive,0.174221,0.157937,0.190504,0.167663,0.180874,5,unigram tokenizer better
+gutenberg,fixed_n3_B200000,pre-registered contrast; bootstrap descriptive,,,,,,0,incomplete
+gutenberg,best_B20000,pre-registered contrast; bootstrap descriptive,-0.668622,-0.719797,-0.617447,-0.679715,-0.657245,5,BPE better
+gutenberg,best_B50000,pre-registered contrast; bootstrap descriptive,-0.450843,-0.479593,-0.422093,-0.468189,-0.431135,5,BPE better
+gutenberg,best_B200000,pre-registered contrast; bootstrap descriptive,-0.00658768,-0.00917864,-0.00399672,-0.00840831,-0.00472327,5,equivalent (significant sign: BPE lower CE)
+# source: experiment_1/results/primary_contrasts.csv
+# columns: corpus, contrast, status, mean_gap_bits, ci95_low, ci95_high, bootstrap95_low, bootstrap95_high, n_replicates, verdict
+# note: ci95 = t interval over 5 replicates; bootstrap95 = paired test-document bootstrap

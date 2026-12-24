@@ -1,0 +1,12 @@
+corpus,ngram_order,mean_gap_bits,ci95_lo,ci95_hi,n_replicates,direction_in_vi,interval_excludes_zero,status
+wikitext,1,0.259635,0.236492,0.282778,5,not covered,True,from stored results
+wikitext,2,0.00611913,-0.0266395,0.0388778,5,unigram better (positive),False,from stored results
+wikitext,3,0.000176151,-0.0548624,0.0552147,5,unigram better (positive),False,from stored results
+wikitext,4,0.00255506,-0.0345424,0.0396525,5,unigram better (positive),False,from stored results
+gutenberg,1,0.443311,0.380431,0.506191,5,not covered,True,from stored results
+gutenberg,2,-0.161339,-0.199571,-0.123106,5,unigram better (positive),True,from stored results
+gutenberg,3,-0.101278,-0.179657,-0.022899,5,unigram better (positive),True,from stored results
+gutenberg,4,-0.0192001,-0.0601979,0.0217977,5,unigram better (positive),False,from stored results
+# source: experiment_1/results/equal_V_gap.csv; experiment_1/results/units/{corpus}_r{0-4}_{bpe,unigram}_V100_main.npz
+# columns: mean_gap_bits, sd_gap_bits, n_replicates (smoother=kn, vocab_size=100); ce_test[0]
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled

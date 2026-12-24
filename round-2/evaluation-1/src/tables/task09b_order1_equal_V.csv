@@ -1,0 +1,43 @@
+corpus,vocab_size,added_midpoint,status,mean_gap_bits,ci95_lo,ci95_hi,n_replicates
+wikitext,60,False,secondary,0.143092,0.096246,0.189937,5
+wikitext,100,False,secondary,0.259635,0.236492,0.282778,5
+wikitext,150,False,secondary,0.238549,0.218974,0.258124,5
+wikitext,220,False,secondary,0.353318,0.292073,0.414563,5
+wikitext,269,True,post hoc (added midpoint),0.387418,0.340407,0.434429,5
+wikitext,330,False,secondary,0.376239,0.317947,0.434531,5
+wikitext,500,False,secondary,0.562108,0.505856,0.61836,5
+wikitext,612,True,post hoc (added midpoint),0.593268,0.525792,0.660745,5
+wikitext,750,False,secondary,0.615435,0.524982,0.705887,5
+wikitext,866,True,post hoc (added midpoint),0.630221,0.551885,0.708556,5
+wikitext,1000,False,secondary,0.612855,0.520617,0.705093,5
+wikitext,1225,True,post hoc (added midpoint),0.587859,0.515017,0.660701,5
+wikitext,1500,False,secondary,0.53441,0.468527,0.600293,5
+wikitext,2200,False,secondary,0.466271,0.423133,0.509409,5
+wikitext,3300,False,secondary,0.273776,0.243485,0.304068,5
+wikitext,5000,False,secondary,0.0650142,0.0338955,0.0961328,5
+wikitext,7500,False,secondary,-0.196447,-0.224145,-0.16875,5
+wikitext,11000,False,secondary,-0.426402,-0.465942,-0.386862,5
+wikitext,16000,False,secondary,-0.638661,-0.686944,-0.590378,5
+wikitext,24000,False,secondary,-0.865972,-0.915265,-0.81668,5
+wikitext,32000,False,secondary,-1.01243,-1.05453,-0.970332,5
+gutenberg,60,False,secondary,0.369069,0.294235,0.443902,5
+gutenberg,100,False,secondary,0.443311,0.380431,0.506191,5
+gutenberg,150,False,secondary,0.35046,0.296607,0.404313,5
+gutenberg,220,False,secondary,0.246743,0.213505,0.279981,5
+gutenberg,330,False,secondary,0.240154,0.203896,0.276412,5
+gutenberg,406,True,post hoc (added midpoint),0.212098,0.168431,0.255764,5
+gutenberg,500,False,secondary,0.242541,0.210286,0.274796,5
+gutenberg,750,False,secondary,0.229023,0.187811,0.270235,5
+gutenberg,1000,False,secondary,0.195285,0.146519,0.24405,5
+gutenberg,1500,False,secondary,0.136688,0.105803,0.167574,5
+gutenberg,2200,False,secondary,0.0525003,0.0235674,0.0814333,5
+gutenberg,3300,False,secondary,-0.0483562,-0.084357,-0.0123554,5
+gutenberg,5000,False,secondary,-0.191409,-0.232714,-0.150103,5
+gutenberg,7500,False,secondary,-0.344903,-0.382727,-0.307078,5
+gutenberg,11000,False,secondary,-0.505773,-0.551731,-0.459814,5
+gutenberg,16000,False,secondary,-0.668622,-0.719797,-0.617447,5
+gutenberg,24000,False,secondary,-0.8478,-0.908423,-0.787177,5
+gutenberg,32000,False,secondary,-0.979436,-1.04305,-0.915818,5
+# source: experiment_1/results/equal_V_gap.csv; experiment_1/config.py
+# columns: corpus, vocab_size, added_midpoint, status, mean_gap_bits, ci95_lo, ci95_hi, n_replicates
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled

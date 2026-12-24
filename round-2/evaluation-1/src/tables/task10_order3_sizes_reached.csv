@@ -1,0 +1,13 @@
+status,experiment,variant,tokenizer,max_S,max_V,min_S_at_max_V,max_S_at_max_V
+exploratory,exp1,dsep,bpe,269989,32000,269989,269989
+exploratory,exp1,dsep,unigram,256376,32000,256376,256376
+exploratory,exp1,interp,unigram,200249,19596,200249,200249
+exploratory,exp1,main,bpe,189083,32000,178012,187880
+exploratory,exp1,main,unigram,204521,32000,194549,204521
+exploratory,exp1,ts500k,bpe,73645,16000,64511,71977
+exploratory,exp1,ts500k,unigram,77709,16000,70493,77709
+exploratory,exp3,native,bpe,185258,9000,175969,185258
+exploratory,exp3,native,unigram,189310,9000,179170,189310
+# source: experiment_1/results/units/gutenberg_*.npz; experiment_3/results/grid.csv
+# columns: status, experiment, variant, tokenizer, max_S, max_V, min_S_at_max_V, max_S_at_max_V
+# note: stored n-grams of Gutenberg order-3 models; main = attached end-of-word marker

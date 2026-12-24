@@ -1,0 +1,17 @@
+corpus,points,from_budget,to_budget,sign,n_points,n_points_interval_excludes_zero,first_excluding,last_excluding,status
+wikitext,all points,3162.28,23713.7,negative (BPE better),8,5,3162.28,23713.7,post hoc
+wikitext,all points,31622.8,133352,positive (unigram better),6,6,31622.8,133352,post hoc
+wikitext,points with 5 replicates,3162.28,23713.7,negative (BPE better),8,5,3162.28,23713.7,post hoc
+wikitext,points with 5 replicates,31622.8,133352,positive (unigram better),6,6,31622.8,133352,post hoc
+gutenberg,all points,2371.37,3162.28,positive (unigram better),2,1,2371.37,2371.37,post hoc
+gutenberg,all points,4216.97,4216.97,negative (BPE better),1,0,,,post hoc
+gutenberg,all points,5623.41,7498.94,positive (unigram better),2,0,,,post hoc
+gutenberg,all points,10000,17782.8,negative (BPE better),3,2,10000,13335.2,post hoc
+gutenberg,all points,23713.7,100000,positive (unigram better),6,5,23713.7,74989.4,post hoc
+gutenberg,points with 5 replicates,2371.37,3162.28,positive (unigram better),2,1,2371.37,2371.37,post hoc
+gutenberg,points with 5 replicates,4216.97,4216.97,negative (BPE better),1,0,,,post hoc
+gutenberg,points with 5 replicates,5623.41,7498.94,positive (unigram better),2,0,,,post hoc
+gutenberg,points with 5 replicates,10000,17782.8,negative (BPE better),3,2,10000,13335.2,post hoc
+gutenberg,points with 5 replicates,23713.7,100000,positive (unigram better),6,5,23713.7,74989.4,post hoc
+# source: experiment_1/results/matched_curve.csv
+# columns: runs of equal sign of mean_gap_bits along increasing budget, order 2, smoother=kn

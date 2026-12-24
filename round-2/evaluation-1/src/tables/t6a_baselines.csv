@@ -1,0 +1,9 @@
+corpus,budget,ce_char_largest_order_within_budget,ce_char_interpolated,ce_bpe_best,ce_unigram_best,ce_lookup_table_witten_bell_chars,char_largest_order,lookup_table_actual_size,G,share_char_largest,share_char_largest_stored,share_char_interpolated,share_char_interpolated_stored,status,lookup_beats_both
+wikitext,20000,17.0496,16.2721,12.7094,13.348,12.8057,3,20000,-0.638661,0.147149,0.147149,0.179263,0.179263,from stored results,False
+wikitext,50000,17.0496,14.8881,12.0871,13.0996,11.7557,3,50000,-1.01243,0.204018,0.204018,0.361454,0.361454,from stored results,True
+wikitext,200000,14.1684,12.7299,11.4507,11.4243,11.4768,4,118705,0.0263426,0.00959991,0.00959991,0.0201764,0.0201764,from stored results,False
+gutenberg,20000,14.5236,13.4533,11.247,11.9157,11.1319,3,20000,-0.668622,0.204062,0.204062,0.30306,0.30306,from stored results,True
+gutenberg,50000,14.5236,12.287,10.8008,11.2516,10.5662,3,50000,-0.450843,0.121101,0.121101,0.303342,0.303342,from stored results,True
+gutenberg,200000,10.9864,10.8267,10.4166,10.4232,10.4842,5,79240.2,-0.00658768,0.0115613,0.0115613,0.016062,0.016062,from stored results,False
+# source: experiment_1/results/yardstick.csv
+# columns: smoother=kn: ce_*, char_largest_order, lookup_table_actual_size, tokenizer_gap_as_fraction_*; share = |CE_BPE - CE_unigram| / (CE_char - min(CE_BPE, CE_unigram))

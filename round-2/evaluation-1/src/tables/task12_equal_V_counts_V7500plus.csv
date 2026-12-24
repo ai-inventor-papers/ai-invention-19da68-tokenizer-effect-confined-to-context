@@ -1,0 +1,30 @@
+status,experiment,words,corpus,order,n_cells,G_positive,G_negative,interval_above_zero,interval_below_zero,V_min,V_max
+post hoc,exp1,all test words,gutenberg,1,5,0,5,0,5,7500,32000
+post hoc,exp1,all test words,gutenberg,2,5,4,1,3,0,7500,32000
+post hoc,exp1,all test words,gutenberg,3,5,0,5,0,5,7500,32000
+post hoc,exp1,all test words,gutenberg,4,5,0,5,0,4,7500,32000
+post hoc,exp1,all test words,gutenberg,5,5,1,4,0,4,7500,32000
+post hoc,exp1,all test words,gutenberg,6,5,1,4,0,4,7500,32000
+post hoc,exp1,all test words,wikitext,1,5,0,5,0,5,7500,32000
+post hoc,exp1,all test words,wikitext,2,5,5,0,5,0,7500,32000
+post hoc,exp1,all test words,wikitext,3,5,1,4,0,0,7500,32000
+post hoc,exp1,all test words,wikitext,4,5,3,2,0,0,7500,32000
+post hoc,exp1,all test words,wikitext,5,5,3,2,0,1,7500,32000
+post hoc,exp1,all test words,wikitext,6,5,3,2,0,1,7500,32000
+post hoc,exp2,withheld words (post hoc),gutenberg,1,2,2,0,2,0,8000,12000
+post hoc,exp2,withheld words (post hoc),gutenberg,2,2,2,0,2,0,8000,12000
+post hoc,exp2,withheld words (post hoc),gutenberg,3,2,2,0,2,0,8000,12000
+post hoc,exp2,withheld words (post hoc),gutenberg,4,2,2,0,2,0,8000,12000
+post hoc,exp2,withheld words (post hoc),gutenberg,5,2,2,0,2,0,8000,12000
+post hoc,exp2,withheld words (post hoc),wikitext,1,2,2,0,2,0,8000,12000
+post hoc,exp2,withheld words (post hoc),wikitext,2,2,2,0,2,0,8000,12000
+post hoc,exp2,withheld words (post hoc),wikitext,3,2,2,0,2,0,8000,12000
+post hoc,exp2,withheld words (post hoc),wikitext,4,2,2,0,2,0,8000,12000
+post hoc,exp2,withheld words (post hoc),wikitext,5,2,2,0,2,0,8000,12000
+post hoc,exp3,all test words,gutenberg,1,1,0,1,0,1,9000,9000
+post hoc,exp3,all test words,gutenberg,2,1,1,0,1,0,9000,9000
+post hoc,exp3,all test words,gutenberg,3,1,0,1,0,1,9000,9000
+# source: experiment_1/results/equal_V_gap.csv; experiment_3/results/decomposition.csv; experiment_2/results/exploratory_equal_vocabulary.csv
+# columns: status, experiment, words, corpus, order, n_cells, G_positive, G_negative, interval_above_zero, interval_below_zero, V_min, V_max
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: counts of equal-vocabulary cells; G = BPE - unigram, positive = unigram better; interval = 95% t; only V >= 7,500

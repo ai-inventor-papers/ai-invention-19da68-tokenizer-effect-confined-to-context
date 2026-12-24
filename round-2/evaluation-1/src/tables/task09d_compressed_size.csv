@@ -1,0 +1,16 @@
+corpus,contrast,status,G_ngrams,ngrams_lo,ngrams_hi,ngrams_n,G_bytes,bytes_lo,bytes_hi,bytes_n,budget_bytes
+wikitext,fixed_n2_B20000,secondary,-0.0868312,-0.142322,-0.0313401,5,-0.0861427,-0.153017,-0.0192685,5,38622.6
+wikitext,fixed_n2_B50000,secondary,0.144902,0.115604,0.1742,5,0.0974576,0.00132103,0.193594,5,94796.9
+wikitext,fixed_n3_B200000,secondary,-0.0367938,-0.0468659,-0.0267217,5,-0.0214857,-0.055905,0.0129335,5,396665
+wikitext,best_B20000,secondary,-0.638661,-0.686944,-0.590378,5,-0.196447,-0.224145,-0.16875,5,38622.6
+wikitext,best_B50000,secondary,-1.01243,-1.05453,-0.970332,5,-0.638661,-0.686944,-0.590378,5,94796.9
+wikitext,best_B200000,secondary,0.0263426,0.0215531,0.0311321,5,-0.00062738,-0.00742944,0.00617468,5,396665
+gutenberg,fixed_n2_B20000,secondary,-0.017784,-0.0987615,0.0631935,5,-0.0383209,-0.100028,0.0233865,5,39643.8
+gutenberg,fixed_n2_B50000,secondary,0.174221,0.157937,0.190504,5,0.145268,0.102393,0.188143,5,99405.1
+gutenberg,fixed_n3_B200000,secondary,,,,0,0.00339849,,,1,455474
+gutenberg,best_B20000,secondary,-0.668622,-0.719797,-0.617447,5,-0.344903,-0.382727,-0.307078,5,39643.8
+gutenberg,best_B50000,secondary,-0.450843,-0.479593,-0.422093,5,-0.175105,-0.494849,0.144639,5,99405.1
+gutenberg,best_B200000,secondary,-0.00658768,-0.00917864,-0.00399672,5,-0.00658768,-0.00917864,-0.00399672,5,455474
+# source: experiment_1/results/compressed_contrasts.csv; experiment_1/results/primary_contrasts.csv
+# columns: corpus, contrast, status, G_ngrams, ngrams_lo, ngrams_hi, ngrams_n, G_bytes, bytes_lo, bytes_hi, bytes_n, budget_bytes
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled

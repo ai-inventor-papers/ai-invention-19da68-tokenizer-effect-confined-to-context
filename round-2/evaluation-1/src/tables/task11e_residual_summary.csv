@@ -1,0 +1,16 @@
+corpus,order,tokenizer,n,mean,max_abs,share_positive
+gutenberg,1,bpe,40,-0.00541713,0.0501689,0.2
+gutenberg,1,unigram,40,-0.00448326,0.0286223,0.325
+gutenberg,2,bpe,40,-0.00212671,0.0124722,0.2
+gutenberg,2,unigram,40,-0.00495369,0.0365191,0.25
+gutenberg,3,bpe,40,-0.00185232,0.0166393,0.225
+gutenberg,3,unigram,40,-0.000507841,0.00640671,0.425
+wikitext,1,bpe,35,-0.00103574,0.0349547,0.371429
+wikitext,1,unigram,35,-0.00555071,0.0550873,0.371429
+wikitext,2,bpe,35,0.00156224,0.0340524,0.371429
+wikitext,2,unigram,35,-0.00486259,0.0729189,0.542857
+wikitext,3,bpe,35,-0.00178633,0.0101187,0.2
+wikitext,3,unigram,35,-0.0014099,0.0105057,0.428571
+# source: experiment_3/results/grid.csv; experiment_1/results/units; experiment_1/results/interp_check.csv
+# columns: corpus, order, tokenizer, n, mean, max_abs, share_positive
+# note: exploratory; experiment 1's own max |direct - interpolated| is 0.0553 bits

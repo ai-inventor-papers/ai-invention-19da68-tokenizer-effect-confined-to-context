@@ -1,0 +1,13 @@
+experiment,corpus,n_ids_used,n_reserved,n_overlap,status
+exp1,wikitext,11369,11665,0,traceability
+exp2,wikitext,11369,11665,0,traceability
+exp3,wikitext,11369,11665,0,traceability
+exp1,gutenberg,3250,694,0,traceability
+exp2,gutenberg,3250,694,0,traceability
+exp3,gutenberg,3250,694,0,traceability
+exp1 pilot list,wikitext,6409,11665,0,traceability
+exp2 pilot list,wikitext,6409,11665,0,traceability
+exp3 pilot list,wikitext,6409,11665,0,traceability
+# source: experiment_3/data/reserved_*_ids.json; experiment_1/results/data_manifest.json; experiment_1/data/docs_*.parquet; experiment_2/data/doc_ids.json; experiment_3/data/splits.json
+# columns: experiment, corpus, n_ids_used, n_reserved, n_overlap, status
+# note: used = train, development and test ids of all 5 replicates

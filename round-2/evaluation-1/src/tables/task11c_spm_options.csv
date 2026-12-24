@@ -1,0 +1,21 @@
+option,exp1_value,exp3_value,identical
+input,path of the tsv file,path of the tsv file,True
+input_format,'tsv','tsv',True
+model_prefix,output path,output path,True
+model_type,bpe or unigram,bpe or unigram,True
+vocab_size,V + 1,V + 1,True
+character_coverage,1.0,1.0,True
+normalization_rule_name,'identity','identity',True
+add_dummy_prefix,False,False,True
+split_by_unicode_script,False,False,True
+bos_id,-1,-1,True
+eos_id,-1,-1,True
+pad_id,-1,-1,True
+unk_id,0,0,True
+num_threads,1,1,True
+minloglevel,2,2,True
+tsv rows,"word$ TAB count, sorted by word, count>0","word$ TAB count, sorted by word, count>0",True
+retry on 'Vocabulary size too high',hard_vocab_limit=False,hard_vocab_limit=False,True
+sentencepiece version (not a call option),0.2.3,0.2.3,True
+# source: experiment_1/tok.py; experiment_3/src/tok.py
+# columns: option, exp1_value, exp3_value, identical

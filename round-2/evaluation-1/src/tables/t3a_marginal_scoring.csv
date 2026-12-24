@@ -1,0 +1,11 @@
+corpus,order,budget,reached,G_mean,G_ci95_lo,G_ci95_hi,G_ci90_lo,G_ci90_hi,G_k,G_all_mean,G_all_ci95_lo,G_all_ci95_hi,G_all_ci90_lo,G_all_ci90_hi,G_all_k,abs_G_minus_Gall,Gall_mean_inside_G_ci95,Gall_ci90_inside_margin,distance_to_nearest_G_ci95_end,status
+wikitext,2,20000,True,-0.0647173,-0.140137,0.0107027,-0.122627,-0.00680732,5,-0.0305493,-0.105154,0.0440554,-0.0878333,0.0267347,5,0.0341679,True,False,0.041252,from stored results
+wikitext,2,50000,True,0.162827,0.135866,0.189789,0.142125,0.183529,5,0.190384,0.162209,0.218558,0.16875,0.212017,5,0.0275564,False,False,-0.000594895,from stored results
+wikitext,3,200000,True,-0.0340578,-0.0394393,-0.0286762,-0.0381899,-0.0299256,5,-0.0315996,-0.0380353,-0.0251639,-0.0365412,-0.0266581,5,0.00245813,True,False,0.0029234,from stored results
+gutenberg,2,20000,True,-0.0228911,-0.0859852,0.040203,-0.0713368,0.0255546,5,-0.00379113,-0.0654144,0.0578321,-0.0511075,0.0435252,5,0.0191,True,False,0.0439941,from stored results
+gutenberg,2,50000,True,0.175325,0.156455,0.194195,0.160836,0.189814,5,0.185631,0.16856,0.202701,0.172523,0.198738,5,0.0103059,True,False,0.00856426,from stored results
+gutenberg,3,200000,False,,,,,,,,,,,,,,,,,from stored results
+# source: experiment_3/results/decomposition.csv
+# columns: comparison=matched_size, smoothing=kn, quantity G and G_all: mean, ci95, ci90, k, replicates
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: distance_to_nearest_G_ci95_end is negative when the G_all mean is outside the interval of G. Order 3 at 200k is not reached on Gutenberg.

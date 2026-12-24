@@ -1,0 +1,661 @@
+{
+ "task": 4,
+ "slug": "provenance",
+ "values": [
+  {
+   "experiment": "experiment_1",
+   "corpus": "both",
+   "setting": "code",
+   "quantity": ".py files mentioning PCHIP",
+   "value": "none",
+   "expected": "none",
+   "report": "PCHIP used for matched sizes",
+   "source_file": "*.py",
+   "columns": "text search",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_2",
+   "corpus": "both",
+   "setting": "code",
+   "quantity": ".py files mentioning PCHIP",
+   "value": "none",
+   "expected": "none",
+   "report": "PCHIP used for matched sizes",
+   "source_file": "*.py",
+   "columns": "text search",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "code",
+   "quantity": ".py files mentioning PCHIP",
+   "value": "results/rederive.py, src/analyze.py, tests/test_analyze.py",
+   "expected": null,
+   "report": "PCHIP used for matched sizes",
+   "source_file": "*.py",
+   "columns": "text search",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "robustness check",
+   "quantity": "max |PCHIP - linear| for G",
+   "value": 0.0102067838466247,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/interpolation_robustness.csv",
+   "columns": "diff (quantity=G)",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "gutenberg",
+   "setting": "data",
+   "quantity": "dataset revision (first 8 characters)",
+   "value": "28973b04",
+   "expected": "28973b04",
+   "report": "28973b04",
+   "source_file": "config.py; results/data_manifest.json",
+   "columns": "revision",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "data",
+   "quantity": "dataset revision (first 8 characters)",
+   "value": "b08601e0",
+   "expected": "b08601e0",
+   "report": "28973b04",
+   "source_file": "config.py; results/data_manifest.json",
+   "columns": "revision",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_2",
+   "corpus": "gutenberg",
+   "setting": "data",
+   "quantity": "dataset revision (first 8 characters)",
+   "value": "28973b04",
+   "expected": "28973b04",
+   "report": "28973b04",
+   "source_file": "prep_data.py",
+   "columns": "revision",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_2",
+   "corpus": "wikitext",
+   "setting": "data",
+   "quantity": "dataset revision (first 8 characters)",
+   "value": "b08601e0",
+   "expected": "b08601e0",
+   "report": "28973b04",
+   "source_file": "prep_data.py",
+   "columns": "revision",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "data",
+   "quantity": "dataset revision (first 8 characters)",
+   "value": "28973b04",
+   "expected": "28973b04",
+   "report": "28973b04",
+   "source_file": "logs/download.log",
+   "columns": "revision",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "data",
+   "quantity": "dataset revision (first 8 characters)",
+   "value": "b08601e0",
+   "expected": "b08601e0",
+   "report": "28973b04",
+   "source_file": "logs/download.log",
+   "columns": "revision",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 2 / 20000",
+   "quantity": "gap without midpoints",
+   "value": -0.0622198212153001,
+   "expected": "-0.062",
+   "report": "not reported",
+   "source_file": "results/interp_sensitivity.csv",
+   "columns": "original_grid_mean_gap_bits, all_units_mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.00021982121530009918,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 2 / 20000",
+   "quantity": "gap with midpoints",
+   "value": -0.0868311863839078,
+   "expected": "-0.087",
+   "report": "not reported",
+   "source_file": "results/interp_sensitivity.csv",
+   "columns": "original_grid_mean_gap_bits, all_units_mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.00016881361609219492,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 2 / 20000",
+   "quantity": "shift (with - without)",
+   "value": -0.0246113651686076,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/interp_sensitivity.csv",
+   "columns": "original_grid_mean_gap_bits, all_units_mean_gap_bits",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 20000",
+   "quantity": "gap without midpoints",
+   "value": 0.0169950228438526,
+   "expected": "+0.017",
+   "report": "not reported",
+   "source_file": "results/interp_sensitivity.csv",
+   "columns": "original_grid_mean_gap_bits, all_units_mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 4.9771561474003245e-06,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 20000",
+   "quantity": "gap with midpoints",
+   "value": -0.0177839964787342,
+   "expected": "-0.018",
+   "report": "not reported",
+   "source_file": "results/interp_sensitivity.csv",
+   "columns": "original_grid_mean_gap_bits, all_units_mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.00021600352126579722,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 20000",
+   "quantity": "shift (with - without)",
+   "value": -0.0347790193225868,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/interp_sensitivity.csv",
+   "columns": "original_grid_mean_gap_bits, all_units_mean_gap_bits",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "both",
+   "setting": "checks.json",
+   "quantity": "number of checks",
+   "value": 25,
+   "expected": "25",
+   "report": "22",
+   "source_file": "results/checks.json",
+   "columns": "top-level entries",
+   "reproduced": 1,
+   "abs_diff": 0.0,
+   "tol": 0
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "both",
+   "setting": "checks.json",
+   "quantity": "checks with pass=false",
+   "value": 3,
+   "expected": "3",
+   "report": "3",
+   "source_file": "results/checks.json",
+   "columns": "pass",
+   "reproduced": 1,
+   "abs_diff": 0.0,
+   "tol": 0
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "best_B200000",
+   "quantity": "max |WB - KN| gap",
+   "value": 0.0108192355709733,
+   "expected": "0.011",
+   "report": "at most 0.002",
+   "source_file": "results/primary_contrasts.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.0001807644290266995,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "best_B200000",
+   "quantity": "KN gap at the max",
+   "value": 0.0263426174606951,
+   "expected": "+0.026",
+   "report": "not reported",
+   "source_file": "results/primary_contrasts.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.00034261746069510005,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "best_B200000",
+   "quantity": "WB gap at the max",
+   "value": 0.0371618530316684,
+   "expected": "+0.037",
+   "report": "not reported",
+   "source_file": "results/primary_contrasts.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.00016185303166840054,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "both",
+   "setting": "all contrasts",
+   "quantity": "contrasts whose verdict text differs",
+   "value": 1,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/primary_contrasts.csv",
+   "columns": "verdict",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "both",
+   "setting": "all contrasts",
+   "quantity": "contrasts with |WB - KN| > 0.002",
+   "value": 2,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/primary_contrasts.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "fixed_n2_B50000",
+   "quantity": "w5M_gap",
+   "value": 0.144901921102809,
+   "expected": "+0.145",
+   "report": "not reported",
+   "source_file": "results/training_size.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 9.807889719098961e-05,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "fixed_n2_B50000",
+   "quantity": "w500k_gap",
+   "value": 0.02601405583069,
+   "expected": "+0.026",
+   "report": "not reported",
+   "source_file": "results/training_size.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 1.4055830690001825e-05,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "fixed_n2_B20000",
+   "quantity": "w500k_gap",
+   "value": 0.2491092221224864,
+   "expected": "+0.249",
+   "report": "not reported",
+   "source_file": "results/training_size.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.00010922212248640206,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "fixed_n2_B20000",
+   "quantity": "w5M_gap",
+   "value": -0.0868311863839078,
+   "expected": "-0.087",
+   "report": "not reported",
+   "source_file": "results/training_size.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.00016881361609219492,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "gutenberg",
+   "setting": "fixed_n2_B50000",
+   "quantity": "replicates attainable at 500k",
+   "value": 0,
+   "expected": "0",
+   "report": "not reported",
+   "source_file": "results/training_size.csv",
+   "columns": "small_training_n_replicates",
+   "reproduced": 1,
+   "abs_diff": 0.0,
+   "tol": 0
+  }
+ ],
+ "sentences": [
+  {
+   "key": "pchip_method",
+   "section": 3,
+   "report_sentence": "Models were compared at the same n-gram order and the same number of stored n-grams, using PCHIP interpolation across vocabulary sizes to hit the target budget exactly.",
+   "status": "partly wrong",
+   "level": "value",
+   "facts": [
+    "All three experiments match model size by linear interpolation in ln S (S = stored n-grams) between neighbouring vocabulary sizes, not by PCHIP.",
+    "experiment 1: analyze.py crossings() computes a = (ln B - ln S_lo)/(ln S_hi - ln S_lo) and blend() takes the weighted sum.",
+    "PCHIP appears only in experiment 3, as a robustness check of the linear values (src/analyze.py interpolation_robustness, with its test and re-derivation scripts); it does not produce the reported numbers.",
+    "In experiment 3 the PCHIP and linear gaps differ by at most 0.0102 bits.",
+    "Matching is at equal n-gram order only for the fixed-order contrasts.",
+    "experiment_1/analyze.py:52: def crossings(points: Sequence[dict], grid: Sequence[int], target: float, key: str = \"S\") -> list[tuple]:",
+    "experiment_1/analyze.py:64: a = 0.0 if x0 == x1 else (math.log(target) - math.log(x0)) / (math.log(x1) - math.log(x0))",
+    "experiment_1/analyze.py:69: def blend(parts: Sequence[tuple[dict, float]], field: str) -> float:",
+    "experiment_1/analyze.py:70: return float(sum(w * p[field] for p, w in parts if w != 0.0))",
+    "experiment_2/core.py:136: lam = 0.0 if s0 == s1 else float((np.log(B) - np.log(s0)) / (np.log(s1) - np.log(s0)))",
+    "experiment_2/core.py:145: \"\"\"Scores interpolated (linearly in ln S) to B stored n-grams; None if no V pair brackets B.\"\"\"",
+    "experiment_3/src/analyze.py:180: def match_size(series: list[dict], budget: float) -> dict:",
+    "experiment_3/src/analyze.py:187: w = 0.0 if lo[\"S\"] == hi[\"S\"] else (math.log(budget) - math.log(lo[\"S\"])) / (",
+    "experiment_3/src/analyze.py:197: c[k] = None if a is None or b is None else (1 - w) * a + w * b",
+    "experiment_3/src/analyze.py:25: from scipy.interpolate import PchipInterpolator",
+    "experiment_3/src/analyze.py:244: return float(PchipInterpolator(np.log(S), np.array(y, float))(math.log(budget)))",
+    "experiment_3/src/analyze.py:247: def interpolation_robustness(points: dict, matched: dict) -> pd.DataFrame:"
+   ],
+   "tables": [],
+   "sources": [
+    "experiment_1/analyze.py",
+    "experiment_2/core.py",
+    "experiment_3/src/analyze.py",
+    "experiment_3/results/interpolation_robustness.csv"
+   ]
+  },
+  {
+   "key": "pchip_relies",
+   "section": 3,
+   "report_sentence": "The matched-size comparisons rely on PCHIP interpolation between vocabulary sizes.",
+   "status": "wrong",
+   "level": "value",
+   "facts": [
+    "All three experiments match model size by linear interpolation in ln S (S = stored n-grams) between neighbouring vocabulary sizes, not by PCHIP.",
+    "experiment 1: analyze.py crossings() computes a = (ln B - ln S_lo)/(ln S_hi - ln S_lo) and blend() takes the weighted sum.",
+    "PCHIP appears only in experiment 3, as a robustness check of the linear values (src/analyze.py interpolation_robustness, with its test and re-derivation scripts); it does not produce the reported numbers.",
+    "In experiment 3 the PCHIP and linear gaps differ by at most 0.0102 bits.",
+    "Matching is at equal n-gram order only for the fixed-order contrasts.",
+    "experiment_1/analyze.py:52: def crossings(points: Sequence[dict], grid: Sequence[int], target: float, key: str = \"S\") -> list[tuple]:",
+    "experiment_1/analyze.py:64: a = 0.0 if x0 == x1 else (math.log(target) - math.log(x0)) / (math.log(x1) - math.log(x0))",
+    "experiment_1/analyze.py:69: def blend(parts: Sequence[tuple[dict, float]], field: str) -> float:",
+    "experiment_1/analyze.py:70: return float(sum(w * p[field] for p, w in parts if w != 0.0))",
+    "experiment_2/core.py:136: lam = 0.0 if s0 == s1 else float((np.log(B) - np.log(s0)) / (np.log(s1) - np.log(s0)))",
+    "experiment_2/core.py:145: \"\"\"Scores interpolated (linearly in ln S) to B stored n-grams; None if no V pair brackets B.\"\"\"",
+    "experiment_3/src/analyze.py:180: def match_size(series: list[dict], budget: float) -> dict:",
+    "experiment_3/src/analyze.py:187: w = 0.0 if lo[\"S\"] == hi[\"S\"] else (math.log(budget) - math.log(lo[\"S\"])) / (",
+    "experiment_3/src/analyze.py:197: c[k] = None if a is None or b is None else (1 - w) * a + w * b",
+    "experiment_3/src/analyze.py:25: from scipy.interpolate import PchipInterpolator",
+    "experiment_3/src/analyze.py:244: return float(PchipInterpolator(np.log(S), np.array(y, float))(math.log(budget)))",
+    "experiment_3/src/analyze.py:247: def interpolation_robustness(points: dict, matched: dict) -> pd.DataFrame:"
+   ],
+   "tables": [],
+   "sources": [
+    "experiment_1/analyze.py",
+    "experiment_2/core.py",
+    "experiment_3/src/analyze.py",
+    "experiment_3/results/interpolation_robustness.csv"
+   ]
+  },
+  {
+   "key": "corpora_revisions",
+   "section": 3,
+   "report_sentence": "Corpora: WikiText-103 (Salesforce/wikitext, snapshot 28973b04) and Project Gutenberg (gutenberg_english, snapshot 28973b04f28f)",
+   "status": "partly wrong",
+   "level": "value",
+   "facts": [
+    "WikiText (Salesforce/wikitext) revision recorded by all three experiments: b08601e04326c79dfdd32d625aee71d232d685c3.",
+    "Gutenberg (sedthh/gutenberg_english) revision recorded by all three experiments: 28973b04f28fd7be4a6186a042bc26159d4366ca.",
+    "The report gives the Gutenberg revision (28973b04) as the WikiText snapshot; that part is wrong. The Gutenberg revision is right.",
+    "Experiment 3 does not pin revisions in code; they are known from its download log."
+   ],
+   "tables": [
+    "tables/t4b_dataset_revisions.csv"
+   ],
+   "sources": [
+    "experiment_1/config.py",
+    "experiment_1/results/data_manifest.json",
+    "experiment_2/prep_data.py",
+    "experiment_3/logs/download.log"
+   ]
+  },
+  {
+   "key": "midpoint_shift_wikitext",
+   "section": 3,
+   "report_sentence": "The order-2/20,000 gap on WikiText moved from -0.062 to -0.087 after adding midpoints, a shift of 0.025 bits that does not change the result",
+   "status": "confirmed",
+   "level": "value",
+   "facts": [
+    "wikitext, order 2 / 20,000: without midpoints -0.062 (BPE better), with midpoints -0.087 (BPE better); shift -0.025.",
+    "gutenberg, order 2 / 20,000: without midpoints +0.017 (undecided), with midpoints -0.018 (undecided); shift -0.035.",
+    "Adding midpoints moved the order-2 / 20,000 gaps DOWN in both corpora (towards BPE).",
+    "On Gutenberg the sign of the mean changes (the verdict stays undecided).",
+    "Contrasts whose verdict changes with midpoints: 0."
+   ],
+   "tables": [
+    "tables/t4c_midpoint_sensitivity.csv"
+   ],
+   "sources": [
+    "experiment_1/results/interp_sensitivity.csv"
+   ]
+  },
+  {
+   "key": "midpoint_shift_direction",
+   "section": 3,
+   "report_sentence": "midpoint vocabulary sizes were added, moving the order-2/20,000 gaps up by about 0.035 bits.",
+   "status": "wrong",
+   "level": "value",
+   "facts": [
+    "wikitext, order 2 / 20,000: without midpoints -0.062 (BPE better), with midpoints -0.087 (BPE better); shift -0.025.",
+    "gutenberg, order 2 / 20,000: without midpoints +0.017 (undecided), with midpoints -0.018 (undecided); shift -0.035.",
+    "Adding midpoints moved the order-2 / 20,000 gaps DOWN in both corpora (towards BPE).",
+    "On Gutenberg the sign of the mean changes (the verdict stays undecided).",
+    "Contrasts whose verdict changes with midpoints: 0.",
+    "The shift of about 0.035 bits is Gutenberg's; WikiText's is about 0.025 bits; both are downward."
+   ],
+   "tables": [
+    "tables/t4c_midpoint_sensitivity.csv"
+   ],
+   "sources": [
+    "experiment_1/results/interp_sensitivity.csv"
+   ]
+  },
+  {
+   "key": "checks_count",
+   "section": 3,
+   "report_sentence": "Three of 22 checks failed.",
+   "status": "partly wrong",
+   "level": "value",
+   "facts": [
+    "experiment 1 results/checks.json has 25 entries; 3 have pass=false: kn_dev_worse_than_wb, incomplete_contrasts, interpolation_check; 22 pass.",
+    "kn_dev_worse_than_wb: value 0.0747, limit 0.05.",
+    "incomplete_contrasts: value 2, limit 0.",
+    "interpolation_check: value 0.05525977233142143, limit 0.01.",
+    "kn_dev_worse_than_wb is a FRACTION of (model, order) cells where tuned Kneser-Ney had higher dev cross-entropy than Witten-Bell (not a difference in bits).",
+    "incomplete_contrasts is number of primary contrasts that could not be completed.",
+    "interpolation_check is maximum interpolation error in bits."
+   ],
+   "tables": [
+    "tables/t4d_checks.csv"
+   ],
+   "sources": [
+    "experiment_1/results/checks.json"
+   ]
+  },
+  {
+   "key": "witten_bell_same",
+   "section": 3,
+   "report_sentence": "Witten-Bell smoothing gives the same result in every cell: the gaps differ by at most 0.002 bits from their Kneser-Ney counterparts.",
+   "status": "partly wrong",
+   "level": "value",
+   "facts": [
+    "Largest |WB - KN| over 11 evaluable experiment 1 contrasts is 0.0108 bits (wikitext best_B200000: KN +0.026, WB +0.037).",
+    "2 contrasts differ by more than 0.002 bits.",
+    "Contrasts whose mean changes sign: 0.",
+    "Verdict text differs in: gutenberg best_B200000: KN 'equivalent (significant sign: BPE lower CE)', WB 'equivalent'.",
+    "No difference in direction; the stated 0.002-bit bound is wrong."
+   ],
+   "tables": [
+    "tables/t4e_witten_bell.csv"
+   ],
+   "sources": [
+    "experiment_1/results/primary_contrasts.csv"
+   ]
+  },
+  {
+   "key": "training_size_50k",
+   "section": 3,
+   "report_sentence": "The order-2 gap at 50,000 remains positive (unigram better) but the gap shrinks from +0.145 to +0.026.",
+   "status": "partly wrong",
+   "level": "finding",
+   "facts": [
+    "wikitext fixed_n2_B20000: 500k words +0.249 [+0.193, +0.306]; 5M words -0.087 [-0.142, -0.031].",
+    "wikitext fixed_n2_B50000: 500k words +0.026 [+0.019, +0.033]; 5M words +0.145 [+0.116, +0.174].",
+    "wikitext fixed_n3_B200000: 500k words not attainable; 5M words -0.037 [-0.047, -0.027].",
+    "wikitext best_B20000: 500k words -1.175 [-1.229, -1.121]; 5M words -0.639 [-0.687, -0.590].",
+    "wikitext best_B50000: 500k words -0.107 [-0.385, +0.172]; 5M words -1.012 [-1.055, -0.970].",
+    "wikitext best_B200000: 500k words -0.006 [-0.022, +0.011]; 5M words +0.026 [+0.022, +0.031].",
+    "gutenberg fixed_n2_B20000: 500k words +0.231 [+0.209, +0.253]; 5M words -0.018 [-0.099, +0.063].",
+    "gutenberg fixed_n2_B50000: 500k words not attainable; 5M words +0.174 [+0.158, +0.191].",
+    "gutenberg fixed_n3_B200000: 500k words not attainable; 5M words not attainable.",
+    "gutenberg best_B20000: 500k words -0.821 [-0.856, -0.785]; 5M words -0.669 [-0.720, -0.617].",
+    "gutenberg best_B50000: 500k words -0.051 [-0.075, -0.028]; 5M words -0.451 [-0.480, -0.422].",
+    "gutenberg best_B200000: 500k words -0.000 [-0.002, +0.001]; 5M words -0.007 [-0.009, -0.004].",
+    "The shrinkage at order 2 / 50,000 (+0.145 at 5M words to +0.026 at 500k) is a WikiText result only; Gutenberg at 50,000 cannot be reached with 500,000 training words.",
+    "At 20,000 stored n-grams and order 2 the WikiText gap changes sign with training size (positive at 500k, negative at 5M); on Gutenberg it is clearly positive at 500k and near zero (undecided) at 5M."
+   ],
+   "tables": [
+    "tables/t4f_training_size.csv"
+   ],
+   "sources": [
+    "experiment_1/results/training_size.csv"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "table": "tables/t4b_dataset_revisions.csv",
+   "sources": [
+    "experiment_1/config.py",
+    "experiment_1/results/data_manifest.json",
+    "experiment_2/prep_data.py",
+    "experiment_3/logs/download.log"
+   ],
+   "columns": "revision constants, corpora.*.source.snapshot, snapshot paths in the download log"
+  },
+  {
+   "table": "tables/t4c_midpoint_sensitivity.csv",
+   "sources": [
+    "experiment_1/results/interp_sensitivity.csv"
+   ],
+   "columns": "original_grid_* = without added midpoints; all_units_* = with them; difference = with - without"
+  },
+  {
+   "table": "tables/t4d_checks.csv",
+   "sources": [
+    "experiment_1/results/checks.json"
+   ],
+   "columns": "key, pass, value, limit"
+  },
+  {
+   "table": "tables/t4e_witten_bell.csv",
+   "sources": [
+    "experiment_1/results/primary_contrasts.csv"
+   ],
+   "columns": "mean_gap_bits and verdict for smoother=kn and smoother=wb, every contrast"
+  },
+  {
+   "table": "tables/t4f_training_size.csv",
+   "sources": [
+    "experiment_1/results/training_size.csv"
+   ],
+   "columns": "small_training_* (500,000 words) and large_training_* (5,000,000 words): n, mean_gap_bits, ci95"
+  }
+ ],
+ "disagreements": [],
+ "missing": [],
+ "metrics": {},
+ "extra": {
+  "interpolation_code": [
+   "experiment_1/analyze.py:52: def crossings(points: Sequence[dict], grid: Sequence[int], target: float, key: str = \"S\") -> list[tuple]:",
+   "experiment_1/analyze.py:64: a = 0.0 if x0 == x1 else (math.log(target) - math.log(x0)) / (math.log(x1) - math.log(x0))",
+   "experiment_1/analyze.py:69: def blend(parts: Sequence[tuple[dict, float]], field: str) -> float:",
+   "experiment_1/analyze.py:70: return float(sum(w * p[field] for p, w in parts if w != 0.0))",
+   "experiment_2/core.py:136: lam = 0.0 if s0 == s1 else float((np.log(B) - np.log(s0)) / (np.log(s1) - np.log(s0)))",
+   "experiment_2/core.py:145: \"\"\"Scores interpolated (linearly in ln S) to B stored n-grams; None if no V pair brackets B.\"\"\"",
+   "experiment_3/src/analyze.py:180: def match_size(series: list[dict], budget: float) -> dict:",
+   "experiment_3/src/analyze.py:187: w = 0.0 if lo[\"S\"] == hi[\"S\"] else (math.log(budget) - math.log(lo[\"S\"])) / (",
+   "experiment_3/src/analyze.py:197: c[k] = None if a is None or b is None else (1 - w) * a + w * b",
+   "experiment_3/src/analyze.py:25: from scipy.interpolate import PchipInterpolator",
+   "experiment_3/src/analyze.py:244: return float(PchipInterpolator(np.log(S), np.array(y, float))(math.log(budget)))",
+   "experiment_3/src/analyze.py:247: def interpolation_robustness(points: dict, matched: dict) -> pd.DataFrame:"
+  ]
+ },
+ "max_recompute_diff": 1.249000902703301e-16,
+ "inputs": {
+  "experiment_1/analyze.py": "39e8bcebdb6b7dac7a1ab4d3db7ccaa7f43b7ed4c0f2f906e6b35671f2e17be9",
+  "experiment_2/core.py": "f7fdcf0d705716859fceb6c28eed42e2ad6d47101f868224496ee84d6392c68e",
+  "experiment_3/src/analyze.py": "465349a68e699ebd21c3e2f544cb76dd4cd0920d17e4a3424402f4dcea6c9537",
+  "experiment_3/results/rederive.py": "dd9e67295a938bfa182acd078499841e7fb7d21d4a22d38771aa6b0cd5297cec",
+  "experiment_3/tests/test_analyze.py": "0d6e8ca175b17543a1ab191f017bdf304ca83499e5a6e0288d3767829b584ec5",
+  "experiment_3/results/interpolation_robustness.csv": "b2c48e8b694cb62339728216a9350d6389aa6821fbd33c02a7ea560c2599cac6",
+  "experiment_1/config.py": "d2eac09e01b596bd0e4a30112edcf47f46bdea1eb7764ceceedfa54a3af2a583",
+  "experiment_2/prep_data.py": "a85fc267e4689f31061d77108a3a044daf4a1af5318f058233341586770358d1",
+  "experiment_1/results/data_manifest.json": "4d6abcc66b1c5dd9fcc38a59c3d870c6b92518b06280e84fbf5c20829263c9aa",
+  "experiment_1/results/interp_sensitivity.csv": "ece70c53aec02f1a1a5f6a6666297a4ee73ddcd6764688b69a6e32f506228b52",
+  "experiment_1/results/checks.json": "de8fa1503752c924be4b93a3e7e3a29fe419a25d3439480529324e8889ee0831",
+  "experiment_1/results/primary_contrasts.csv": "279c6a31dc7aceac8cf0ea258a1acb8feea61539be9deb5af263c2c68ca3ec7b",
+  "experiment_1/results/training_size.csv": "ee664e147fd5152ddc337fcfc293330f5f019cc83bf5d33c2292f2b6cd159839"
+ }
+}

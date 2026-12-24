@@ -1,0 +1,23 @@
+{
+  "type": "barh",
+  "title": "Checked sentences by verdict",
+  "xlabel": "Checked sentences",
+  "aspect": "3:2",
+  "width_in": 6.0,
+  "font_pt": 17,
+  "font_family": "DejaVu Sans",
+  "categories": [
+    "Right: 7",
+    "Partly wrong: 17",
+    "Wrong: 9"
+  ],
+  "series": [
+    {
+      "values": [
+        7,
+        17,
+        9
+      ]
+    }
+  ]
+}

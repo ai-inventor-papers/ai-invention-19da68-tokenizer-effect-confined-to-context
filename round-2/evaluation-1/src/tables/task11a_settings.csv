@@ -1,0 +1,8 @@
+item,experiment_1,experiment_3
+vocabulary grid,"60 100 150 220 330 500 750 1000 1500 2200 3300 5000 7500 11000 16000 24000 32000; midpoints added after the interpolation check: WikiText 269 612 866 1225, Gutenberg 406",WikiText 150 250 400 700 1200 2000 3500 6000; Gutenberg 150 250 400 700 1200 2000 3500 6000 9000
+matched-size interpolation,linear in ln S between neighbouring V; lowest interpolated dev CE if several; no extrapolation; skips a pair with an absent configured V between,linear in ln S between neighbouring V_req; lowest interpolated dev CE if several; no extrapolation; no skip rule
+discount tuning,"L-BFGS-B with gradient on dev CE, maxfun 150, bounds (1e-6,1),(1e-6,2),(1e-6,3), start Chen-Goodman closed form; fallback restart from (0.5,1,1.5), then Powell maxfev 4000; flagged (unit,order) cells in main units: 0 of 2340","L-BFGS-B with gradient on dev CE, maxfun 150, same bounds, start Chen-Goodman closed form, best evaluated point kept; fallback Powell maxfev 150; optimiser column of native KN rows: L-BFGS-B 510"
+verdict rule,90% interval within +/-0.02 = equivalent; else Holm (6 contrasts per corpus) p<0.05; else undecided,"90% interval within +/-0.02 = equivalent; else Holm (9 decomposition-term tests per corpus) for terms, 95% interval excluding 0 for G; Witten-Bell sign flip = undecided"
+# source: experiment_1/config.py; experiment_1/analyze.py; experiment_1/ngram.py; experiment_1/results/predictions_frozen.md; experiment_3/results/grid.csv; experiment_3/src/analyze.py; experiment_3/src/ngram.py; experiment_3/results/predictions_frozen.md
+# columns: item, experiment_1, experiment_3
+# note: experiment 2's frozen file uses Holm over 9 contrasts per corpus

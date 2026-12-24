@@ -1,0 +1,17 @@
+corpus,budget,tokenizer,selected,replicates,status
+gutenberg,20000,bpe,V16000:n1:w1.000,0 1 2 3 4,post hoc
+gutenberg,20000,unigram,V16000:n1:w1.000,0 1 2 3 4,post hoc
+gutenberg,50000,bpe,V32000:n1:w1.000,0 1 2 3 4,post hoc
+gutenberg,50000,unigram,V2200:n2:w1.000,0 1 2 3 4,post hoc
+gutenberg,200000,bpe,V11000:n3:w1.000,2 3 4,post hoc
+gutenberg,200000,bpe,V16000:n3:w1.000,0 1,post hoc
+gutenberg,200000,unigram,V11000:n3:w1.000,2 3,post hoc
+gutenberg,200000,unigram,V16000:n3:w1.000,0 1 4,post hoc
+wikitext,20000,bpe,V16000:n1:w1.000,0 1 2 3 4,post hoc
+wikitext,20000,unigram,V16000:n1:w1.000,0 1 2 3 4,post hoc
+wikitext,50000,bpe,V32000:n1:w1.000,0 1 2 3 4,post hoc
+wikitext,50000,unigram,V32000:n1:w1.000,0 1 2 3 4,post hoc
+wikitext,200000,bpe,V32000:n2:w1.000,0 1 2 3 4,post hoc
+wikitext,200000,unigram,V32000:n2:w1.000,0 1 2 3 4,post hoc
+# source: experiment_1/results/primary_contrasts.csv
+# columns: selected_bpe_rep0..4, selected_unigram_rep0..4 (V<size>:n<order>:w<weight>)

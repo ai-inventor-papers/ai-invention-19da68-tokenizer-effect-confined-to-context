@@ -1,0 +1,23 @@
+corpus,budget,quantity,status,mean,ci95_lo,ci95_hi
+wikitext,20k,CE_H_char,secondary component,13.1509,13.0881,13.2137
+wikitext,20k,CE_H_bpe_minus_char,secondary component,-0.0529478,-0.0687964,-0.0370991
+wikitext,20k,CE_H_unigram_minus_char,secondary component,-0.100324,-0.141678,-0.0589699
+wikitext,50k,CE_H_char,secondary component,13.1509,13.0881,13.2137
+wikitext,50k,CE_H_bpe_minus_char,secondary component,-0.146691,-0.167905,-0.125478
+wikitext,50k,CE_H_unigram_minus_char,secondary component,-0.101446,-0.146158,-0.0567336
+wikitext,200k,CE_H_char,secondary component,12.8628,12.8102,12.9155
+wikitext,200k,CE_H_bpe_minus_char,secondary component,0.0159255,-0.0351862,0.0670372
+wikitext,200k,CE_H_unigram_minus_char,secondary component,0.0254898,-0.00913598,0.0601156
+gutenberg,20k,CE_H_char,secondary component,12.5403,12.4921,12.5885
+gutenberg,20k,CE_H_bpe_minus_char,secondary component,-0.0520923,-0.0673757,-0.036809
+gutenberg,20k,CE_H_unigram_minus_char,secondary component,-0.0659611,-0.0950659,-0.0368562
+gutenberg,50k,CE_H_char,secondary component,12.352,12.1846,12.5195
+gutenberg,50k,CE_H_bpe_minus_char,secondary component,0.0435909,-0.0951846,0.182366
+gutenberg,50k,CE_H_unigram_minus_char,secondary component,0.0102805,-0.123925,0.144486
+gutenberg,200k,CE_H_char,secondary component,12.218,12.1755,12.2605
+gutenberg,200k,CE_H_bpe_minus_char,secondary component,0.154998,0.133298,0.176699
+gutenberg,200k,CE_H_unigram_minus_char,secondary component,0.0952502,0.0762397,0.114261
+# source: experiment_2/results/contrasts.csv
+# columns: corpus, budget, quantity, status, mean, ci95_lo, ci95_hi
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: variant components; negative difference = subword model has lower cross-entropy than the character model

@@ -1,0 +1,590 @@
+{
+ "task": 5,
+ "slug": "wider_claims",
+ "values": [
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "matched_size order 2 / 20000",
+   "quantity": "vocab_viterbi",
+   "value": 0.0362802846722114,
+   "expected": "+0.036",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.0002802846722114033,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "matched_size order 2 / 20000",
+   "quantity": "vocab_viterbi",
+   "value": 0.0804915681016694,
+   "expected": "+0.080",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.0004915681016693929,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "matched_size order 2 / 20000",
+   "quantity": "seg_viterbi",
+   "value": -0.1009975444821076,
+   "expected": "-0.101",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 2.4555178924079435e-06,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "matched_size order 2 / 20000",
+   "quantity": "seg_viterbi",
+   "value": -0.1033826582382115,
+   "expected": "-0.103",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.00038265823821150013,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "matched_size order 3 / 200000",
+   "quantity": "vocab_viterbi",
+   "value": -0.0136579859336514,
+   "expected": "-0.014",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.0003420140663486001,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "matched_size order 3 / 200000",
+   "quantity": "seg_viterbi",
+   "value": -0.0203997758707043,
+   "expected": "-0.020",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.0003997758707042984,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "matched_size order 3 / 200000",
+   "quantity": "vocab_longest",
+   "value": 0.0001597399092105,
+   "expected": "+0.0002",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 4.026009078950002e-05,
+   "tol": 5e-05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "matched_size order 3 / 200000",
+   "quantity": "seg_longest",
+   "value": -0.0342175017135662,
+   "expected": "-0.034",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.00021750171356619413,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "wikitext",
+   "setting": "equal_V order 2 / 1200",
+   "quantity": "vocab_viterbi",
+   "value": -0.1406692896846905,
+   "expected": "-0.141",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.0003307103153094848,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "equal_V order 2 / 1200",
+   "quantity": "vocab_viterbi",
+   "value": -0.1517825764246193,
+   "expected": "-0.152",
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.00021742357538070967,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "all tabulated cells",
+   "quantity": "cells where vocabulary term (viterbi) has the sign of G and is larger than the rule term",
+   "value": "9 of 13",
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "all tabulated cells",
+   "quantity": "cells where vocabulary term (longest) has the sign of G and is larger than the rule term",
+   "value": "8 of 13",
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "order 2 / 50000",
+   "quantity": "smallest vocabulary/G ratio (Viterbi)",
+   "value": 1.5119340418756135,
+   "expected": "1.5",
+   "report": "1.5 to 2.2",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.011934041875613532,
+   "tol": 0.05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "order 2 / 50000",
+   "quantity": "largest vocabulary/G ratio (Viterbi)",
+   "value": 2.19173219160735,
+   "expected": "2.2",
+   "report": "1.5 to 2.2",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.008267808392650178,
+   "tol": 0.05
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "order 2 / 50000",
+   "quantity": "smallest vocabulary/G ratio (longest match)",
+   "value": 1.5340167244554062,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "both",
+   "setting": "order 2 / 50000",
+   "quantity": "largest vocabulary/G ratio (longest match)",
+   "value": 2.467751129407854,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 2, all points",
+   "quantity": "sign changes of mean gap",
+   "value": 1,
+   "expected": "1",
+   "report": "not reported",
+   "source_file": "results/matched_curve.csv",
+   "columns": "budget_stored_ngrams, mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.0,
+   "tol": 0
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 2, all points",
+   "quantity": "last budget before the change",
+   "value": 23713.737056616552,
+   "expected": "24000",
+   "report": "not reported",
+   "source_file": "results/matched_curve.csv",
+   "columns": "budget_stored_ngrams",
+   "reproduced": 1,
+   "abs_diff": 286.26294338344815,
+   "tol": 500
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 2, all points",
+   "quantity": "first budget after the change",
+   "value": 31622.776601683792,
+   "expected": "32000",
+   "report": "not reported",
+   "source_file": "results/matched_curve.csv",
+   "columns": "budget_stored_ngrams",
+   "reproduced": 1,
+   "abs_diff": 377.22339831620775,
+   "tol": 500
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 2, points with 5 replicates",
+   "quantity": "sign changes of mean gap",
+   "value": 1,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/matched_curve.csv",
+   "columns": "budget_stored_ngrams, mean_gap_bits",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "gutenberg",
+   "setting": "order 2, all points",
+   "quantity": "sign changes of mean gap",
+   "value": 4,
+   "expected": "4",
+   "report": "not reported",
+   "source_file": "results/matched_curve.csv",
+   "columns": "budget_stored_ngrams, mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 0.0,
+   "tol": 0
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "gutenberg",
+   "setting": "order 2, points with 5 replicates",
+   "quantity": "sign changes of mean gap",
+   "value": 4,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "results/matched_curve.csv",
+   "columns": "budget_stored_ngrams, mean_gap_bits",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 2 / 50000",
+   "quantity": "order-2 gap at 50k",
+   "value": 0.144901921102809,
+   "expected": "0.145",
+   "report": "0.145 to 0.175",
+   "source_file": "results/primary_contrasts.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": 1,
+   "abs_diff": 9.807889719098961e-05,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 50000",
+   "quantity": "order-2 gap at 50k",
+   "value": 0.1742206790543513,
+   "expected": null,
+   "report": "0.145 to 0.175",
+   "source_file": "results/primary_contrasts.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "experiment_3",
+   "corpus": "gutenberg",
+   "setting": "order 2 / 50000",
+   "quantity": "order-2 gap at 50k",
+   "value": 0.1753248564213652,
+   "expected": "0.175",
+   "report": "0.145 to 0.175",
+   "source_file": "results/decomposition.csv",
+   "columns": "mean",
+   "reproduced": 1,
+   "abs_diff": 0.000324856421365205,
+   "tol": 0.0005
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 3 / 200000",
+   "quantity": "BPE lead order 3 at 200k",
+   "value": 0.0367938368775504,
+   "expected": "0.035",
+   "report": "about 0.035",
+   "source_file": "results/primary_contrasts.csv",
+   "columns": "mean_gap_bits",
+   "reproduced": 0,
+   "abs_diff": 0.0017938368775503935,
+   "tol": 0.0005
+  }
+ ],
+ "sentences": [
+  {
+   "key": "vocab_not_rule_50k",
+   "section": 5,
+   "report_sentence": "The gap at 50,000 comes from vocabulary, not from the segmentation rule.",
+   "status": "confirmed",
+   "level": "conclusion",
+   "facts": [
+    "At matched S=50,000, order 2 the statement holds in both corpora and under both rules; it is specific to that order and budget.",
+    "Vocabulary term has the sign of G AND larger magnitude than the segmentation-rule term, under BOTH rules, only in: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2.",
+    "Under Viterbi: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2; wikitext matched S=150000 order 3. Under longest match: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2.",
+    "The other cells among the 13 tabulated do not support 'vocabulary, not the segmentation rule' under both rules. Gutenberg matched S=200,000 order 3 is not reached; matched-size cells exist only for orders 2 and 3.",
+    "gutenberg equal V=1200 order 1: G +0.1587; vocabulary +0.0003 / segmentation rule +0.1583 (Viterbi); vocabulary -0.1101 / rule +0.2688 (longest match); vocabulary/G = 0.00 (Viterbi).",
+    "gutenberg equal V=1200 order 2: G -0.1246; vocabulary -0.1518 / segmentation rule +0.0272 (Viterbi); vocabulary -0.2143 / rule +0.0898 (longest match); vocabulary/G = 1.22 (Viterbi).",
+    "gutenberg equal V=1200 order 3: G -0.0785; vocabulary -0.0996 / segmentation rule +0.0211 (Viterbi); vocabulary -0.1082 / rule +0.0297 (longest match); vocabulary/G = 1.27 (Viterbi).",
+    "gutenberg matched S=20000 order 2: G -0.0229; vocabulary +0.0805 / segmentation rule -0.1034 (Viterbi); vocabulary +0.0850 / rule -0.1079 (longest match); vocabulary/G = -3.52 (Viterbi).",
+    "gutenberg matched S=50000 order 2: G +0.1753; vocabulary +0.2651 / segmentation rule -0.0898 (Viterbi); vocabulary +0.2690 / rule -0.0936 (longest match); vocabulary/G = 1.51 (Viterbi).",
+    "gutenberg matched S=150000 order 3: G -0.0126; vocabulary -0.0086 / segmentation rule -0.0040 (Viterbi); vocabulary -0.0066 / rule -0.0060 (longest match); vocabulary/G = 0.68 (Viterbi).",
+    "wikitext equal V=1200 order 1: G +0.5880; vocabulary +0.3567 / segmentation rule +0.2312 (Viterbi); vocabulary +0.3047 / rule +0.2832 (longest match); vocabulary/G = 0.61 (Viterbi).",
+    "wikitext equal V=1200 order 2: G -0.0842; vocabulary -0.1407 / segmentation rule +0.0565 (Viterbi); vocabulary -0.1970 / rule +0.1129 (longest match); vocabulary/G = 1.67 (Viterbi).",
+    "wikitext equal V=1200 order 3: G -0.0669; vocabulary -0.1162 / segmentation rule +0.0493 (Viterbi); vocabulary -0.1215 / rule +0.0546 (longest match); vocabulary/G = 1.74 (Viterbi).",
+    "wikitext matched S=20000 order 2: G -0.0647; vocabulary +0.0363 / segmentation rule -0.1010 (Viterbi); vocabulary +0.0987 / rule -0.1634 (longest match); vocabulary/G = -0.56 (Viterbi).",
+    "wikitext matched S=50000 order 2: G +0.1628; vocabulary +0.3569 / segmentation rule -0.1940 (Viterbi); vocabulary +0.4018 / rule -0.2390 (longest match); vocabulary/G = 2.19 (Viterbi).",
+    "wikitext matched S=150000 order 3: G -0.0598; vocabulary -0.0338 / segmentation rule -0.0259 (Viterbi); vocabulary -0.0083 / rule -0.0515 (longest match); vocabulary/G = 0.57 (Viterbi).",
+    "wikitext matched S=200000 order 3: G -0.0341; vocabulary -0.0137 / segmentation rule -0.0204 (Viterbi); vocabulary +0.0002 / rule -0.0342 (longest match); vocabulary/G = 0.40 (Viterbi)."
+   ],
+   "tables": [
+    "tables/t5a_decomposition.csv"
+   ],
+   "sources": [
+    "experiment_3/results/decomposition.csv"
+   ]
+  },
+  {
+   "key": "vocab_ratio",
+   "section": 5,
+   "report_sentence": "The vocabulary term accounts for 1.5 to 2.2 times the total gap because BPE's segmentation rule partially offsets it.",
+   "status": "confirmed",
+   "level": "conclusion",
+   "facts": [
+    "Holds under the main (Viterbi) rule: 1.51 to 2.19; under the longest-match check the ratio is 1.53 to 2.47",
+    "At S=50,000 order 2 the vocabulary/G ratio is 1.51 to 2.19 under Viterbi (the quoted range) and 1.53 to 2.47 under longest match; over both rules 1.51 to 2.47.",
+    "The ratio applies to that cell only. 'Offsets' follows from the additive definition (rule term = G - vocabulary term); 'because' adds no evidence.",
+    "Vocabulary term has the sign of G AND larger magnitude than the segmentation-rule term, under BOTH rules, only in: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2.",
+    "Under Viterbi: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2; wikitext matched S=150000 order 3. Under longest match: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2.",
+    "The other cells among the 13 tabulated do not support 'vocabulary, not the segmentation rule' under both rules. Gutenberg matched S=200,000 order 3 is not reached; matched-size cells exist only for orders 2 and 3.",
+    "gutenberg equal V=1200 order 1: G +0.1587; vocabulary +0.0003 / segmentation rule +0.1583 (Viterbi); vocabulary -0.1101 / rule +0.2688 (longest match); vocabulary/G = 0.00 (Viterbi).",
+    "gutenberg equal V=1200 order 2: G -0.1246; vocabulary -0.1518 / segmentation rule +0.0272 (Viterbi); vocabulary -0.2143 / rule +0.0898 (longest match); vocabulary/G = 1.22 (Viterbi).",
+    "gutenberg equal V=1200 order 3: G -0.0785; vocabulary -0.0996 / segmentation rule +0.0211 (Viterbi); vocabulary -0.1082 / rule +0.0297 (longest match); vocabulary/G = 1.27 (Viterbi).",
+    "gutenberg matched S=20000 order 2: G -0.0229; vocabulary +0.0805 / segmentation rule -0.1034 (Viterbi); vocabulary +0.0850 / rule -0.1079 (longest match); vocabulary/G = -3.52 (Viterbi).",
+    "gutenberg matched S=50000 order 2: G +0.1753; vocabulary +0.2651 / segmentation rule -0.0898 (Viterbi); vocabulary +0.2690 / rule -0.0936 (longest match); vocabulary/G = 1.51 (Viterbi).",
+    "gutenberg matched S=150000 order 3: G -0.0126; vocabulary -0.0086 / segmentation rule -0.0040 (Viterbi); vocabulary -0.0066 / rule -0.0060 (longest match); vocabulary/G = 0.68 (Viterbi).",
+    "wikitext equal V=1200 order 1: G +0.5880; vocabulary +0.3567 / segmentation rule +0.2312 (Viterbi); vocabulary +0.3047 / rule +0.2832 (longest match); vocabulary/G = 0.61 (Viterbi).",
+    "wikitext equal V=1200 order 2: G -0.0842; vocabulary -0.1407 / segmentation rule +0.0565 (Viterbi); vocabulary -0.1970 / rule +0.1129 (longest match); vocabulary/G = 1.67 (Viterbi).",
+    "wikitext equal V=1200 order 3: G -0.0669; vocabulary -0.1162 / segmentation rule +0.0493 (Viterbi); vocabulary -0.1215 / rule +0.0546 (longest match); vocabulary/G = 1.74 (Viterbi).",
+    "wikitext matched S=20000 order 2: G -0.0647; vocabulary +0.0363 / segmentation rule -0.1010 (Viterbi); vocabulary +0.0987 / rule -0.1634 (longest match); vocabulary/G = -0.56 (Viterbi).",
+    "wikitext matched S=50000 order 2: G +0.1628; vocabulary +0.3569 / segmentation rule -0.1940 (Viterbi); vocabulary +0.4018 / rule -0.2390 (longest match); vocabulary/G = 2.19 (Viterbi).",
+    "wikitext matched S=150000 order 3: G -0.0598; vocabulary -0.0338 / segmentation rule -0.0259 (Viterbi); vocabulary -0.0083 / rule -0.0515 (longest match); vocabulary/G = 0.57 (Viterbi).",
+    "wikitext matched S=200000 order 3: G -0.0341; vocabulary -0.0137 / segmentation rule -0.0204 (Viterbi); vocabulary +0.0002 / rule -0.0342 (longest match); vocabulary/G = 0.40 (Viterbi)."
+   ],
+   "tables": [
+    "tables/t5a_decomposition.csv"
+   ],
+   "sources": [
+    "experiment_3/results/decomposition.csv"
+   ]
+  },
+  {
+   "key": "vocab_primarily_general",
+   "section": 5,
+   "report_sentence": "comes primarily from its vocabulary, not from its segmentation rule.",
+   "status": "partly wrong",
+   "level": "conclusion",
+   "facts": [
+    "As a general statement about the tokenizer gap it holds only in the cells listed; it fails at other budgets, orders and at equal vocabulary size.",
+    "Vocabulary term has the sign of G AND larger magnitude than the segmentation-rule term, under BOTH rules, only in: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2.",
+    "Under Viterbi: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2; wikitext matched S=150000 order 3. Under longest match: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2.",
+    "The other cells among the 13 tabulated do not support 'vocabulary, not the segmentation rule' under both rules. Gutenberg matched S=200,000 order 3 is not reached; matched-size cells exist only for orders 2 and 3.",
+    "gutenberg equal V=1200 order 1: G +0.1587; vocabulary +0.0003 / segmentation rule +0.1583 (Viterbi); vocabulary -0.1101 / rule +0.2688 (longest match); vocabulary/G = 0.00 (Viterbi).",
+    "gutenberg equal V=1200 order 2: G -0.1246; vocabulary -0.1518 / segmentation rule +0.0272 (Viterbi); vocabulary -0.2143 / rule +0.0898 (longest match); vocabulary/G = 1.22 (Viterbi).",
+    "gutenberg equal V=1200 order 3: G -0.0785; vocabulary -0.0996 / segmentation rule +0.0211 (Viterbi); vocabulary -0.1082 / rule +0.0297 (longest match); vocabulary/G = 1.27 (Viterbi).",
+    "gutenberg matched S=20000 order 2: G -0.0229; vocabulary +0.0805 / segmentation rule -0.1034 (Viterbi); vocabulary +0.0850 / rule -0.1079 (longest match); vocabulary/G = -3.52 (Viterbi).",
+    "gutenberg matched S=50000 order 2: G +0.1753; vocabulary +0.2651 / segmentation rule -0.0898 (Viterbi); vocabulary +0.2690 / rule -0.0936 (longest match); vocabulary/G = 1.51 (Viterbi).",
+    "gutenberg matched S=150000 order 3: G -0.0126; vocabulary -0.0086 / segmentation rule -0.0040 (Viterbi); vocabulary -0.0066 / rule -0.0060 (longest match); vocabulary/G = 0.68 (Viterbi).",
+    "wikitext equal V=1200 order 1: G +0.5880; vocabulary +0.3567 / segmentation rule +0.2312 (Viterbi); vocabulary +0.3047 / rule +0.2832 (longest match); vocabulary/G = 0.61 (Viterbi).",
+    "wikitext equal V=1200 order 2: G -0.0842; vocabulary -0.1407 / segmentation rule +0.0565 (Viterbi); vocabulary -0.1970 / rule +0.1129 (longest match); vocabulary/G = 1.67 (Viterbi).",
+    "wikitext equal V=1200 order 3: G -0.0669; vocabulary -0.1162 / segmentation rule +0.0493 (Viterbi); vocabulary -0.1215 / rule +0.0546 (longest match); vocabulary/G = 1.74 (Viterbi).",
+    "wikitext matched S=20000 order 2: G -0.0647; vocabulary +0.0363 / segmentation rule -0.1010 (Viterbi); vocabulary +0.0987 / rule -0.1634 (longest match); vocabulary/G = -0.56 (Viterbi).",
+    "wikitext matched S=50000 order 2: G +0.1628; vocabulary +0.3569 / segmentation rule -0.1940 (Viterbi); vocabulary +0.4018 / rule -0.2390 (longest match); vocabulary/G = 2.19 (Viterbi).",
+    "wikitext matched S=150000 order 3: G -0.0598; vocabulary -0.0338 / segmentation rule -0.0259 (Viterbi); vocabulary -0.0083 / rule -0.0515 (longest match); vocabulary/G = 0.57 (Viterbi).",
+    "wikitext matched S=200000 order 3: G -0.0341; vocabulary -0.0137 / segmentation rule -0.0204 (Viterbi); vocabulary +0.0002 / rule -0.0342 (longest match); vocabulary/G = 0.40 (Viterbi)."
+   ],
+   "tables": [
+    "tables/t5a_decomposition.csv"
+   ],
+   "sources": [
+    "experiment_3/results/decomposition.csv"
+   ]
+  },
+  {
+   "key": "reversal_with_size",
+   "section": 5,
+   "report_sentence": "The gap reverses sign with model size.",
+   "status": "partly wrong",
+   "level": "conclusion",
+   "facts": [
+    "Same-order statement: on WikiText at order 2 the gap changes sign once, BPE better at small sizes and unigram better from about 31,623 stored n-grams on (the direction is unigram better at LARGER size, opposite to the report's pair).",
+    "On Gutenberg at order 2 the mean changes sign several times, so there is no single reversal point.",
+    "Order 2 at S=50,000: unigram better by 0.145 bits (WikiText) and 0.174 (Gutenberg).",
+    "Order 3 at S=200,000: BPE better by 0.037 bits on WikiText only; Gutenberg is not evaluable at order 3 / 200,000.",
+    "Experiment 3 (its own matching) gives order 2 at 50,000: 0.163 (WikiText), 0.175 (Gutenberg), and order 3 at 200,000 on WikiText -0.034; the upper end 0.175 and 'about 0.035' match experiment 3 to rounding better than experiment 1.",
+    "These are different n-gram orders, so the pair does not show a reversal with model size alone.",
+    "wikitext, order 2, all points (3,162 to 133,352): 1 sign change(s) (between 23,714 and 31,623). Segments: 3,162-23,714 - (5 of 8 points with interval excluding zero); 31,623-133,352 + (6 of 6 points with interval excluding zero).",
+    "wikitext, order 2, points with 5 replicates (3,162 to 133,352): 1 sign change(s) (between 23,714 and 31,623). Segments: 3,162-23,714 - (5 of 8 points with interval excluding zero); 31,623-133,352 + (6 of 6 points with interval excluding zero).",
+    "gutenberg, order 2, all points (2,371 to 100,000): 4 sign change(s) (between 3,162 and 4,217; between 4,217 and 5,623; between 7,499 and 10,000; between 17,783 and 23,714). Segments: 2,371-3,162 + (1 of 2 points with interval excluding zero); 4,217-4,217 - (0 of 1 points with interval excluding zero); 5,623-7,499 + (0 of 2 points with interval excluding zero); 10,000-17,783 - (2 of 3 points with interval excluding zero); 23,714-100,000 + (5 of 6 points with interval excluding zero).",
+    "gutenberg, order 2, points with 5 replicates (2,371 to 100,000): 4 sign change(s) (between 3,162 and 4,217; between 4,217 and 5,623; between 7,499 and 10,000; between 17,783 and 23,714). Segments: 2,371-3,162 + (1 of 2 points with interval excluding zero); 4,217-4,217 - (0 of 1 points with interval excluding zero); 5,623-7,499 + (0 of 2 points with interval excluding zero); 10,000-17,783 - (2 of 3 points with interval excluding zero); 23,714-100,000 + (5 of 6 points with interval excluding zero).",
+    "wikitext, order 1, points with 5 replicates (1,000 to 23,714): means range -0.878 to +0.612; sign changes: between 4,217 and 5,623.",
+    "gutenberg, order 1, points with 5 replicates (1,000 to 23,714): means range -0.859 to +0.195; sign changes: between 2,371 and 3,162.",
+    "wikitext, order 3, points with 5 replicates (56,234 to 237,137): means range -0.054 to +0.001; sign changes: between 56,234 and 74,989; between 74,989 and 100,000.",
+    "gutenberg, order 3, points with 5 replicates (31,623 to 177,828): means range -0.046 to -0.006; sign changes: none."
+   ],
+   "tables": [
+    "tables/t5b_matched_curve.csv",
+    "tables/t5b_order2_sign_segments.csv"
+   ],
+   "sources": [
+    "experiment_1/results/matched_curve.csv",
+    "experiment_1/results/primary_contrasts.csv",
+    "experiment_3/results/decomposition.csv"
+   ]
+  },
+  {
+   "key": "reversal_50k_value",
+   "section": 5,
+   "report_sentence": "At 50,000 stored n-grams and order 2, the unigram tokenizer is better by 0.145 to 0.175 bits per word.",
+   "status": "confirmed",
+   "level": "value",
+   "facts": [
+    "Exact values 0.1449 (WikiText) and 0.1742 (Gutenberg).",
+    "Order 2 at S=50,000: unigram better by 0.145 bits (WikiText) and 0.174 (Gutenberg).",
+    "Order 3 at S=200,000: BPE better by 0.037 bits on WikiText only; Gutenberg is not evaluable at order 3 / 200,000.",
+    "Experiment 3 (its own matching) gives order 2 at 50,000: 0.163 (WikiText), 0.175 (Gutenberg), and order 3 at 200,000 on WikiText -0.034; the upper end 0.175 and 'about 0.035' match experiment 3 to rounding better than experiment 1.",
+    "These are different n-gram orders, so the pair does not show a reversal with model size alone.",
+    "wikitext, order 2, all points (3,162 to 133,352): 1 sign change(s) (between 23,714 and 31,623). Segments: 3,162-23,714 - (5 of 8 points with interval excluding zero); 31,623-133,352 + (6 of 6 points with interval excluding zero).",
+    "wikitext, order 2, points with 5 replicates (3,162 to 133,352): 1 sign change(s) (between 23,714 and 31,623). Segments: 3,162-23,714 - (5 of 8 points with interval excluding zero); 31,623-133,352 + (6 of 6 points with interval excluding zero).",
+    "gutenberg, order 2, all points (2,371 to 100,000): 4 sign change(s) (between 3,162 and 4,217; between 4,217 and 5,623; between 7,499 and 10,000; between 17,783 and 23,714). Segments: 2,371-3,162 + (1 of 2 points with interval excluding zero); 4,217-4,217 - (0 of 1 points with interval excluding zero); 5,623-7,499 + (0 of 2 points with interval excluding zero); 10,000-17,783 - (2 of 3 points with interval excluding zero); 23,714-100,000 + (5 of 6 points with interval excluding zero).",
+    "gutenberg, order 2, points with 5 replicates (2,371 to 100,000): 4 sign change(s) (between 3,162 and 4,217; between 4,217 and 5,623; between 7,499 and 10,000; between 17,783 and 23,714). Segments: 2,371-3,162 + (1 of 2 points with interval excluding zero); 4,217-4,217 - (0 of 1 points with interval excluding zero); 5,623-7,499 + (0 of 2 points with interval excluding zero); 10,000-17,783 - (2 of 3 points with interval excluding zero); 23,714-100,000 + (5 of 6 points with interval excluding zero).",
+    "wikitext, order 1, points with 5 replicates (1,000 to 23,714): means range -0.878 to +0.612; sign changes: between 4,217 and 5,623.",
+    "gutenberg, order 1, points with 5 replicates (1,000 to 23,714): means range -0.859 to +0.195; sign changes: between 2,371 and 3,162.",
+    "wikitext, order 3, points with 5 replicates (56,234 to 237,137): means range -0.054 to +0.001; sign changes: between 56,234 and 74,989; between 74,989 and 100,000.",
+    "gutenberg, order 3, points with 5 replicates (31,623 to 177,828): means range -0.046 to -0.006; sign changes: none."
+   ],
+   "tables": [
+    "tables/t5b_matched_curve.csv",
+    "tables/t5b_order2_sign_segments.csv"
+   ],
+   "sources": [
+    "experiment_1/results/matched_curve.csv",
+    "experiment_1/results/primary_contrasts.csv",
+    "experiment_3/results/decomposition.csv"
+   ]
+  },
+  {
+   "key": "reversal_200k_value",
+   "section": 5,
+   "report_sentence": "At 200,000 stored n-grams and order 3, BPE is better by about 0.035 bits.",
+   "status": "partly wrong",
+   "level": "value",
+   "facts": [
+    "The value is right for WikiText; it must be restricted to WikiText.",
+    "Order 2 at S=50,000: unigram better by 0.145 bits (WikiText) and 0.174 (Gutenberg).",
+    "Order 3 at S=200,000: BPE better by 0.037 bits on WikiText only; Gutenberg is not evaluable at order 3 / 200,000.",
+    "Experiment 3 (its own matching) gives order 2 at 50,000: 0.163 (WikiText), 0.175 (Gutenberg), and order 3 at 200,000 on WikiText -0.034; the upper end 0.175 and 'about 0.035' match experiment 3 to rounding better than experiment 1.",
+    "These are different n-gram orders, so the pair does not show a reversal with model size alone.",
+    "wikitext, order 2, all points (3,162 to 133,352): 1 sign change(s) (between 23,714 and 31,623). Segments: 3,162-23,714 - (5 of 8 points with interval excluding zero); 31,623-133,352 + (6 of 6 points with interval excluding zero).",
+    "wikitext, order 2, points with 5 replicates (3,162 to 133,352): 1 sign change(s) (between 23,714 and 31,623). Segments: 3,162-23,714 - (5 of 8 points with interval excluding zero); 31,623-133,352 + (6 of 6 points with interval excluding zero).",
+    "gutenberg, order 2, all points (2,371 to 100,000): 4 sign change(s) (between 3,162 and 4,217; between 4,217 and 5,623; between 7,499 and 10,000; between 17,783 and 23,714). Segments: 2,371-3,162 + (1 of 2 points with interval excluding zero); 4,217-4,217 - (0 of 1 points with interval excluding zero); 5,623-7,499 + (0 of 2 points with interval excluding zero); 10,000-17,783 - (2 of 3 points with interval excluding zero); 23,714-100,000 + (5 of 6 points with interval excluding zero).",
+    "gutenberg, order 2, points with 5 replicates (2,371 to 100,000): 4 sign change(s) (between 3,162 and 4,217; between 4,217 and 5,623; between 7,499 and 10,000; between 17,783 and 23,714). Segments: 2,371-3,162 + (1 of 2 points with interval excluding zero); 4,217-4,217 - (0 of 1 points with interval excluding zero); 5,623-7,499 + (0 of 2 points with interval excluding zero); 10,000-17,783 - (2 of 3 points with interval excluding zero); 23,714-100,000 + (5 of 6 points with interval excluding zero).",
+    "wikitext, order 1, points with 5 replicates (1,000 to 23,714): means range -0.878 to +0.612; sign changes: between 4,217 and 5,623.",
+    "gutenberg, order 1, points with 5 replicates (1,000 to 23,714): means range -0.859 to +0.195; sign changes: between 2,371 and 3,162.",
+    "wikitext, order 3, points with 5 replicates (56,234 to 237,137): means range -0.054 to +0.001; sign changes: between 56,234 and 74,989; between 74,989 and 100,000.",
+    "gutenberg, order 3, points with 5 replicates (31,623 to 177,828): means range -0.046 to -0.006; sign changes: none."
+   ],
+   "tables": [
+    "tables/t5b_matched_curve.csv",
+    "tables/t5b_order2_sign_segments.csv"
+   ],
+   "sources": [
+    "experiment_1/results/matched_curve.csv",
+    "experiment_1/results/primary_contrasts.csv",
+    "experiment_3/results/decomposition.csv"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "table": "tables/t5a_decomposition.csv",
+   "sources": [
+    "experiment_3/results/decomposition.csv"
+   ],
+   "columns": "smoothing=kn; quantity G, vocab_viterbi, seg_viterbi, vocab_longest, seg_longest: mean, ci95, p_holm, verdict, k"
+  },
+  {
+   "table": "tables/t5b_matched_curve.csv",
+   "sources": [
+    "experiment_1/results/matched_curve.csv"
+   ],
+   "columns": "smoother=kn: ngram_order, budget_stored_ngrams, n_replicates_attainable (n), mean_gap_bits, sd_gap_bits; ci95 from sd and n"
+  },
+  {
+   "table": "tables/t5b_order2_sign_segments.csv",
+   "sources": [
+    "experiment_1/results/matched_curve.csv"
+   ],
+   "columns": "runs of equal sign of mean_gap_bits along increasing budget, order 2, smoother=kn"
+  }
+ ],
+ "disagreements": [],
+ "missing": [],
+ "metrics": {},
+ "extra": {},
+ "max_recompute_diff": 1.3877787807814457e-16,
+ "inputs": {
+  "experiment_3/results/decomposition.csv": "fa2e6f25185af9f58a9afc4b5cee354c8cf8cf9b3904e6b5156aac07fb7985b5",
+  "experiment_1/results/matched_curve.csv": "69d47ab1d4328283718b865b3e95872455f974d69e31b60c803f5e972308ef4e",
+  "experiment_1/results/primary_contrasts.csv": "279c6a31dc7aceac8cf0ea258a1acb8feea61539be9deb5af263c2c68ca3ec7b"
+ }
+}

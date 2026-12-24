@@ -1,0 +1,17 @@
+corpus,contrast,w500k_n,w500k_gap,w500k_ci95_lo,w500k_ci95_hi,w5M_n,w5M_gap,w5M_ci95_lo,w5M_ci95_hi,status
+wikitext,fixed_n2_B20000,5,0.249109,0.192659,0.30556,5,-0.0868312,-0.142322,-0.0313401,post hoc
+wikitext,fixed_n2_B50000,5,0.0260141,0.0186671,0.033361,5,0.144902,0.115604,0.1742,post hoc
+wikitext,fixed_n3_B200000,0,,,,5,-0.0367938,-0.0468659,-0.0267217,post hoc
+wikitext,best_B20000,5,-1.17503,-1.2289,-1.12115,5,-0.638661,-0.686944,-0.590378,post hoc
+wikitext,best_B50000,5,-0.106594,-0.385329,0.172141,5,-1.01243,-1.05453,-0.970332,post hoc
+wikitext,best_B200000,5,-0.00575723,-0.0224792,0.0109647,5,0.0263426,0.0215531,0.0311321,post hoc
+gutenberg,fixed_n2_B20000,5,0.231044,0.209172,0.252916,5,-0.017784,-0.0987615,0.0631935,post hoc
+gutenberg,fixed_n2_B50000,0,,,,5,0.174221,0.157937,0.190504,post hoc
+gutenberg,fixed_n3_B200000,0,,,,0,,,,post hoc
+gutenberg,best_B20000,5,-0.820632,-0.855821,-0.785443,5,-0.668622,-0.719797,-0.617447,post hoc
+gutenberg,best_B50000,5,-0.0514924,-0.0746586,-0.0283263,5,-0.450843,-0.479593,-0.422093,post hoc
+gutenberg,best_B200000,5,-0.000364289,-0.00185067,0.00112209,5,-0.00658768,-0.00917864,-0.00399672,post hoc
+# source: experiment_1/results/training_size.csv
+# columns: small_training_* (500,000 words) and large_training_* (5,000,000 words): n, mean_gap_bits, ci95
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: A blank gap means the budget is not attainable.

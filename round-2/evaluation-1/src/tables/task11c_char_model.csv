@@ -1,0 +1,18 @@
+corpus,order,exp1_char_CE,exp3_char_CE,exp3_minus_exp1,exp1_char_S,exp3_char_S
+wikitext,1,24.2216,24.2216,0,27,27
+wikitext,2,20.0739,20.0739,3.55271e-15,748.6,748.6
+wikitext,3,17.0496,17.0496,-3.55271e-15,11952.4,11952.4
+wikitext,4,14.1684,14.1684,0,80526,80526
+wikitext,5,12.3301,12.3301,-1.59872e-14,257553,257553
+wikitext,6,11.5861,11.5861,-1.64611e-10,505739,505739
+wikitext,7,11.38,11.38,2.16716e-12,758508,758508
+gutenberg,1,21.4893,21.4893,-7.10543e-15,27,27
+gutenberg,2,17.5042,17.5042,3.55271e-15,687.4,687.4
+gutenberg,3,14.5236,14.5236,5.32907e-15,8629,8629
+gutenberg,4,12.2267,12.2267,-8.88178e-15,52444.6,52444.6
+gutenberg,5,10.9864,10.9864,5.34683e-13,159221,159221
+gutenberg,6,10.5235,10.5235,-5.61329e-13,308657,308657
+gutenberg,7,10.4087,10.4087,2.53131e-12,464957,464957
+# source: experiment_1/results/units/*_char_V27_main.npz; experiment_3/results/yardsticks.csv
+# columns: corpus, order, exp1_char_CE, exp3_char_CE, exp3_minus_exp1, exp1_char_S, exp3_char_S
+# note: Kneser-Ney, mean over 5 replicates

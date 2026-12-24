@@ -1,0 +1,10 @@
+corpus,budget,mean_gap_bits,ci95_lo,ci95_hi,n_replicates,verdict,status
+wikitext,20000,-0.638661,-0.686944,-0.590378,5,BPE better,from stored results
+wikitext,50000,-1.01243,-1.05453,-0.970332,5,BPE better,from stored results
+wikitext,200000,0.0263426,0.0215531,0.0311321,5,unigram tokenizer better,from stored results
+gutenberg,20000,-0.668622,-0.719797,-0.617447,5,BPE better,from stored results
+gutenberg,50000,-0.450843,-0.479593,-0.422093,5,BPE better,from stored results
+gutenberg,200000,-0.00658768,-0.00917864,-0.00399672,5,equivalent (significant sign: BPE lower CE),from stored results
+# source: experiment_1/results/primary_contrasts.csv
+# columns: best_B* contrasts, smoother=kn
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled

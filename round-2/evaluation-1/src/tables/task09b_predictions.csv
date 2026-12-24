@@ -1,0 +1,28 @@
+status,prediction,quantity,corpus,smoother,n_replicates,observed_mean_gap_bits,ci95_low,ci95_high,predicted_low,predicted_high,sign_as_predicted,inside_predicted_range
+pre-registered prediction,i,matched-size gap order 2 at 50000 stored n-grams,wikitext,kn,5,0.144902,0.115604,0.1742,0.08,0.14,True,False
+pre-registered prediction,ii,matched-size gap order 2 at 20000 stored n-grams,wikitext,kn,5,-0.0868312,-0.142322,-0.0313401,-0.07,-0.01,True,False
+pre-registered prediction,iii,matched-size gap order 3 at 200000 stored n-grams,wikitext,kn,5,-0.0367938,-0.0468659,-0.0267217,-0.04,-0.02,True,True
+pre-registered prediction,iv,equal-V gap order 2 at V=1000,wikitext,kn,5,-0.0904587,-0.120079,-0.0608388,-0.12,-0.08,True,True
+pre-registered prediction,v,equal-V gap order 1 at V=220,wikitext,kn,5,0.353318,0.292073,0.414563,0.3,0.6,True,True
+pre-registered prediction,v,equal-V gap order 1 at V=330,wikitext,kn,5,0.376239,0.317947,0.434531,0.3,0.6,True,True
+pre-registered prediction,v,equal-V gap order 1 at V=500,wikitext,kn,5,0.562108,0.505856,0.61836,0.3,0.6,True,True
+pre-registered prediction,v,equal-V gap order 1 at V=750,wikitext,kn,5,0.615435,0.524982,0.705887,0.3,0.6,True,False
+pre-registered prediction,v,equal-V gap order 1 at V=1000,wikitext,kn,5,0.612855,0.520617,0.705093,0.3,0.6,True,False
+pre-registered prediction,vi,equal-V gap order 2 at V=100 (predicted > 0),wikitext,kn,5,0.00611913,-0.0266395,0.0388778,0,inf,True,True
+pre-registered prediction,vi,equal-V gap order 3 at V=100 (predicted > 0),wikitext,kn,5,0.000176151,-0.0548624,0.0552147,0,inf,True,True
+pre-registered prediction,vi,equal-V gap order 4 at V=100 (predicted > 0),wikitext,kn,5,0.00255506,-0.0345424,0.0396525,0,inf,True,True
+pre-registered prediction,i,matched-size gap order 2 at 50000 stored n-grams,gutenberg,kn,5,0.174221,0.157937,0.190504,0.08,0.14,True,False
+pre-registered prediction,ii,matched-size gap order 2 at 20000 stored n-grams,gutenberg,kn,5,-0.017784,-0.0987615,0.0631935,-0.07,-0.01,True,True
+pre-registered prediction,iii,matched-size gap order 3 at 200000 stored n-grams,gutenberg,kn,0,,,,-0.04,-0.02,,
+pre-registered prediction,iv,equal-V gap order 2 at V=1000,gutenberg,kn,5,-0.113661,-0.123326,-0.103996,-0.12,-0.08,True,True
+pre-registered prediction,v,equal-V gap order 1 at V=220,gutenberg,kn,5,0.246743,0.213505,0.279981,0.3,0.6,True,False
+pre-registered prediction,v,equal-V gap order 1 at V=330,gutenberg,kn,5,0.240154,0.203896,0.276412,0.3,0.6,True,False
+pre-registered prediction,v,equal-V gap order 1 at V=500,gutenberg,kn,5,0.242541,0.210286,0.274796,0.3,0.6,True,False
+pre-registered prediction,v,equal-V gap order 1 at V=750,gutenberg,kn,5,0.229023,0.187811,0.270235,0.3,0.6,True,False
+pre-registered prediction,v,equal-V gap order 1 at V=1000,gutenberg,kn,5,0.195285,0.146519,0.24405,0.3,0.6,True,False
+pre-registered prediction,vi,equal-V gap order 2 at V=100 (predicted > 0),gutenberg,kn,5,-0.161339,-0.199571,-0.123106,0,inf,False,False
+pre-registered prediction,vi,equal-V gap order 3 at V=100 (predicted > 0),gutenberg,kn,5,-0.101278,-0.179657,-0.022899,0,inf,False,False
+pre-registered prediction,vi,equal-V gap order 4 at V=100 (predicted > 0),gutenberg,kn,5,-0.0192001,-0.0601979,0.0217977,0,inf,False,False
+# source: experiment_1/results/predictions_check.csv
+# columns: status, prediction, quantity, corpus, smoother, n_replicates, observed_mean_gap_bits, ci95_low, ci95_high, predicted_low, predicted_high, sign_as_predicted, inside_predicted_range
+# note: intervals are those stored by experiment 1

@@ -1,0 +1,13 @@
+corpus,experiment,matching,size,quantity,status,mean,ci95_lo,ci95_hi,n_replicates,words_scored
+wikitext,exp3,matched stored n-grams,150000,G,exploratory,-0.0597663,-0.0834929,-0.0360396,5,all test words
+gutenberg,exp3,matched stored n-grams,150000,G,exploratory,-0.0125795,-0.0159678,-0.00919122,5,all test words
+wikitext,exp1,matched stored n-grams,177828,G,exploratory,-0.054201,-0.0658843,-0.0425177,5,all test words
+gutenberg,exp1,matched stored n-grams,177828,G,exploratory,-0.0151123,-0.0159587,-0.0142659,5,all test words
+wikitext,exp2,matched stored n-grams,100000,G_H,exploratory,-0.00452738,-0.0352028,0.0261481,5,withheld words (I: minus matched in-training)
+wikitext,exp2,matched stored n-grams,100000,I,exploratory,0.0150089,-0.0159031,0.0459209,5,withheld words (I: minus matched in-training)
+gutenberg,exp2,matched stored n-grams,100000,G_H,exploratory,0.0314119,0.00610545,0.0567184,5,withheld words (I: minus matched in-training)
+gutenberg,exp2,matched stored n-grams,100000,I,exploratory,0.0465463,0.00913049,0.083962,5,withheld words (I: minus matched in-training)
+# source: experiment_3/results/decomposition.csv; experiment_1/results/matched_curve.csv; experiment_2/results/exploratory_order3_100k.csv
+# columns: corpus, experiment, matching, size, quantity, status, mean, ci95_lo, ci95_hi, n_replicates, words_scored
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: all rows exploratory

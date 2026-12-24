@@ -1,0 +1,11 @@
+corpus,order,budget,n_replicates,lost_bits_bpe,lost_bits_unigram,unigram_minus_bpe,diff_ci95_lo,diff_ci95_hi,status
+wikitext,2,20000,5,0.00041238,0.0372224,0.03681,0.0342328,0.0393873,from stored results
+wikitext,2,50000,5,0.00122056,0.0305335,0.029313,0.027861,0.030765,from stored results
+wikitext,3,200000,5,0.00110842,0.00393043,0.00282201,0.00239666,0.00324735,from stored results
+gutenberg,2,20000,5,0.000370007,0.0229355,0.0225655,0.0203966,0.0247344,from stored results
+gutenberg,2,50000,5,0.00125884,0.0143521,0.0130933,0.0115975,0.0145891,from stored results
+gutenberg,3,200000,0,,,,,,from stored results
+# source: experiment_3/results/matched_size.csv
+# columns: smoothing=kn, status=reached, condition bpe_native/unigram_native: neglog2C
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: neglog2C = -log2 of the probability share on token strings the tokenizer itself would produce.

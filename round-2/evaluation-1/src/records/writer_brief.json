@@ -1,0 +1,920 @@
+{
+ "sentences": [
+  {
+   "key": "unseen_interaction_tracks_gap",
+   "section": 1,
+   "status": "wrong",
+   "level": "conclusion",
+   "report_sentence": "The unseen-word interaction I is negative at order 2 / 50,000 (BPE gains more on unseen words), and positive at order 3 / 200,000 (unigram gains more on unseen words), tracking the sign of the same-order gap.",
+   "facts": [
+    "wikitext, order 2 / 50,000: I = -0.130 [-0.184, -0.076]; same-order gap (experiment 1) = +0.145 [+0.116, +0.174]; gap on matched in-training words = +0.124 [+0.089, +0.158]; on withheld matched words = -0.006 [-0.028, +0.016]; on all withheld words = -0.006 [-0.028, +0.017].",
+    "gutenberg, order 2 / 50,000: I = -0.085 [-0.123, -0.047]; same-order gap (experiment 1) = +0.174 [+0.158, +0.191]; gap on matched in-training words = +0.090 [+0.056, +0.123]; on withheld matched words = +0.005 [-0.021, +0.031]; on all withheld words = +0.005 [-0.020, +0.031].",
+    "wikitext, order 3 / 200,000: I = +0.096 [+0.056, +0.136]; same-order gap = -0.037 [-0.047, -0.027]; matched in-training = -0.024 [-0.037, -0.010]; withheld matched = +0.072 [+0.035, +0.109]; all withheld = +0.072 [+0.035, +0.109].",
+    "The sign of I is the OPPOSITE of the sign of the same-order gap in all three evaluable cells; it does not track it.",
+    "Order 2 / 50,000: I is negative because the unigram advantage seen on in-training words is absent on withheld words (gap on withheld words near zero, intervals include zero). It is NOT evidence that BPE predicts unseen words better.",
+    "Order 3 / 200,000 (WikiText): the pattern is different. The unigram tokenizer is better on withheld words (gap significantly above zero) and BPE is slightly better on matched in-training words, so the 'absent on withheld words' explanation applies to order 2 only.",
+    "Gutenberg order 3 / 200,000 is not evaluable in experiment 2, so no claim about I there."
+   ]
+  },
+  {
+   "key": "within_003_at_200k",
+   "section": 1,
+   "status": "partly wrong",
+   "level": "finding",
+   "report_sentence": "At 200,000 stored n-grams the two tokenizers are within 0.03 bits of each other.",
+   "facts": [
+    "wikitext, order 3 at 200k (experiment_1): gap -0.0368 [-0.0469, -0.0267], n=5.",
+    "wikitext, best model within 200k (experiment_1): gap +0.0263 [+0.0216, +0.0311], n=5.",
+    "wikitext, order 3 at 200k (experiment_3): gap -0.0341 [-0.0394, -0.0287], n=5.",
+    "gutenberg, order 3 at 200k (experiment_1): not evaluable (n=0).",
+    "gutenberg, best model within 200k (experiment_1): gap -0.0066 [-0.0092, -0.0040], n=5.",
+    "'Within 0.03 bits' holds for the best-model-within-200k comparison in both corpora.",
+    "It does not hold for order 3 at 200k on WikiText, where BPE is better by more than 0.03 bits in both experiment 1 and experiment 3; order 3 at 200k is not evaluable on Gutenberg."
+   ]
+  },
+  {
+   "key": "best_small_budget_cause_a",
+   "section": 1,
+   "status": "partly wrong",
+   "level": "conclusion",
+   "report_sentence": "BPE dominates at small budgets (by 0.5-1.0 bits) because its order-1 models with large vocabularies encode frequent words as single tokens, but the advantage vanishes at 200,000.",
+   "facts": [
+    "wikitext, best model within 20000: gap -0.639 [-0.687, -0.590], BPE better.",
+    "wikitext, best model within 50000: gap -1.012 [-1.055, -0.970], BPE better.",
+    "wikitext, best model within 200000: gap +0.026 [+0.022, +0.031], unigram tokenizer better.",
+    "gutenberg, best model within 20000: gap -0.669 [-0.720, -0.617], BPE better.",
+    "gutenberg, best model within 50000: gap -0.451 [-0.480, -0.422], BPE better.",
+    "gutenberg, best model within 200000: gap -0.007 [-0.009, -0.004], equivalent (significant sign: BPE lower CE).",
+    "gutenberg, budget 20000, bpe: orders selected [1], vocabulary sizes [16000] (5 replicates).",
+    "gutenberg, budget 20000, unigram: orders selected [1], vocabulary sizes [16000] (5 replicates).",
+    "gutenberg, budget 50000, bpe: orders selected [1], vocabulary sizes [32000] (5 replicates).",
+    "gutenberg, budget 50000, unigram: orders selected [2], vocabulary sizes [2200] (5 replicates).",
+    "gutenberg, budget 200000, bpe: orders selected [3], vocabulary sizes [11000, 16000] (5 replicates).",
+    "gutenberg, budget 200000, unigram: orders selected [3], vocabulary sizes [11000, 16000] (5 replicates).",
+    "wikitext, budget 20000, bpe: orders selected [1], vocabulary sizes [16000] (5 replicates).",
+    "wikitext, budget 20000, unigram: orders selected [1], vocabulary sizes [16000] (5 replicates).",
+    "wikitext, budget 50000, bpe: orders selected [1], vocabulary sizes [32000] (5 replicates).",
+    "wikitext, budget 50000, unigram: orders selected [1], vocabulary sizes [32000] (5 replicates).",
+    "wikitext, budget 200000, bpe: orders selected [2], vocabulary sizes [32000] (5 replicates).",
+    "wikitext, budget 200000, unigram: orders selected [2], vocabulary sizes [32000] (5 replicates).",
+    "At 20k and 50k the BPE lead ranges from 0.451 to 1.012 bits.",
+    "Every BPE model selected at 20k and 50k is order 1: yes. Unigram selections that are not order 1: gutenberg 50000: order 2, V=2200.",
+    "Where both tokenizers select order 1 they select the same vocabulary size, so the unigram model does not have a larger set of pieces.",
+    "Delete the causal clause: nothing in these experiments tests why BPE leads (no intervention on frequent-word single tokens), whatever the selected configurations are."
+   ]
+  },
+  {
+   "key": "best_small_budget_cause_b",
+   "section": 1,
+   "status": "partly wrong",
+   "level": "conclusion",
+   "report_sentence": "BPE dominates at the two smaller budgets (by 0.6-1.0 bits), because order-1 BPE models with large vocabularies effectively encode frequent words as single tokens and outperform the unigram tokenizer's larger set of shorter pieces.",
+   "facts": [
+    "same facts as best_small_budget_cause_a",
+    "The range 0.6-1.0 bits quoted in this sentence excludes Gutenberg at 50,000 (lead 0.451 bits)."
+   ]
+  },
+  {
+   "key": "v100_prediction",
+   "section": 1,
+   "status": "partly wrong",
+   "level": "finding",
+   "report_sentence": "The frozen prediction that the gap would be detectable at vocabulary size 100 failed.",
+   "facts": [
+    "Frozen prediction (vi), verbatim: \"(vi) Known counter-case from one pilot replicate: at V = 100 the unigram tokenizer was better at orders 2 through 4.\"",
+    "wikitext, V=100, order 1: gap +0.260 [+0.236, +0.283], n=5.",
+    "wikitext, V=100, order 2: gap +0.006 [-0.027, +0.039], n=5.",
+    "wikitext, V=100, order 3: gap +0.000 [-0.055, +0.055], n=5.",
+    "wikitext, V=100, order 4: gap +0.003 [-0.035, +0.040], n=5.",
+    "gutenberg, V=100, order 1: gap +0.443 [+0.380, +0.506], n=5.",
+    "gutenberg, V=100, order 2: gap -0.161 [-0.200, -0.123], n=5.",
+    "gutenberg, V=100, order 3: gap -0.101 [-0.180, -0.023], n=5.",
+    "gutenberg, V=100, order 4: gap -0.019 [-0.060, +0.022], n=5.",
+    "Cells of prediction (vi) with the opposite sign (BPE better): gutenberg order 2; gutenberg order 3; gutenberg order 4.",
+    "The prediction was about direction (unigram better at orders 2-4), not about the gap being detectable. Many V=100 gaps are clearly non-zero."
+   ]
+  },
+  {
+   "key": "v100_identical_vocabularies",
+   "section": 1,
+   "status": "wrong",
+   "level": "finding",
+   "report_sentence": "At that size the two tokenizers produce nearly identical vocabularies.",
+   "facts": [
+    "Across 10 corpus-replicates the two 100-piece tokenizers share 67 to 80 pieces (BPE uses 100-100, unigram 100-100 pieces on test words).",
+    "Share of test word types segmented identically: 0.407 to 0.491.",
+    "The vocabularies are not nearly identical and most words are segmented differently."
+   ]
+  },
+  {
+   "key": "type_weighted_smaller",
+   "section": 2,
+   "status": "partly wrong",
+   "level": "finding",
+   "report_sentence": "Type-weighted evaluation. Type-weighted cross-entropy makes most tokenizer differences smaller and not statistically significant.",
+   "facts": [
+    "run_grid.py:96 reduces the TRAINING and DEV counts to 0/1 for the type-weighted variant: tokenizer training, n-gram counts and discount tuning are type-weighted.",
+    "The evaluation target is still token counts y (analyse.py VARIANTS: type_weighted uses target 'y'; core.py scores with sets.y; make_sets.py: y = train + dev + test counts). The calibration exponent is also fit on token counts. So evaluation did NOT count each word type once.",
+    "Of 11 evaluable type-weighted gaps, 4 are smaller in magnitude than the token-weighted gap and 7 are larger.",
+    "8 of 11 type-weighted gaps are not significant (Holm p >= 0.05); 3 are significant: wikitext G_H_best_20k: type +0.124 [+0.086, +0.163] Holm p 0.006692 (unigram tokenizer better); token +0.047 [+0.002, +0.093] (undecided). wikitext G_H_best_50k: type +0.088 [+0.062, +0.114] Holm p 0.006555 (unigram tokenizer better); token -0.045 [-0.101, +0.011] (undecided). gutenberg G_H_best_20k: type +0.106 [+0.088, +0.124] Holm p 0.0007338 (unigram tokenizer better); token +0.014 [-0.016, +0.044] (undecided).",
+    "Order 3 / 200k on WikiText: wikitext G_H_order3_200k: type +0.038 [+0.012, +0.065] Holm p 0.09775 (undecided); token +0.072 [+0.035, +0.109] (unigram tokenizer better). Same sign under both weightings: no reversal. The type-weighted interval excludes zero although the Holm-adjusted test does not pass.",
+    "Gaps whose mean changes sign between weightings: wikitext G_H_order2_50k (token -0.006, type +0.000); wikitext G_H_best_50k (token -0.045, type +0.088); wikitext G_H_best_200k (token -0.010, type +0.014); gutenberg G_H_order2_20k (token +0.008, type -0.003)."
+   ]
+  },
+  {
+   "key": "type_weighted_order3_reversal",
+   "section": 2,
+   "status": "wrong",
+   "level": "finding",
+   "report_sentence": "The order-3 gap reverses sign under type weighting in Experiment 2 but does not reach significance.",
+   "facts": [
+    "run_grid.py:96 reduces the TRAINING and DEV counts to 0/1 for the type-weighted variant: tokenizer training, n-gram counts and discount tuning are type-weighted.",
+    "The evaluation target is still token counts y (analyse.py VARIANTS: type_weighted uses target 'y'; core.py scores with sets.y; make_sets.py: y = train + dev + test counts). The calibration exponent is also fit on token counts. So evaluation did NOT count each word type once.",
+    "Order 3 / 200k on WikiText: wikitext G_H_order3_200k: type +0.038 [+0.012, +0.065] Holm p 0.09775 (undecided); token +0.072 [+0.035, +0.109] (unigram tokenizer better). Same sign under both weightings: no reversal. The type-weighted interval excludes zero although the Holm-adjusted test does not pass.",
+    "Gaps whose mean changes sign between weightings: wikitext G_H_order2_50k (token -0.006, type +0.000); wikitext G_H_best_50k (token -0.045, type +0.088); wikitext G_H_best_200k (token -0.010, type +0.014); gutenberg G_H_order2_20k (token +0.008, type -0.003)."
+   ]
+  },
+  {
+   "key": "type_weighted_definition",
+   "section": 2,
+   "status": "partly wrong",
+   "level": "finding",
+   "report_sentence": "With type-weighted evaluation (we define type-weighted as counting each word type once rather than by token frequency), I at order 2 / 50,000 is +0.012 (WikiText) and +0.054 (Gutenberg), both not significant.",
+   "facts": [
+    "run_grid.py:96 reduces the TRAINING and DEV counts to 0/1 for the type-weighted variant: tokenizer training, n-gram counts and discount tuning are type-weighted.",
+    "The evaluation target is still token counts y (analyse.py VARIANTS: type_weighted uses target 'y'; core.py scores with sets.y; make_sets.py: y = train + dev + test counts). The calibration exponent is also fit on token counts. So evaluation did NOT count each word type once.",
+    "wikitext, I at order 2 / 50,000 under type weighting: +0.012 [-0.009, +0.034], Holm p 0.944 (undecided); token-weighted -0.130.",
+    "gutenberg, I at order 2 / 50,000 under type weighting: +0.054 [+0.016, +0.091], Holm p 0.116 (undecided); token-weighted -0.085.",
+    "Gutenberg: the 95% interval of the type-weighted I excludes zero although the Holm-adjusted p is above 0.05.",
+    "The quoted I values are correct; the definition given for 'type-weighted' is wrong for evaluation.",
+    "Type weighting of training raises CE on withheld words at order 2 / 50k by wikitext bpe: +0.151; wikitext unigram: +0.145; gutenberg bpe: +0.066; gutenberg unigram: +0.030 bits.",
+    "Across all settings, 18 of 22 CE changes have a 95% interval above zero and 0 below."
+   ]
+  },
+  {
+   "key": "pchip_method",
+   "section": 3,
+   "status": "partly wrong",
+   "level": "value",
+   "report_sentence": "Models were compared at the same n-gram order and the same number of stored n-grams, using PCHIP interpolation across vocabulary sizes to hit the target budget exactly.",
+   "facts": [
+    "All three experiments match model size by linear interpolation in ln S (S = stored n-grams) between neighbouring vocabulary sizes, not by PCHIP.",
+    "experiment 1: analyze.py crossings() computes a = (ln B - ln S_lo)/(ln S_hi - ln S_lo) and blend() takes the weighted sum.",
+    "PCHIP appears only in experiment 3, as a robustness check of the linear values (src/analyze.py interpolation_robustness, with its test and re-derivation scripts); it does not produce the reported numbers.",
+    "In experiment 3 the PCHIP and linear gaps differ by at most 0.0102 bits.",
+    "Matching is at equal n-gram order only for the fixed-order contrasts.",
+    "experiment_1/analyze.py:52: def crossings(points: Sequence[dict], grid: Sequence[int], target: float, key: str = \"S\") -> list[tuple]:",
+    "experiment_1/analyze.py:64: a = 0.0 if x0 == x1 else (math.log(target) - math.log(x0)) / (math.log(x1) - math.log(x0))",
+    "experiment_1/analyze.py:69: def blend(parts: Sequence[tuple[dict, float]], field: str) -> float:",
+    "experiment_1/analyze.py:70: return float(sum(w * p[field] for p, w in parts if w != 0.0))",
+    "experiment_2/core.py:136: lam = 0.0 if s0 == s1 else float((np.log(B) - np.log(s0)) / (np.log(s1) - np.log(s0)))",
+    "experiment_2/core.py:145: \"\"\"Scores interpolated (linearly in ln S) to B stored n-grams; None if no V pair brackets B.\"\"\"",
+    "experiment_3/src/analyze.py:180: def match_size(series: list[dict], budget: float) -> dict:",
+    "experiment_3/src/analyze.py:187: w = 0.0 if lo[\"S\"] == hi[\"S\"] else (math.log(budget) - math.log(lo[\"S\"])) / (",
+    "experiment_3/src/analyze.py:197: c[k] = None if a is None or b is None else (1 - w) * a + w * b",
+    "experiment_3/src/analyze.py:25: from scipy.interpolate import PchipInterpolator",
+    "experiment_3/src/analyze.py:244: return float(PchipInterpolator(np.log(S), np.array(y, float))(math.log(budget)))",
+    "experiment_3/src/analyze.py:247: def interpolation_robustness(points: dict, matched: dict) -> pd.DataFrame:"
+   ]
+  },
+  {
+   "key": "pchip_relies",
+   "section": 3,
+   "status": "wrong",
+   "level": "value",
+   "report_sentence": "The matched-size comparisons rely on PCHIP interpolation between vocabulary sizes.",
+   "facts": [
+    "same facts as pchip_method"
+   ]
+  },
+  {
+   "key": "corpora_revisions",
+   "section": 3,
+   "status": "partly wrong",
+   "level": "value",
+   "report_sentence": "Corpora: WikiText-103 (Salesforce/wikitext, snapshot 28973b04) and Project Gutenberg (gutenberg_english, snapshot 28973b04f28f)",
+   "facts": [
+    "WikiText (Salesforce/wikitext) revision recorded by all three experiments: b08601e04326c79dfdd32d625aee71d232d685c3.",
+    "Gutenberg (sedthh/gutenberg_english) revision recorded by all three experiments: 28973b04f28fd7be4a6186a042bc26159d4366ca.",
+    "The report gives the Gutenberg revision (28973b04) as the WikiText snapshot; that part is wrong. The Gutenberg revision is right.",
+    "Experiment 3 does not pin revisions in code; they are known from its download log."
+   ]
+  },
+  {
+   "key": "midpoint_shift_wikitext",
+   "section": 3,
+   "status": "confirmed",
+   "level": "value",
+   "report_sentence": "The order-2/20,000 gap on WikiText moved from -0.062 to -0.087 after adding midpoints, a shift of 0.025 bits that does not change the result",
+   "facts": [
+    "wikitext, order 2 / 20,000: without midpoints -0.062 (BPE better), with midpoints -0.087 (BPE better); shift -0.025.",
+    "gutenberg, order 2 / 20,000: without midpoints +0.017 (undecided), with midpoints -0.018 (undecided); shift -0.035.",
+    "Adding midpoints moved the order-2 / 20,000 gaps DOWN in both corpora (towards BPE).",
+    "On Gutenberg the sign of the mean changes (the verdict stays undecided).",
+    "Contrasts whose verdict changes with midpoints: 0."
+   ]
+  },
+  {
+   "key": "midpoint_shift_direction",
+   "section": 3,
+   "status": "wrong",
+   "level": "value",
+   "report_sentence": "midpoint vocabulary sizes were added, moving the order-2/20,000 gaps up by about 0.035 bits.",
+   "facts": [
+    "same facts as midpoint_shift_wikitext",
+    "The shift of about 0.035 bits is Gutenberg's; WikiText's is about 0.025 bits; both are downward."
+   ]
+  },
+  {
+   "key": "checks_count",
+   "section": 3,
+   "status": "partly wrong",
+   "level": "value",
+   "report_sentence": "Three of 22 checks failed.",
+   "facts": [
+    "experiment 1 results/checks.json has 25 entries; 3 have pass=false: kn_dev_worse_than_wb, incomplete_contrasts, interpolation_check; 22 pass.",
+    "kn_dev_worse_than_wb: value 0.0747, limit 0.05.",
+    "incomplete_contrasts: value 2, limit 0.",
+    "interpolation_check: value 0.05525977233142143, limit 0.01.",
+    "kn_dev_worse_than_wb is a FRACTION of (model, order) cells where tuned Kneser-Ney had higher dev cross-entropy than Witten-Bell (not a difference in bits).",
+    "incomplete_contrasts is number of primary contrasts that could not be completed.",
+    "interpolation_check is maximum interpolation error in bits."
+   ]
+  },
+  {
+   "key": "witten_bell_same",
+   "section": 3,
+   "status": "partly wrong",
+   "level": "value",
+   "report_sentence": "Witten-Bell smoothing gives the same result in every cell: the gaps differ by at most 0.002 bits from their Kneser-Ney counterparts.",
+   "facts": [
+    "Largest |WB - KN| over 11 evaluable experiment 1 contrasts is 0.0108 bits (wikitext best_B200000: KN +0.026, WB +0.037).",
+    "2 contrasts differ by more than 0.002 bits.",
+    "Contrasts whose mean changes sign: 0.",
+    "Verdict text differs in: gutenberg best_B200000: KN 'equivalent (significant sign: BPE lower CE)', WB 'equivalent'.",
+    "No difference in direction; the stated 0.002-bit bound is wrong."
+   ]
+  },
+  {
+   "key": "training_size_50k",
+   "section": 3,
+   "status": "partly wrong",
+   "level": "finding",
+   "report_sentence": "The order-2 gap at 50,000 remains positive (unigram better) but the gap shrinks from +0.145 to +0.026.",
+   "facts": [
+    "wikitext fixed_n2_B20000: 500k words +0.249 [+0.193, +0.306]; 5M words -0.087 [-0.142, -0.031].",
+    "wikitext fixed_n2_B50000: 500k words +0.026 [+0.019, +0.033]; 5M words +0.145 [+0.116, +0.174].",
+    "wikitext fixed_n3_B200000: 500k words not attainable; 5M words -0.037 [-0.047, -0.027].",
+    "wikitext best_B20000: 500k words -1.175 [-1.229, -1.121]; 5M words -0.639 [-0.687, -0.590].",
+    "wikitext best_B50000: 500k words -0.107 [-0.385, +0.172]; 5M words -1.012 [-1.055, -0.970].",
+    "wikitext best_B200000: 500k words -0.006 [-0.022, +0.011]; 5M words +0.026 [+0.022, +0.031].",
+    "gutenberg fixed_n2_B20000: 500k words +0.231 [+0.209, +0.253]; 5M words -0.018 [-0.099, +0.063].",
+    "gutenberg fixed_n2_B50000: 500k words not attainable; 5M words +0.174 [+0.158, +0.191].",
+    "gutenberg fixed_n3_B200000: 500k words not attainable; 5M words not attainable.",
+    "gutenberg best_B20000: 500k words -0.821 [-0.856, -0.785]; 5M words -0.669 [-0.720, -0.617].",
+    "gutenberg best_B50000: 500k words -0.051 [-0.075, -0.028]; 5M words -0.451 [-0.480, -0.422].",
+    "gutenberg best_B200000: 500k words -0.000 [-0.002, +0.001]; 5M words -0.007 [-0.009, -0.004].",
+    "The shrinkage at order 2 / 50,000 (+0.145 at 5M words to +0.026 at 500k) is a WikiText result only; Gutenberg at 50,000 cannot be reached with 500,000 training words.",
+    "At 20,000 stored n-grams and order 2 the WikiText gap changes sign with training size (positive at 500k, negative at 5M); on Gutenberg it is clearly positive at 500k and near zero (undecided) at 5M."
+   ]
+  },
+  {
+   "key": "marginal_max_change",
+   "section": 4,
+   "status": "confirmed",
+   "level": "value",
+   "report_sentence": "Scoring with marginal likelihood ... changes the gap by at most 0.034 bits.",
+   "facts": [
+    "Over the 5 reached primary cells |G - G_all| ranges from 0.0025 to 0.0342 bits.",
+    "The bound applies to the reached primary matched-size cells only; over all equal-vocabulary and matched-size cells of the file the largest |G - G_all| is 0.184 bits (at ('wikitext', 'equal_V', np.int64(1), np.int64(1200))).",
+    "wikitext order 2 / 20000: G -0.0647 [-0.1401, +0.0107]; G_all -0.0305, 90% interval [-0.0878, +0.0267]; |G - G_all| 0.0342; G_all mean inside 95% interval of G: yes (distance to nearest end +0.04125).",
+    "wikitext order 2 / 50000: G +0.1628 [+0.1359, +0.1898]; G_all +0.1904, 90% interval [+0.1688, +0.2120]; |G - G_all| 0.0276; G_all mean inside 95% interval of G: no (distance to nearest end -0.00059).",
+    "wikitext order 3 / 200000: G -0.0341 [-0.0394, -0.0287]; G_all -0.0316, 90% interval [-0.0365, -0.0267]; |G - G_all| 0.0025; G_all mean inside 95% interval of G: yes (distance to nearest end +0.00292).",
+    "gutenberg order 2 / 20000: G -0.0229 [-0.0860, +0.0402]; G_all -0.0038, 90% interval [-0.0511, +0.0435]; |G - G_all| 0.0191; G_all mean inside 95% interval of G: yes (distance to nearest end +0.04399).",
+    "gutenberg order 2 / 50000: G +0.1753 [+0.1565, +0.1942]; G_all +0.1856, 90% interval [+0.1725, +0.1987]; |G - G_all| 0.0103; G_all mean inside 95% interval of G: yes (distance to nearest end +0.00856).",
+    "gutenberg order 3 / 200000 is not reached."
+   ]
+  },
+  {
+   "key": "marginal_rival_cells",
+   "section": 4,
+   "status": "wrong",
+   "level": "finding",
+   "report_sentence": "The alternative explanation that the gap comes only from scoring one segmentation per word is not supported: in 0 of 3 primary WikiText cells and 0 of 2 primary Gutenberg cells does the marginal-scoring gap fall inside the matched-size confidence interval.",
+   "facts": [
+    "same facts as marginal_max_change (only the 5 lines it shares with this one, not all of its lines)",
+    "Frozen rival test, verbatim: \"If G\\_all has its 90% CI inside +-0.02 at all three primary budgets on both corpora (and order 2-3 equal-V cells agree), the gap is an artifact of scoring one segmentation per word.\"",
+    "The implemented test (src/analyze.py:609; src/analyze.py:610) asks whether the 90% interval of G_all lies inside +/-0.02, not whether G_all lies inside the interval of G.",
+    "Test actually run: passed in 0 of 3 WikiText cells and 0 of 2 reached Gutenberg cells, so the rival (artifact of one-segmentation scoring) is not supported.",
+    "Test described by the report sentence (G_all mean inside the 95% interval of G): true in 4 of 5 reached cells (WikiText 2 of 3, Gutenberg 2 of 2), so the sentence as worded is false."
+   ]
+  },
+  {
+   "key": "lost_mass_wikitext",
+   "section": 4,
+   "status": "partly wrong",
+   "level": "value",
+   "report_sentence": "On WikiText the unigram tokenizer loses 0.037 bits at 20,000 and 0.029 bits at 50,000 stored n-grams, while BPE loses less.",
+   "facts": [
+    "wikitext order 2 / 20000: BPE loses 0.0004 bits, unigram loses 0.0372 bits, unigram minus BPE 0.0368 [0.0342, 0.0394] (n=5).",
+    "wikitext order 2 / 50000: BPE loses 0.0012 bits, unigram loses 0.0305 bits, unigram minus BPE 0.0293 [0.0279, 0.0308] (n=5).",
+    "wikitext order 3 / 200000: BPE loses 0.0011 bits, unigram loses 0.0039 bits, unigram minus BPE 0.0028 [0.0024, 0.0032] (n=5).",
+    "gutenberg order 2 / 20000: BPE loses 0.0004 bits, unigram loses 0.0229 bits, unigram minus BPE 0.0226 [0.0204, 0.0247] (n=5).",
+    "gutenberg order 2 / 50000: BPE loses 0.0013 bits, unigram loses 0.0144 bits, unigram minus BPE 0.0131 [0.0116, 0.0146] (n=5).",
+    "Which quantity each quoted number rounds from: wikitext 20000 (0.037): either; wikitext 50000 (0.029): unigram minus BPE only; gutenberg 20000 (0.023): either; gutenberg 50000 (0.013): unigram minus BPE only.",
+    "So the report's four numbers are the unigram-minus-BPE differences in lost mass (the only reading that fits all four), not the unigram tokenizer's own loss; the unigram loss itself is larger by BPE's loss.",
+    "Frozen prediction P2, verbatim: \"At the three primary budgets (-log2 C\\_uni) - (-log2 C\\_BPE) > 0, and within 0.02-0.04 bits at order 2; where the unigram tokenizer is nevertheless better, CE\\_canonical widens its lead. (Partly seen in the pilot at V = 1000: C about 0.999 vs 0.980.)\"",
+    "P2 order-2 range (difference 0.02-0.04): wikitext 20000: held; wikitext 50000: held; gutenberg 20000: held; gutenberg 50000: failed."
+   ]
+  },
+  {
+   "key": "lost_mass_gutenberg",
+   "section": 4,
+   "status": "partly wrong",
+   "level": "value",
+   "report_sentence": "On Gutenberg the difference is smaller: the unigram tokenizer loses 0.023 and 0.013 bits.",
+   "facts": [
+    "same facts as lost_mass_wikitext"
+   ]
+  },
+  {
+   "key": "vocab_not_rule_50k",
+   "section": 5,
+   "status": "confirmed",
+   "level": "conclusion",
+   "report_sentence": "The gap at 50,000 comes from vocabulary, not from the segmentation rule.",
+   "facts": [
+    "At matched S=50,000, order 2 the statement holds in both corpora and under both rules; it is specific to that order and budget.",
+    "Vocabulary term has the sign of G AND larger magnitude than the segmentation-rule term, under BOTH rules, only in: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2.",
+    "Under Viterbi: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2; wikitext matched S=150000 order 3. Under longest match: gutenberg equal V=1200 order 2; gutenberg equal V=1200 order 3; gutenberg matched S=50000 order 2; gutenberg matched S=150000 order 3; wikitext equal V=1200 order 1; wikitext equal V=1200 order 2; wikitext equal V=1200 order 3; wikitext matched S=50000 order 2.",
+    "The other cells among the 13 tabulated do not support 'vocabulary, not the segmentation rule' under both rules. Gutenberg matched S=200,000 order 3 is not reached; matched-size cells exist only for orders 2 and 3.",
+    "gutenberg equal V=1200 order 1: G +0.1587; vocabulary +0.0003 / segmentation rule +0.1583 (Viterbi); vocabulary -0.1101 / rule +0.2688 (longest match); vocabulary/G = 0.00 (Viterbi).",
+    "gutenberg equal V=1200 order 2: G -0.1246; vocabulary -0.1518 / segmentation rule +0.0272 (Viterbi); vocabulary -0.2143 / rule +0.0898 (longest match); vocabulary/G = 1.22 (Viterbi).",
+    "gutenberg equal V=1200 order 3: G -0.0785; vocabulary -0.0996 / segmentation rule +0.0211 (Viterbi); vocabulary -0.1082 / rule +0.0297 (longest match); vocabulary/G = 1.27 (Viterbi).",
+    "gutenberg matched S=20000 order 2: G -0.0229; vocabulary +0.0805 / segmentation rule -0.1034 (Viterbi); vocabulary +0.0850 / rule -0.1079 (longest match); vocabulary/G = -3.52 (Viterbi).",
+    "gutenberg matched S=50000 order 2: G +0.1753; vocabulary +0.2651 / segmentation rule -0.0898 (Viterbi); vocabulary +0.2690 / rule -0.0936 (longest match); vocabulary/G = 1.51 (Viterbi).",
+    "gutenberg matched S=150000 order 3: G -0.0126; vocabulary -0.0086 / segmentation rule -0.0040 (Viterbi); vocabulary -0.0066 / rule -0.0060 (longest match); vocabulary/G = 0.68 (Viterbi).",
+    "wikitext equal V=1200 order 1: G +0.5880; vocabulary +0.3567 / segmentation rule +0.2312 (Viterbi); vocabulary +0.3047 / rule +0.2832 (longest match); vocabulary/G = 0.61 (Viterbi).",
+    "wikitext equal V=1200 order 2: G -0.0842; vocabulary -0.1407 / segmentation rule +0.0565 (Viterbi); vocabulary -0.1970 / rule +0.1129 (longest match); vocabulary/G = 1.67 (Viterbi).",
+    "wikitext equal V=1200 order 3: G -0.0669; vocabulary -0.1162 / segmentation rule +0.0493 (Viterbi); vocabulary -0.1215 / rule +0.0546 (longest match); vocabulary/G = 1.74 (Viterbi).",
+    "wikitext matched S=20000 order 2: G -0.0647; vocabulary +0.0363 / segmentation rule -0.1010 (Viterbi); vocabulary +0.0987 / rule -0.1634 (longest match); vocabulary/G = -0.56 (Viterbi).",
+    "wikitext matched S=50000 order 2: G +0.1628; vocabulary +0.3569 / segmentation rule -0.1940 (Viterbi); vocabulary +0.4018 / rule -0.2390 (longest match); vocabulary/G = 2.19 (Viterbi).",
+    "wikitext matched S=150000 order 3: G -0.0598; vocabulary -0.0338 / segmentation rule -0.0259 (Viterbi); vocabulary -0.0083 / rule -0.0515 (longest match); vocabulary/G = 0.57 (Viterbi).",
+    "wikitext matched S=200000 order 3: G -0.0341; vocabulary -0.0137 / segmentation rule -0.0204 (Viterbi); vocabulary +0.0002 / rule -0.0342 (longest match); vocabulary/G = 0.40 (Viterbi)."
+   ]
+  },
+  {
+   "key": "vocab_ratio",
+   "section": 5,
+   "status": "confirmed",
+   "level": "conclusion",
+   "report_sentence": "The vocabulary term accounts for 1.5 to 2.2 times the total gap because BPE's segmentation rule partially offsets it.",
+   "facts": [
+    "same facts as vocab_not_rule_50k (only the 16 lines it shares with this one, not all of its lines)",
+    "Holds under the main (Viterbi) rule: 1.51 to 2.19; under the longest-match check the ratio is 1.53 to 2.47",
+    "At S=50,000 order 2 the vocabulary/G ratio is 1.51 to 2.19 under Viterbi (the quoted range) and 1.53 to 2.47 under longest match; over both rules 1.51 to 2.47.",
+    "The ratio applies to that cell only. 'Offsets' follows from the additive definition (rule term = G - vocabulary term); 'because' adds no evidence."
+   ]
+  },
+  {
+   "key": "vocab_primarily_general",
+   "section": 5,
+   "status": "partly wrong",
+   "level": "conclusion",
+   "report_sentence": "comes primarily from its vocabulary, not from its segmentation rule.",
+   "facts": [
+    "same facts as vocab_not_rule_50k (only the 16 lines it shares with this one, not all of its lines)",
+    "As a general statement about the tokenizer gap it holds only in the cells listed; it fails at other budgets, orders and at equal vocabulary size."
+   ]
+  },
+  {
+   "key": "reversal_with_size",
+   "section": 5,
+   "status": "partly wrong",
+   "level": "conclusion",
+   "report_sentence": "The gap reverses sign with model size.",
+   "facts": [
+    "Same-order statement: on WikiText at order 2 the gap changes sign once, BPE better at small sizes and unigram better from about 31,623 stored n-grams on (the direction is unigram better at LARGER size, opposite to the report's pair).",
+    "On Gutenberg at order 2 the mean changes sign several times, so there is no single reversal point.",
+    "Order 2 at S=50,000: unigram better by 0.145 bits (WikiText) and 0.174 (Gutenberg).",
+    "Order 3 at S=200,000: BPE better by 0.037 bits on WikiText only; Gutenberg is not evaluable at order 3 / 200,000.",
+    "Experiment 3 (its own matching) gives order 2 at 50,000: 0.163 (WikiText), 0.175 (Gutenberg), and order 3 at 200,000 on WikiText -0.034; the upper end 0.175 and 'about 0.035' match experiment 3 to rounding better than experiment 1.",
+    "These are different n-gram orders, so the pair does not show a reversal with model size alone.",
+    "wikitext, order 2, all points (3,162 to 133,352): 1 sign change(s) (between 23,714 and 31,623). Segments: 3,162-23,714 - (5 of 8 points with interval excluding zero); 31,623-133,352 + (6 of 6 points with interval excluding zero).",
+    "wikitext, order 2, points with 5 replicates (3,162 to 133,352): 1 sign change(s) (between 23,714 and 31,623). Segments: 3,162-23,714 - (5 of 8 points with interval excluding zero); 31,623-133,352 + (6 of 6 points with interval excluding zero).",
+    "gutenberg, order 2, all points (2,371 to 100,000): 4 sign change(s) (between 3,162 and 4,217; between 4,217 and 5,623; between 7,499 and 10,000; between 17,783 and 23,714). Segments: 2,371-3,162 + (1 of 2 points with interval excluding zero); 4,217-4,217 - (0 of 1 points with interval excluding zero); 5,623-7,499 + (0 of 2 points with interval excluding zero); 10,000-17,783 - (2 of 3 points with interval excluding zero); 23,714-100,000 + (5 of 6 points with interval excluding zero).",
+    "gutenberg, order 2, points with 5 replicates (2,371 to 100,000): 4 sign change(s) (between 3,162 and 4,217; between 4,217 and 5,623; between 7,499 and 10,000; between 17,783 and 23,714). Segments: 2,371-3,162 + (1 of 2 points with interval excluding zero); 4,217-4,217 - (0 of 1 points with interval excluding zero); 5,623-7,499 + (0 of 2 points with interval excluding zero); 10,000-17,783 - (2 of 3 points with interval excluding zero); 23,714-100,000 + (5 of 6 points with interval excluding zero).",
+    "wikitext, order 1, points with 5 replicates (1,000 to 23,714): means range -0.878 to +0.612; sign changes: between 4,217 and 5,623.",
+    "gutenberg, order 1, points with 5 replicates (1,000 to 23,714): means range -0.859 to +0.195; sign changes: between 2,371 and 3,162.",
+    "wikitext, order 3, points with 5 replicates (56,234 to 237,137): means range -0.054 to +0.001; sign changes: between 56,234 and 74,989; between 74,989 and 100,000.",
+    "gutenberg, order 3, points with 5 replicates (31,623 to 177,828): means range -0.046 to -0.006; sign changes: none."
+   ]
+  },
+  {
+   "key": "reversal_50k_value",
+   "section": 5,
+   "status": "confirmed",
+   "level": "value",
+   "report_sentence": "At 50,000 stored n-grams and order 2, the unigram tokenizer is better by 0.145 to 0.175 bits per word.",
+   "facts": [
+    "same facts as reversal_with_size (only the 12 lines it shares with this one, not all of its lines)",
+    "Exact values 0.1449 (WikiText) and 0.1742 (Gutenberg)."
+   ]
+  },
+  {
+   "key": "reversal_200k_value",
+   "section": 5,
+   "status": "partly wrong",
+   "level": "value",
+   "report_sentence": "At 200,000 stored n-grams and order 3, BPE is better by about 0.035 bits.",
+   "facts": [
+    "same facts as reversal_with_size (only the 12 lines it shares with this one, not all of its lines)",
+    "The value is right for WikiText; it must be restricted to WikiText."
+   ]
+  },
+  {
+   "key": "strategy_hypothesis",
+   "section": 6,
+   "status": "wrong",
+   "level": "conclusion",
+   "report_sentence": "The hypothesis predicts that the BPE-vs-unigram gap in held-out cross-entropy depends on n-gram order and is confined to context-truncated words.",
+   "facts": [
+    "This sentence states a hypothesis that was abandoned after the pilot, before the three experiments; the report presents it as the current strategy.",
+    "Objection 1 that ended it: the order-2 BPE advantage seen at equal vocabulary size reverses once model size is matched (in the pilot, copied values). In experiment 1 the reversal appears at 50,000 stored n-grams but NOT at 20,000 (WikiText: BPE still lower; Gutenberg: interval includes zero), see the matched-size facts.",
+    "Objection 2: 'confined to context-truncated words' is mostly algebra: without smoothing a word of at most n-1 pieces gets probability count(w)/N under any segmentation (checked in all 400 exp1 main units, max error 7.1e-15 bits).",
+    "Replacement explanations tested: (1) model size, (2) remembered versus new words, (3) segmentation rule or single-segmentation scoring.",
+    "Pilot (copied, not recomputed; Witten-Bell, 3 replicates, V=1,000, order 2), equal vocabulary: G = -0.085, -0.117, -0.087.",
+    "Pilot (copied, not recomputed; Witten-Bell, 3 replicates, V=1,000, order 2), equal stored n-grams: G = +0.143, +0.096, +0.112.",
+    "Round-1 strategy record (not re-verifiable here): unigram better by 0.08 to 0.14 bits at order 2 with 50,000 stored n-grams and BPE better on unseen words by 0.14 to 0.24 bits, 3 of 3 replicates. The copied equal-n-gram values range from +0.096 to +0.143, so the quoted lower end 0.08 does not match the copied minimum.",
+    "Outcome 1, model size (exp1):",
+    "wikitext, matched 20000 stored n-grams, order 2: G = -0.0868 [-0.1423, -0.0313].",
+    "wikitext, matched 50000 stored n-grams, order 2: G = +0.1449 [+0.1156, +0.1742].",
+    "wikitext, matched 200000 stored n-grams, order 3: G = -0.0368 [-0.0469, -0.0267].",
+    "wikitext, equal V, order 2: V=330: -0.0648 [-0.1112, -0.0185]; V=1000: -0.0905 [-0.1201, -0.0608]; V=3300: -0.0099 [-0.0239, +0.0040].",
+    "gutenberg, matched 20000 stored n-grams, order 2: G = -0.0178 [-0.0988, +0.0632].",
+    "gutenberg, matched 50000 stored n-grams, order 2: G = +0.1742 [+0.1579, +0.1905].",
+    "gutenberg, matched 200000 stored n-grams, order 3: G = not evaluable.",
+    "gutenberg, equal V, order 2: V=330: -0.2061 [-0.2191, -0.1931]; V=1000: -0.1137 [-0.1233, -0.1040]; V=3300: -0.0512 [-0.0671, -0.0353].",
+    "Outcome 2, remembered versus new words (exp2): at order 2 / 50,000 the gap on withheld words is near zero and I is negative because unigram is better on the matched in-training words; the sign of I reverses at order 3 / 200k on WikiText.",
+    "wikitext, order 2 / 20k: G on withheld words (H) +0.0033 [-0.0191, +0.0258]; G on matched withheld (Hm) +0.0032 [-0.0190, +0.0254]; G on matched in-training (Im) -0.0008 [-0.0250, +0.0234]; I = G(Hm) - G(Im) +0.0040 [-0.0324, +0.0404].",
+    "wikitext, order 2 / 50k: G on withheld words (H) -0.0057 [-0.0282, +0.0169]; G on matched withheld (Hm) -0.0062 [-0.0284, +0.0160]; G on matched in-training (Im) +0.1236 [+0.0891, +0.1581]; I = G(Hm) - G(Im) -0.1298 [-0.1836, -0.0759].",
+    "wikitext, order 3 / 200k: G on withheld words (H) +0.0719 [+0.0351, +0.1088]; G on matched withheld (Hm) +0.0722 [+0.0353, +0.1090]; G on matched in-training (Im) -0.0238 [-0.0372, -0.0103]; I = G(Hm) - G(Im) +0.0959 [+0.0558, +0.1361].",
+    "gutenberg, order 2 / 20k: G on withheld words (H) +0.0081 [-0.0242, +0.0404]; G on matched withheld (Hm) +0.0075 [-0.0250, +0.0401]; G on matched in-training (Im) +0.0127 [-0.0114, +0.0369]; I = G(Hm) - G(Im) -0.0052 [-0.0503, +0.0398].",
+    "gutenberg, order 2 / 50k: G on withheld words (H) +0.0054 [-0.0199, +0.0307]; G on matched withheld (Hm) +0.0047 [-0.0215, +0.0309]; G on matched in-training (Im) +0.0896 [+0.0560, +0.1231]; I = G(Hm) - G(Im) -0.0849 [-0.1226, -0.0471].",
+    "gutenberg, order 3 / 200k: G on withheld words (H) not evaluable; G on matched withheld (Hm) not evaluable; G on matched in-training (Im) not evaluable; I = G(Hm) - G(Im) not evaluable.",
+    "Outcome 3, segmentation rule / single-segmentation scoring (exp3):",
+    "wikitext, order 2 at 20000: G -0.0647 [-0.1401, +0.0107]; vocab_viterbi +0.0363 [-0.0373, +0.1098]; seg_viterbi -0.1010 [-0.1153, -0.0867]; vocab_longest +0.0987 [+0.0304, +0.1670]; seg_longest -0.1634 [-0.1877, -0.1391]; G_all -0.0305 [-0.1052, +0.0441]; G_minus_Gall -0.0342 [-0.0380, -0.0303].",
+    "wikitext, order 2 at 50000: G +0.1628 [+0.1359, +0.1898]; vocab_viterbi +0.3569 [+0.3206, +0.3932]; seg_viterbi -0.1940 [-0.2069, -0.1812]; vocab_longest +0.4018 [+0.3693, +0.4343]; seg_longest -0.2390 [-0.2470, -0.2310]; G_all +0.1904 [+0.1622, +0.2186]; G_minus_Gall -0.0276 [-0.0291, -0.0260].",
+    "wikitext, order 3 at 200000: G -0.0341 [-0.0394, -0.0287]; vocab_viterbi -0.0137 [-0.0220, -0.0053]; seg_viterbi -0.0204 [-0.0249, -0.0159]; vocab_longest +0.0002 [-0.0077, +0.0080]; seg_longest -0.0342 [-0.0401, -0.0284]; G_all -0.0316 [-0.0380, -0.0252]; G_minus_Gall -0.0025 [-0.0051, +0.0002].",
+    "gutenberg, order 2 at 20000: G -0.0229 [-0.0860, +0.0402]; vocab_viterbi +0.0805 [+0.0211, +0.1399]; seg_viterbi -0.1034 [-0.1089, -0.0979]; vocab_longest +0.0850 [+0.0364, +0.1336]; seg_longest -0.1079 [-0.1266, -0.0892]; G_all -0.0038 [-0.0654, +0.0578]; G_minus_Gall -0.0191 [-0.0214, -0.0168].",
+    "gutenberg, order 2 at 50000: G +0.1753 [+0.1565, +0.1942]; vocab_viterbi +0.2651 [+0.2470, +0.2831]; seg_viterbi -0.0898 [-0.0955, -0.0840]; vocab_longest +0.2690 [+0.2582, +0.2797]; seg_longest -0.0936 [-0.1060, -0.0812]; G_all +0.1856 [+0.1686, +0.2027]; G_minus_Gall -0.0103 [-0.0128, -0.0078].",
+    "gutenberg, order 3 at 200000: not evaluable in experiment 3.",
+    "The pilot's unseen-word score (unconditional surprisal of naturally unseen words, Witten-Bell) is not exp2's score (conditional cross-entropy on deliberately withheld words). The pilot's BPE advantage on unseen words did not appear in exp2's score (see G on withheld words).",
+    "Post hoc, wikitext, order 2 / 20k: unconditional surprisal of the withheld words, BPE minus unigram (Kneser-Ney, exp2) = -0.1133 [-0.2465, +0.0198].",
+    "Post hoc, wikitext, order 2 / 50k: unconditional surprisal of the withheld words, BPE minus unigram (Kneser-Ney, exp2) = -0.1399 [-0.2360, -0.0439].",
+    "Post hoc, wikitext, order 3 / 200k: unconditional surprisal of the withheld words, BPE minus unigram (Kneser-Ney, exp2) = +0.8267 [+0.6390, +1.0144].",
+    "Post hoc, gutenberg, order 2 / 20k: unconditional surprisal of the withheld words, BPE minus unigram (Kneser-Ney, exp2) = -0.0466 [-0.2397, +0.1466].",
+    "Post hoc, gutenberg, order 2 / 50k: unconditional surprisal of the withheld words, BPE minus unigram (Kneser-Ney, exp2) = -0.0971 [-0.2356, +0.0414].",
+    "Post hoc, gutenberg, order 3 / 200k: unconditional surprisal of the withheld words, BPE minus unigram (Kneser-Ney, exp2) = not evaluable."
+   ]
+  },
+  {
+   "key": "strategy_order23_bpe_better",
+   "section": 6,
+   "status": "wrong",
+   "level": "conclusion",
+   "report_sentence": "At orders 2 and 3 BPE outperforms the unigram tokenizer, because the canonical property of BPE reduces to a pairwise test on adjacent tokens, so an order-2 model assigns almost no probability to non-canonical token sequences.",
+   "facts": [
+    "same facts as strategy_hypothesis (only the 14 lines it shares with this one, not all of its lines)",
+    "'BPE outperforms at orders 2 and 3' does not hold: the sign depends on model size, order, corpus and word set.",
+    "exp1 (all words), wikitext, equal V = 1,000 and 3,300, orders 3-6: G ranges from -0.0708 to +0.0014; of 8 95% intervals 0 lie above zero (unigram better), 3 below zero (BPE better), 5 include zero.",
+    "exp1 (all words), gutenberg, equal V = 1,000 and 3,300, orders 3-6: G ranges from -0.0797 to -0.0001; of 8 95% intervals 0 lie above zero (unigram better), 4 below zero (BPE better), 4 include zero.",
+    "exp2 (withheld words only, post hoc), wikitext, equal V = 1,000 and 3,300, orders 3-5: G ranges from +0.0327 to +0.0848; 6 of 6 intervals above zero, 0 below. The sign differs from experiment 1's all-word score.",
+    "exp2 (withheld words only, post hoc), gutenberg, equal V = 1,000 and 3,300, orders 3-5: G ranges from +0.0447 to +0.0745; 6 of 6 intervals above zero, 0 below. The sign differs from experiment 1's all-word score.",
+    "The canonicality mechanism stated here was not established by the experiments as the cause of a gap; see exp3's segmentation terms and G_all."
+   ]
+  },
+  {
+   "key": "strategy_high_order_gap_vanishes",
+   "section": 6,
+   "status": "wrong",
+   "level": "conclusion",
+   "report_sentence": "At high order the model sees the word's whole token prefix and the gap vanishes.",
+   "facts": [
+    "At orders 3 and above the data do not show a gap that uniformly vanishes: several cells exclude zero, with the sign depending on which words are scored (and some cells include zero).",
+    "exp1 (all words), wikitext, equal V = 1,000 and 3,300, orders 3-6: G ranges from -0.0708 to +0.0014; of 8 95% intervals 0 lie above zero (unigram better), 3 below zero (BPE better), 5 include zero.",
+    "exp1 (all words), gutenberg, equal V = 1,000 and 3,300, orders 3-6: G ranges from -0.0797 to -0.0001; of 8 95% intervals 0 lie above zero (unigram better), 4 below zero (BPE better), 4 include zero.",
+    "exp2 (withheld words only, post hoc), wikitext, equal V = 1,000 and 3,300, orders 3-5: G ranges from +0.0327 to +0.0848; 6 of 6 intervals above zero, 0 below. The sign differs from experiment 1's all-word score.",
+    "exp2 (withheld words only, post hoc), gutenberg, equal V = 1,000 and 3,300, orders 3-5: G ranges from +0.0447 to +0.0745; 6 of 6 intervals above zero, 0 below. The sign differs from experiment 1's all-word score.",
+    "This does not test orders above 6, and equal vocabulary is not equal model size."
+   ]
+  },
+  {
+   "key": "baselines_missing",
+   "section": 7,
+   "status": "missing content",
+   "level": "finding",
+   "report_sentence": null,
+   "facts": [
+    "Lookup table beats both subword models (95% intervals of both differences above zero) in: gutenberg 20000; gutenberg 50000; wikitext 50000.",
+    "At budget 200,000 the lookup table is well below the budget: wikitext 118,705; gutenberg 79,240 stored items, because the training vocabulary is exhausted; the comparison there is not size-matched.",
+    "The tokenizer gap is 1.0% to 36.1% of the gain of subword over character models.",
+    "wikitext, budget 20000: CE char largest-order 17.05 (order 3), char interpolated 16.27, BPE 12.71, unigram 13.35, lookup table 12.81 (actual size 20,000); G -0.639; BPE - lookup -0.096 [-0.111, -0.081], unigram - lookup +0.542 [+0.497, +0.588]; tokenizer gap as share of gain over characters 14.7% (largest order) / 17.9% (interpolated). The lookup table does not beat both subword models.",
+    "wikitext, budget 50000: CE char largest-order 17.05 (order 3), char interpolated 14.89, BPE 12.09, unigram 13.10, lookup table 11.76 (actual size 50,000); G -1.012; BPE - lookup +0.331 [+0.318, +0.345], unigram - lookup +1.344 [+1.290, +1.398]; tokenizer gap as share of gain over characters 20.4% (largest order) / 36.1% (interpolated). The lookup table beats BOTH subword models.",
+    "wikitext, budget 200000: CE char largest-order 14.17 (order 4), char interpolated 12.73, BPE 11.45, unigram 11.42, lookup table 11.48 (actual size 118,705); G +0.026; BPE - lookup -0.026 [-0.033, -0.020], unigram - lookup -0.053 [-0.061, -0.044]; tokenizer gap as share of gain over characters 1.0% (largest order) / 2.0% (interpolated). The lookup table does not beat both subword models.",
+    "gutenberg, budget 20000: CE char largest-order 14.52 (order 3), char interpolated 13.45, BPE 11.25, unigram 11.92, lookup table 11.13 (actual size 20,000); G -0.669; BPE - lookup +0.115 [+0.097, +0.133], unigram - lookup +0.784 [+0.727, +0.841]; tokenizer gap as share of gain over characters 20.4% (largest order) / 30.3% (interpolated). The lookup table beats BOTH subword models.",
+    "gutenberg, budget 50000: CE char largest-order 14.52 (order 3), char interpolated 12.29, BPE 10.80, unigram 11.25, lookup table 10.57 (actual size 50,000); G -0.451; BPE - lookup +0.235 [+0.225, +0.244], unigram - lookup +0.685 [+0.656, +0.715]; tokenizer gap as share of gain over characters 12.1% (largest order) / 30.3% (interpolated). The lookup table beats BOTH subword models.",
+    "gutenberg, budget 200000: CE char largest-order 10.99 (order 5), char interpolated 10.83, BPE 10.42, unigram 10.42, lookup table 10.48 (actual size 79,240); G -0.007; BPE - lookup -0.068 [-0.077, -0.058], unigram - lookup -0.061 [-0.071, -0.051]; tokenizer gap as share of gain over characters 1.2% (largest order) / 1.6% (interpolated). The lookup table does not beat both subword models."
+   ]
+  },
+  {
+   "key": "char_models_across_experiments",
+   "section": 7,
+   "status": "missing content",
+   "level": "value",
+   "report_sentence": null,
+   "facts": [
+    "gutenberg: at equal order (1-7) the character-model CE of experiments 1 and 3 differ by at most 2.5e-12 bits and the stored n-gram counts by at most 0.0e+00.",
+    "wikitext: at equal order (1-7) the character-model CE of experiments 1 and 3 differ by at most 1.6e-10 bits and the stored n-gram counts by at most 0.0e+00."
+   ]
+  },
+  {
+   "key": "exp2_missing_record",
+   "section": 8,
+   "status": "missing content",
+   "level": "finding",
+   "report_sentence": null,
+   "facts": [
+    "wikitext G_H_order2_20k: +0.0033 [-0.0191, +0.0258], Holm p 1, undecided.",
+    "wikitext G_H_order2_50k: -0.0057 [-0.0282, +0.0169], Holm p 1, undecided.",
+    "wikitext G_H_order3_200k: +0.0719 [+0.0351, +0.1088], Holm p 0.0394, unigram tokenizer better.",
+    "wikitext G_H_best_20k: +0.0474 [+0.0017, +0.0930], Holm p 0.269, undecided.",
+    "wikitext G_H_best_50k: -0.0452 [-0.1012, +0.0107], Holm p 0.441, undecided.",
+    "wikitext G_H_best_200k: -0.0096 [-0.0511, +0.0320], Holm p 1, undecided.",
+    "wikitext I_order2_20k: +0.0040 [-0.0324, +0.0404], Holm p 1, undecided.",
+    "wikitext I_order2_50k: -0.1298 [-0.1836, -0.0759], Holm p 0.0234, significantly negative.",
+    "wikitext I_order3_200k: +0.0959 [+0.0558, +0.1361], Holm p 0.0234, significantly positive.",
+    "gutenberg G_H_order2_20k: +0.0081 [-0.0242, +0.0404], Holm p 1, undecided.",
+    "gutenberg G_H_order2_50k: +0.0054 [-0.0199, +0.0307], Holm p 1, undecided.",
+    "gutenberg G_H_order3_200k: not evaluable.",
+    "gutenberg G_H_best_20k: +0.0139 [-0.0163, +0.0440], Holm p 1, undecided.",
+    "gutenberg G_H_best_50k: +0.0333 [+0.0077, +0.0589], Holm p 0.158, undecided.",
+    "gutenberg G_H_best_200k: +0.0597 [+0.0364, +0.0831], Holm p 0.0187, unigram tokenizer better.",
+    "gutenberg I_order2_20k: -0.0052 [-0.0503, +0.0398], Holm p 1, undecided.",
+    "gutenberg I_order2_50k: -0.0849 [-0.1226, -0.0471], Holm p 0.0268, significantly negative.",
+    "gutenberg I_order3_200k: not evaluable.",
+    "wikitext, order 2 / 50k: types seen 100+ times (count in all splits) contribute -0.1604 to I = -0.1298; the other bands contribute between +0.0030 and +0.0130.",
+    "gutenberg, order 2 / 50k: types seen 100+ times (count in all splits) contribute -0.1265 to I = -0.0849; the other bands contribute between +0.0025 and +0.0183.",
+    "wikitext, I at order 2 / 50k, primary: -0.1298 [-0.1836, -0.0759], 95% interval excludes zero, Holm p 0.0234 (significant).",
+    "gutenberg, I at order 2 / 50k, primary: -0.0849 [-0.1226, -0.0471], 95% interval excludes zero, Holm p 0.0268 (significant).",
+    "wikitext, I at order 2 / 50k, witten_bell: -0.1269 [-0.1815, -0.0723], 95% interval excludes zero, Holm p 0.0268 (significant).",
+    "gutenberg, I at order 2 / 50k, witten_bell: -0.0702 [-0.1139, -0.0265], 95% interval excludes zero, Holm p 0.1 (NOT significant).",
+    "wikitext, I at order 2 / 50k, y_devtest: -0.0716 [-0.1073, -0.0359], 95% interval excludes zero, Holm p 0.0458 (significant).",
+    "gutenberg, I at order 2 / 50k, y_devtest: -0.0295 [-0.0764, +0.0175], 95% interval INCLUDES zero, Holm p 1 (NOT significant).",
+    "wikitext, I at order 2 / 50k, doc_count: -0.1010 [-0.1549, -0.0471], 95% interval excludes zero, Holm p 0.052 (NOT significant).",
+    "gutenberg, I at order 2 / 50k, doc_count: -0.0960 [-0.1260, -0.0660], 95% interval excludes zero, Holm p 0.00797 (significant).",
+    "wikitext, I at order 2 / 50k, retuned discounts: -0.1402 [-0.1969, -0.0835], 95% interval excludes zero.",
+    "gutenberg, I at order 2 / 50k, retuned discounts: -0.0941 [-0.1358, -0.0524], 95% interval excludes zero.",
+    "wikitext, I at order 2 / 50k, type_weighted: +0.0123 [-0.0093, +0.0339], 95% interval INCLUDES zero, Holm p 0.944 (NOT significant).",
+    "gutenberg, I at order 2 / 50k, type_weighted: +0.0537 [+0.0161, +0.0912], 95% interval excludes zero, Holm p 0.116 (NOT significant).",
+    "Score definition: CE(E) = - sum_{w in E} f(w) log2 Q_a(w); f(w) = y(w) / sum_{v in E} y(v); Q_a(w) = P(w)^a / sum_{v in E} P(v)^a; y(w) = count of w in train+dev+test documents; P = the piece n-gram model's word probability (trained without the withheld types); one exponent a in [0,5] (extended to [0,10] if at the upper end) minimises CE on the development half: withheld development-half types for E = withheld test half (H), the matched sets' own development halves for Hm and Im. G = CE(BPE) - CE(unigram); I = G(Hm) - G(Im). Matched pairs: same floor(log2 y) bin, word length equal or else within one letter, without replacement.",
+    "The frequency target y is the count over train, development and test documents together, not the test count alone (the y_devtest variant drops the training documents from y).",
+    "wikitext: share of withheld word types segmented identically by the two tokenizers (vocabulary nearest 50k n-grams): 0.241.",
+    "wikitext: share of matched in-training word types segmented identically by the two tokenizers (vocabulary nearest 50k n-grams): 0.243.",
+    "gutenberg: share of withheld word types segmented identically by the two tokenizers (vocabulary nearest 50k n-grams): 0.205.",
+    "gutenberg: share of matched in-training word types segmented identically by the two tokenizers (vocabulary nearest 50k n-grams): 0.202.",
+    "wikitext: unigram marks the suffix boundary in 69% of those types, BPE in 43%; mean log2 probability difference unigram minus BPE is -0.198 where only BPE marks it and +0.056 where only unigram marks it (no causal claim).",
+    "gutenberg: unigram marks the suffix boundary in 66% of those types, BPE in 28%; mean log2 probability difference unigram minus BPE is -0.295 where only BPE marks it and +0.068 where only unigram marks it (no causal claim).",
+    "wikitext, best model within 20k, withheld words, bpe minus character model: -0.0529 [-0.0688, -0.0371].",
+    "wikitext, best model within 20k, withheld words, unigram minus character model: -0.1003 [-0.1417, -0.0590].",
+    "wikitext, best model within 50k, withheld words, bpe minus character model: -0.1467 [-0.1679, -0.1255].",
+    "wikitext, best model within 50k, withheld words, unigram minus character model: -0.1014 [-0.1462, -0.0567].",
+    "wikitext, best model within 200k, withheld words, bpe minus character model: +0.0159 [-0.0352, +0.0670].",
+    "wikitext, best model within 200k, withheld words, unigram minus character model: +0.0255 [-0.0091, +0.0601].",
+    "gutenberg, best model within 20k, withheld words, bpe minus character model: -0.0521 [-0.0674, -0.0368].",
+    "gutenberg, best model within 20k, withheld words, unigram minus character model: -0.0660 [-0.0951, -0.0369].",
+    "gutenberg, best model within 50k, withheld words, bpe minus character model: +0.0436 [-0.0952, +0.1824].",
+    "gutenberg, best model within 50k, withheld words, unigram minus character model: +0.0103 [-0.1239, +0.1445].",
+    "gutenberg, best model within 200k, withheld words, bpe minus character model: +0.1550 [+0.1333, +0.1767].",
+    "gutenberg, best model within 200k, withheld words, unigram minus character model: +0.0953 [+0.0762, +0.1143].",
+    "Placebo (swap withheld label within pairs), wikitext I_order2_50k: raw p<0.05 in 4.8% of draws, p<0.05/9 in 0.4%, |mean| >= observed (-0.1298) in 0.0%.",
+    "Placebo (swap withheld label within pairs), gutenberg I_order2_50k: raw p<0.05 in 4.2% of draws, p<0.05/9 in 0.8%, |mean| >= observed (-0.0849) in 0.0%.",
+    "Placebo (swap tokenizer label word by word), wikitext G_H_order2_50k: raw p<0.05 in 3.6% of draws, p<0.05/9 in 0.4%, |mean| >= observed (-0.0057) in 61.2%.",
+    "Placebo (swap tokenizer label word by word), wikitext G_H_order3_200k: raw p<0.05 in 6.0% of draws, p<0.05/9 in 0.6%, |mean| >= observed (+0.0719) in 0.0%.",
+    "Placebo (swap tokenizer label word by word), gutenberg G_H_best_200k: raw p<0.05 in 6.2% of draws, p<0.05/9 in 0.8%, |mean| >= observed (+0.0597) in 0.0%."
+   ]
+  },
+  {
+   "key": "exp3_cells_table",
+   "section": 9,
+   "status": "missing content",
+   "level": "value",
+   "report_sentence": null,
+   "facts": [
+    "exp3 wikitext, order 2, 20000 stored n-grams (primary): CE BPE 15.3777, unigram 15.4424, G -0.065 [-0.140, +0.011]; all segmentations CE 15.3755 / 15.4061, gap -0.031 [-0.105, +0.044]; 5 replicates.",
+    "exp3 wikitext, order 2, 50000 stored n-grams (primary): CE BPE 13.6298, unigram 13.4670, G +0.163 [+0.136, +0.190]; all segmentations CE 13.6229 / 13.4325, gap +0.190 [+0.162, +0.219]; 5 replicates.",
+    "exp3 wikitext, order 2, 150000: not reached in any replicate.",
+    "exp3 wikitext, order 2, 200000: not reached in any replicate.",
+    "exp3 wikitext, order 3, 20000: not reached in any replicate.",
+    "exp3 wikitext, order 3, 50000: not reached in any replicate.",
+    "exp3 wikitext, order 3, 150000 stored n-grams (exploratory): CE BPE 12.3027, unigram 12.3625, G -0.060 [-0.083, -0.036]; all segmentations CE 12.2964 / 12.3544, gap -0.058 [-0.084, -0.032]; 5 replicates.",
+    "exp3 wikitext, order 3, 200000 stored n-grams (primary): CE BPE 11.7516, unigram 11.7856, G -0.034 [-0.039, -0.029]; all segmentations CE 11.7413 / 11.7729, gap -0.032 [-0.038, -0.025]; 5 replicates.",
+    "exp3 gutenberg, order 2, 20000 stored n-grams (primary): CE BPE 12.7976, unigram 12.8204, G -0.023 [-0.086, +0.040]; all segmentations CE 12.7955 / 12.7993, gap -0.004 [-0.065, +0.058]; 5 replicates.",
+    "exp3 gutenberg, order 2, 50000 stored n-grams (primary): CE BPE 11.3757, unigram 11.2004, G +0.175 [+0.156, +0.194]; all segmentations CE 11.3688 / 11.1832, gap +0.186 [+0.169, +0.203]; 5 replicates.",
+    "exp3 gutenberg, order 2, 150000: not reached in any replicate.",
+    "exp3 gutenberg, order 2, 200000: not reached in any replicate.",
+    "exp3 gutenberg, order 3, 20000: not reached in any replicate.",
+    "exp3 gutenberg, order 3, 50000: not reached in any replicate.",
+    "exp3 gutenberg, order 3, 150000 stored n-grams (exploratory): CE BPE 10.5077, unigram 10.5203, G -0.013 [-0.016, -0.009]; all segmentations CE 10.5004 / 10.5108, gap -0.010 [-0.014, -0.007]; 5 replicates.",
+    "exp3 gutenberg, order 3, 200000: not reached in any replicate."
+   ]
+  },
+  {
+   "key": "exp1_predictions_iv_v",
+   "section": 9,
+   "status": "missing content",
+   "level": "finding",
+   "report_sentence": null,
+   "facts": [
+    "wikitext prediction (iv), equal V=1,000 order 2: G = -0.090, predicted range -0.12 to -0.08, held.",
+    "wikitext prediction (v), order 1, V = 220, 330, 500, 750, 1000: G from +0.353 to +0.615 (predicted 0.3 to 0.6); sign as predicted in 5 of 5, inside range in 3 of 5.",
+    "wikitext order-1 equal-V gap over all V: maximum +0.630 at V=866; negative (BPE better) at V = [7500, 11000, 16000, 24000, 32000].",
+    "gutenberg prediction (iv), equal V=1,000 order 2: G = -0.114, predicted range -0.12 to -0.08, held.",
+    "gutenberg prediction (v), order 1, V = 220, 330, 500, 750, 1000: G from +0.195 to +0.247 (predicted 0.3 to 0.6); sign as predicted in 5 of 5, inside range in 0 of 5.",
+    "gutenberg order-1 equal-V gap over all V: maximum +0.443 at V=100; negative (BPE better) at V = [3300, 5000, 7500, 11000, 16000, 24000, 32000]."
+   ]
+  },
+  {
+   "key": "exp1_separate_marker",
+   "section": 9,
+   "status": "missing content",
+   "level": "finding",
+   "report_sentence": null,
+   "facts": [
+    "wikitext fixed_n2_B20000, replicate 0: separate end-of-word marker G = +0.404, attached marker G = -0.059.",
+    "wikitext fixed_n2_B50000, replicate 0: separate end-of-word marker G = +0.478, attached marker G = +0.171.",
+    "wikitext fixed_n3_B200000, replicate 0: separate end-of-word marker G = -0.124, attached marker G = -0.042.",
+    "wikitext best_B20000, replicate 0: separate end-of-word marker G = -0.526, attached marker G = -0.609.",
+    "wikitext best_B50000, replicate 0: separate end-of-word marker G = +0.482, attached marker G = -0.974.",
+    "wikitext best_B200000, replicate 0: separate end-of-word marker G = -0.129, attached marker G = +0.024.",
+    "gutenberg fixed_n2_B20000, replicate 0: separate end-of-word marker G = +0.178, attached marker G = -0.066.",
+    "gutenberg fixed_n2_B50000, replicate 0: separate end-of-word marker G = +0.201, attached marker G = +0.155.",
+    "gutenberg fixed_n3_B200000, replicate 0: separate end-of-word marker G = -0.033, attached marker G = not evaluable.",
+    "gutenberg best_B20000, replicate 0: separate end-of-word marker G = +0.062, attached marker G = -0.665.",
+    "gutenberg best_B50000, replicate 0: separate end-of-word marker G = +0.200, attached marker G = -0.436.",
+    "gutenberg best_B200000, replicate 0: separate end-of-word marker G = -0.021, attached marker G = -0.009.",
+    "One replicate only, no interval: the separate-marker result is indicative."
+   ]
+  },
+  {
+   "key": "exp1_compressed_size",
+   "section": 9,
+   "status": "missing content",
+   "level": "finding",
+   "report_sentence": null,
+   "facts": [
+    "wikitext fixed_n2_B20000: matched stored n-grams G -0.087 [-0.142, -0.031] (n=5); matched compressed bytes G -0.086 [-0.153, -0.019] (n=5).",
+    "wikitext fixed_n2_B50000: matched stored n-grams G +0.145 [+0.116, +0.174] (n=5); matched compressed bytes G +0.097 [+0.001, +0.194] (n=5).",
+    "wikitext fixed_n3_B200000: matched stored n-grams G -0.037 [-0.047, -0.027] (n=5); matched compressed bytes G -0.021 [-0.056, +0.013] (n=5).",
+    "wikitext best_B20000: matched stored n-grams G -0.639 [-0.687, -0.590] (n=5); matched compressed bytes G -0.196 [-0.224, -0.169] (n=5).",
+    "wikitext best_B50000: matched stored n-grams G -1.012 [-1.055, -0.970] (n=5); matched compressed bytes G -0.639 [-0.687, -0.590] (n=5).",
+    "wikitext best_B200000: matched stored n-grams G +0.026 [+0.022, +0.031] (n=5); matched compressed bytes G -0.001 [-0.007, +0.006] (n=5).",
+    "gutenberg fixed_n2_B20000: matched stored n-grams G -0.018 [-0.099, +0.063] (n=5); matched compressed bytes G -0.038 [-0.100, +0.023] (n=5).",
+    "gutenberg fixed_n2_B50000: matched stored n-grams G +0.174 [+0.158, +0.191] (n=5); matched compressed bytes G +0.145 [+0.102, +0.188] (n=5).",
+    "gutenberg fixed_n3_B200000: matched stored n-grams G not evaluable (n=0); matched compressed bytes G +0.003 (no interval) (n=1).",
+    "gutenberg best_B20000: matched stored n-grams G -0.669 [-0.720, -0.617] (n=5); matched compressed bytes G -0.345 [-0.383, -0.307] (n=5).",
+    "gutenberg best_B50000: matched stored n-grams G -0.451 [-0.480, -0.422] (n=5); matched compressed bytes G -0.175 [-0.495, +0.145] (n=5).",
+    "gutenberg best_B200000: matched stored n-grams G -0.007 [-0.009, -0.004] (n=5); matched compressed bytes G -0.007 [-0.009, -0.004] (n=5)."
+   ]
+  },
+  {
+   "key": "exp1_bootstrap_intervals",
+   "section": 9,
+   "status": "missing content",
+   "level": "value",
+   "report_sentence": null,
+   "facts": [
+    "Bootstrap resampling unit: test documents, resampled with replacement within each replicate (1,000 draws, same draws for both tokenizers); the gap is averaged over the 5 replicates in each draw. It reflects test-document sampling for fixed trained models and interpolation weights, not variation between training sets.",
+    "Gutenberg order 2 at 20,000: mean -0.0178; t interval [-0.0988, +0.0632]; bootstrap [-0.0237, -0.0127].",
+    "Contrasts where the two intervals disagree about zero: gutenberg fixed_n2_B20000 (t [-0.099, +0.063], bootstrap [-0.024, -0.013])."
+   ]
+  },
+  {
+   "key": "exp3_discounts_on_bound",
+   "section": 9,
+   "status": "missing content",
+   "level": "value",
+   "report_sentence": null,
+   "facts": [
+    "812 of 1600 Kneser-Ney grid rows (filter: type == 'grid' and smoothing == 'kn', including the character-model condition) have at least one tuned discount on a bound; without the character model 776 of 1530."
+   ]
+  },
+  {
+   "key": "gutenberg_o3_saturation",
+   "section": 10,
+   "status": "confirmed",
+   "level": "value",
+   "report_sentence": "BPE order-3 models on Gutenberg saturate near 188,000 stored n-grams at the largest vocabulary tested.",
+   "facts": [
+    "exp1 (main): at the largest vocabulary tested (32,000) Gutenberg BPE order-3 models store 178,012 to 187,880 n-grams over the 5 replicates; the maximum at any V is 189,083; all below 200,000.",
+    "exp1 unigram order-3 models reach 200,000 in 2 of 5 replicates (maximum 204,521), BPE in 0 of 5, so the cell is lost because of BPE.",
+    "exp3 Gutenberg BPE order 3 reaches at most 185,258 (largest V 9,000)."
+   ]
+  },
+  {
+   "key": "gutenberg_o3_more_V",
+   "section": 10,
+   "status": "confirmed",
+   "level": "finding",
+   "report_sentence": "Adding vocabulary sizes did not help.",
+   "facts": [
+    "same facts as gutenberg_o3_saturation"
+   ]
+  },
+  {
+   "key": "gutenberg_o3_no_result",
+   "section": 10,
+   "status": "partly wrong",
+   "level": "finding",
+   "report_sentence": "This cell has no result in any experiment.",
+   "facts": [
+    "Primary specification (attached marker, matched stored n-grams): results in exp1 0 replicates, exp3 0 replicate-tokenizer rows, exp2 0.",
+    "True for that exact cell, but variant results at this budget and results at nearby sizes exist.",
+    "Separate-marker variant of exp1 (replicate 0 only) does reach the size: G = -0.0333.",
+    "exp1 at the compressed-byte budget equivalent to 200,000 n-grams has G = +0.0034 from 1 replicate(s) (2 of 10 byte values available; incomplete).",
+    "exp3, order 3 at 150,000 (all words): Gutenberg G -0.0126 [-0.0160, -0.0092], WikiText -0.0598 [-0.0835, -0.0360].",
+    "exp1, order 3 at 177,828 (all words): Gutenberg G -0.0151 [-0.0160, -0.0143].",
+    "exp2, order 3 at 100,000 (withheld words, post hoc): Gutenberg G +0.0314 [+0.0061, +0.0567], I +0.0465 [+0.0091, +0.0840].",
+    "exp2 scores withheld words with models trained without them, so its sign is not comparable with the other two."
+   ]
+  },
+  {
+   "key": "exp1_vs_exp3_disagreement",
+   "section": 11,
+   "status": "missing content",
+   "level": "conclusion",
+   "report_sentence": null,
+   "facts": [
+    "Training word counts are identical in experiments 1 and 3 for 10 of 10 corpus-replicates (stored hashes agree and were recomputed from experiment 1's count files).",
+    "At V=150 (the only shared vocabulary size), orders 1-3, both tokenizers, the largest |test CE difference| is 1.71e-13 bits and the largest |difference in stored n-grams| is 0.",
+    "Character-model mean CE differs by at most 1.65e-10 bits over orders 1-7.",
+    "SentencePiece training options that differ between the two codes: 0.",
+    "Discount tuning uses the same objective, bounds, start and maxfun=150; the fallback after a failed L-BFGS-B run differs (restart then Powell maxfev 4000 in exp1; Powell maxfev 150 in exp3).",
+    "Verdict rules differ: exp1 Holm over 6 contrasts per corpus; exp3 Holm over 9 decomposition-term tests, with G itself judged by its 95% interval (both first apply the +/-0.02 equivalence check).",
+    "Vocabulary grids differ: exp1 17 sizes from 60 to 32000 plus added midpoints; exp3 8 sizes on WikiText and 9 on Gutenberg.",
+    "wikitext order 2 at 20000: exp1 -0.0868 [-0.1423, -0.0313], exp1 without midpoints -0.0622 [-0.1127, -0.0117], exp3 -0.0647 [-0.1401, +0.0107], pooled -0.0876 [-0.1449, -0.0302]; exp3-exp1 paired +0.0221 [-0.0027, +0.0470]; zero outside exp1; zero inside exp3; zero outside pooled; verdict: explained by the vocabulary grid.",
+    "wikitext order 2 at 50000: exp1 +0.1449 [+0.1156, +0.1742], exp1 without midpoints +0.1362 [+0.1080, +0.1645], exp3 +0.1628 [+0.1359, +0.1898], pooled +0.1471 [+0.1113, +0.1829]; exp3-exp1 paired +0.0179 [-0.0135, +0.0494]; zero outside exp1; zero outside exp3; zero outside pooled; verdict: explained by the vocabulary grid.",
+    "wikitext order 3 at 200000: exp1 -0.0368 [-0.0469, -0.0267], exp1 without midpoints -0.0393 [-0.0484, -0.0302], exp3 -0.0341 [-0.0394, -0.0287], pooled -0.0368 [-0.0474, -0.0263]; exp3-exp1 paired +0.0027 [-0.0037, +0.0092]; zero outside exp1; zero outside exp3; zero outside pooled; verdict: explained by the vocabulary grid.",
+    "gutenberg order 2 at 20000: exp1 -0.0178 [-0.0988, +0.0632], exp1 without midpoints +0.0170 [-0.0361, +0.0701], exp3 -0.0229 [-0.0860, +0.0402], pooled -0.0153 [-0.0894, +0.0587]; exp3-exp1 paired -0.0051 [-0.0332, +0.0230]; zero inside exp1; zero inside exp3; zero inside pooled; verdict: explained by the vocabulary grid.",
+    "gutenberg order 2 at 50000: exp1 +0.1742 [+0.1579, +0.1905], exp1 without midpoints +0.1742 [+0.1579, +0.1905], exp3 +0.1753 [+0.1565, +0.1942], pooled +0.1737 [+0.1581, +0.1893]; exp3-exp1 paired +0.0011 [-0.0042, +0.0064]; zero outside exp1; zero outside exp3; zero outside pooled; verdict: explained by the vocabulary grid.",
+    "gutenberg order 3 at 200000: not evaluable (replicates reached: exp1 0, exp3 0, pooled 0).",
+    "Cells explained by the vocabulary grid: 5; implementation or tuning: 0; unexplained: 0 (of 5 cells evaluable in both; Gutenberg order 3 at 200,000 is not evaluable).",
+    "Limit: the two pipelines can be compared directly only at one small vocabulary size (V=150); 'explained by the vocabulary grid' rests on that and does not test the pipelines at large V.",
+    "The decision rule was fixed before pooled values were computed but after round-1 results had been seen; it is not a blind pre-registration.",
+    "Largest shift from an experiment's own mean to the pooled mean: 0.0229 bits (exp1 0.0025, exp3 0.0229).",
+    "Keeping exp3's point instead of exp1's at V=150 changes pooled G by at most 0.00e+00 bits.",
+    "Removing exp1's configured-V skip rule changes nothing for exp1's own reproduction.",
+    "Exploratory: exp3 points against exp1's interpolated curve have max |residual| 0.0729 bits, 32% of residuals positive, 1 of 450 larger than exp1's own max interpolation error 0.0553; curvature makes interpolation errors one-signed, so sign consistency proves nothing."
+   ]
+  },
+  {
+   "key": "equal_vocabulary_vs_yavuz",
+   "section": 12,
+   "status": "missing content",
+   "level": "finding",
+   "report_sentence": null,
+   "facts": [
+    "Yavuz, Meister and Pimentel (arXiv:2609.19145) find that bottom-up (BPE-style) search gives lower bits per byte in most conditions for 100M-1B parameter Transformers at equal vocabulary sizes 8k/32k/128k (as described in the evaluation brief; the arXiv abstract and main text were read to check this summary, not the appendices).",
+    "This study differs: count-based n-gram models over subword pieces of isolated words, smaller vocabulary range, bits per word token; it also compares at matched stored n-grams, where the winner can differ. Only the direction is compared; it is neither a replication nor a contradiction.",
+    "All V, exp1 gutenberg order 1 (all test words; V 60-32000): 18 cells, G>0 in 11, G<0 in 7; 95% interval above zero 11, below zero 7.",
+    "All V, exp1 gutenberg order 2 (all test words; V 60-32000): 18 cells, G>0 in 5, G<0 in 13; 95% interval above zero 3, below zero 12.",
+    "All V, exp1 gutenberg order 3 (all test words; V 60-32000): 18 cells, G>0 in 0, G<0 in 18; 95% interval above zero 0, below zero 18.",
+    "All V, exp1 gutenberg order 4 (all test words; V 60-32000): 18 cells, G>0 in 0, G<0 in 18; 95% interval above zero 0, below zero 15.",
+    "All V, exp1 gutenberg order 5 (all test words; V 60-32000): 18 cells, G>0 in 2, G<0 in 16; 95% interval above zero 0, below zero 10.",
+    "All V, exp1 gutenberg order 6 (all test words; V 60-32000): 18 cells, G>0 in 3, G<0 in 15; 95% interval above zero 0, below zero 9.",
+    "All V, exp1 wikitext order 1 (all test words; V 60-32000): 21 cells, G>0 in 16, G<0 in 5; 95% interval above zero 16, below zero 5.",
+    "All V, exp1 wikitext order 2 (all test words; V 60-32000): 21 cells, G>0 in 8, G<0 in 13; 95% interval above zero 7, below zero 12.",
+    "All V, exp1 wikitext order 3 (all test words; V 60-32000): 21 cells, G>0 in 3, G<0 in 18; 95% interval above zero 1, below zero 11.",
+    "All V, exp1 wikitext order 4 (all test words; V 60-32000): 21 cells, G>0 in 6, G<0 in 15; 95% interval above zero 1, below zero 7.",
+    "All V, exp1 wikitext order 5 (all test words; V 60-32000): 21 cells, G>0 in 7, G<0 in 14; 95% interval above zero 1, below zero 8.",
+    "All V, exp1 wikitext order 6 (all test words; V 60-32000): 21 cells, G>0 in 9, G<0 in 12; 95% interval above zero 1, below zero 7.",
+    "All V, exp2 gutenberg order 1 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 4, G<0 in 9; 95% interval above zero 2, below zero 3.",
+    "All V, exp2 gutenberg order 2 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 9, G<0 in 4; 95% interval above zero 3, below zero 0.",
+    "All V, exp2 gutenberg order 3 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 13, G<0 in 0; 95% interval above zero 11, below zero 0.",
+    "All V, exp2 gutenberg order 4 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 13, G<0 in 0; 95% interval above zero 13, below zero 0.",
+    "All V, exp2 gutenberg order 5 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 13, G<0 in 0; 95% interval above zero 13, below zero 0.",
+    "All V, exp2 wikitext order 1 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 7, G<0 in 6; 95% interval above zero 3, below zero 1.",
+    "All V, exp2 wikitext order 2 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 7, G<0 in 6; 95% interval above zero 3, below zero 0.",
+    "All V, exp2 wikitext order 3 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 11, G<0 in 2; 95% interval above zero 10, below zero 0.",
+    "All V, exp2 wikitext order 4 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 13, G<0 in 0; 95% interval above zero 13, below zero 0.",
+    "All V, exp2 wikitext order 5 (withheld words (post hoc); V 100-12000): 13 cells, G>0 in 13, G<0 in 0; 95% interval above zero 13, below zero 0.",
+    "All V, exp3 gutenberg order 1 (all test words; V 150-9000): 9 cells, G>0 in 6, G<0 in 3; 95% interval above zero 6, below zero 3.",
+    "All V, exp3 gutenberg order 2 (all test words; V 150-9000): 9 cells, G>0 in 1, G<0 in 8; 95% interval above zero 1, below zero 8.",
+    "All V, exp3 gutenberg order 3 (all test words; V 150-9000): 9 cells, G>0 in 0, G<0 in 9; 95% interval above zero 0, below zero 9.",
+    "All V, exp3 wikitext order 1 (all test words; V 150-6000): 8 cells, G>0 in 7, G<0 in 1; 95% interval above zero 7, below zero 1.",
+    "All V, exp3 wikitext order 2 (all test words; V 150-6000): 8 cells, G>0 in 1, G<0 in 7; 95% interval above zero 1, below zero 6.",
+    "All V, exp3 wikitext order 3 (all test words; V 150-6000): 8 cells, G>0 in 0, G<0 in 8; 95% interval above zero 0, below zero 6.",
+    "V >= 7,500, exp1 gutenberg order 1 (all test words; V 7500-32000): 5 cells, G>0 in 0, G<0 in 5; 95% interval above zero 0, below zero 5.",
+    "V >= 7,500, exp1 gutenberg order 2 (all test words; V 7500-32000): 5 cells, G>0 in 4, G<0 in 1; 95% interval above zero 3, below zero 0.",
+    "V >= 7,500, exp1 gutenberg order 3 (all test words; V 7500-32000): 5 cells, G>0 in 0, G<0 in 5; 95% interval above zero 0, below zero 5.",
+    "V >= 7,500, exp1 gutenberg order 4 (all test words; V 7500-32000): 5 cells, G>0 in 0, G<0 in 5; 95% interval above zero 0, below zero 4.",
+    "V >= 7,500, exp1 gutenberg order 5 (all test words; V 7500-32000): 5 cells, G>0 in 1, G<0 in 4; 95% interval above zero 0, below zero 4.",
+    "V >= 7,500, exp1 gutenberg order 6 (all test words; V 7500-32000): 5 cells, G>0 in 1, G<0 in 4; 95% interval above zero 0, below zero 4.",
+    "V >= 7,500, exp1 wikitext order 1 (all test words; V 7500-32000): 5 cells, G>0 in 0, G<0 in 5; 95% interval above zero 0, below zero 5.",
+    "V >= 7,500, exp1 wikitext order 2 (all test words; V 7500-32000): 5 cells, G>0 in 5, G<0 in 0; 95% interval above zero 5, below zero 0.",
+    "V >= 7,500, exp1 wikitext order 3 (all test words; V 7500-32000): 5 cells, G>0 in 1, G<0 in 4; 95% interval above zero 0, below zero 0.",
+    "V >= 7,500, exp1 wikitext order 4 (all test words; V 7500-32000): 5 cells, G>0 in 3, G<0 in 2; 95% interval above zero 0, below zero 0.",
+    "V >= 7,500, exp1 wikitext order 5 (all test words; V 7500-32000): 5 cells, G>0 in 3, G<0 in 2; 95% interval above zero 0, below zero 1.",
+    "V >= 7,500, exp1 wikitext order 6 (all test words; V 7500-32000): 5 cells, G>0 in 3, G<0 in 2; 95% interval above zero 0, below zero 1.",
+    "V >= 7,500, exp2 gutenberg order 1 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp2 gutenberg order 2 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp2 gutenberg order 3 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp2 gutenberg order 4 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp2 gutenberg order 5 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp2 wikitext order 1 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp2 wikitext order 2 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp2 wikitext order 3 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp2 wikitext order 4 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp2 wikitext order 5 (withheld words (post hoc); V 8000-12000): 2 cells, G>0 in 2, G<0 in 0; 95% interval above zero 2, below zero 0.",
+    "V >= 7,500, exp3 gutenberg order 1 (all test words; V 9000-9000): 1 cells, G>0 in 0, G<0 in 1; 95% interval above zero 0, below zero 1.",
+    "V >= 7,500, exp3 gutenberg order 2 (all test words; V 9000-9000): 1 cells, G>0 in 1, G<0 in 0; 95% interval above zero 1, below zero 0.",
+    "V >= 7,500, exp3 gutenberg order 3 (all test words; V 9000-9000): 1 cells, G>0 in 0, G<0 in 1; 95% interval above zero 0, below zero 1.",
+    "Total exp1, all V: 234 cells, G>0 70, G<0 164, interval above zero 41, below zero 121.",
+    "Total exp1, V >= 7,500: 60 cells, G>0 21, G<0 39, interval above zero 8, below zero 29.",
+    "Total exp2, all V: 130 cells, G>0 103, G<0 27, interval above zero 84, below zero 4.",
+    "Total exp2, V >= 7,500: 20 cells, G>0 20, G<0 0, interval above zero 20, below zero 0.",
+    "Total exp3, all V: 51 cells, G>0 15, G<0 36, interval above zero 15, below zero 33.",
+    "Total exp3, V >= 7,500: 3 cells, G>0 1, G<0 2, interval above zero 1, below zero 2."
+   ]
+  },
+  {
+   "key": "traceability",
+   "section": 13,
+   "status": "missing content",
+   "level": "value",
+   "report_sentence": null,
+   "facts": [
+    "exp1: frozen prediction file SHA-256 5bb29cb81a02efec605819204f88b81495c00cfbcda13d92a37a11d5deb2d079 matches the expected value (from evaluation brief).",
+    "exp2: frozen prediction file SHA-256 df727bca3c36e7f2056abb795bc912b84bc06c3a484cdcfb6f1959626ba2568e matches the expected value (from evaluation brief).",
+    "exp3: frozen prediction file SHA-256 267c29e6f5b3ef5aee55ad4033d77a6887001e5fbc2848abbfe06bc7d3c6bd27 matches the expected value (from results/predictions_frozen.sha256).",
+    "A matching hash shows the file is the one referred to; it does not by itself prove when it was written.",
+    "Reserved, unused text: 11,665 WikiText-103 articles and 694 Gutenberg books.",
+    "Id scheme, checked in the three preparation scripts: a WikiText id is the 0-based article index in heading order over the two raw training files (same heading pattern); a Gutenberg id is the dataset's text_id. The schemes are comparable (experiment 3's script does not pin the dataset revisions that experiments 1 and 2 pin; the article count 29,443 is asserted).",
+    "exp1, wikitext: 11,369 ids, 0 of them in the reserved list.",
+    "exp2, wikitext: 11,369 ids, 0 of them in the reserved list.",
+    "exp3, wikitext: 11,369 ids, 0 of them in the reserved list.",
+    "exp1, gutenberg: 3,250 ids, 0 of them in the reserved list.",
+    "exp2, gutenberg: 3,250 ids, 0 of them in the reserved list.",
+    "exp3, gutenberg: 3,250 ids, 0 of them in the reserved list.",
+    "exp1 pilot list, wikitext: 6,409 ids, 0 of them in the reserved list.",
+    "exp2 pilot list, wikitext: 6,409 ids, 0 of them in the reserved list.",
+    "exp3 pilot list, wikitext: 6,409 ids, 0 of them in the reserved list.",
+    "Experiments 1 and 3 used identical document id sets.",
+    "The WikiText reserved list is identical to the unused lists of experiments 1 and 2.",
+    "The later (round-2) experiments are the ones that consume this reserved text; this evaluation read only the id lists."
+   ]
+  }
+ ],
+ "disagreements": [
+  "experiment_2 README states -0.127 for the Gutenberg 100+ band part of I at order 2/50k; results/secondary_bands.csv gives -0.12648 (rounds to -0.126)",
+  "experiment_1 README states -0.35 for Gutenberg best-within-20,000 at matched compressed bytes; compressed_contrasts.csv gives -0.34490 (rounds to -0.34)"
+ ],
+ "not_reproduced": [
+  {
+   "experiment": "experiment_2",
+   "corpus": "wikitext",
+   "setting": "order2_50k",
+   "quantity": "type minus token CE_H, unigram",
+   "expected": "+0.15",
+   "value": 0.1449853272269216,
+   "claimed_by": "review"
+  },
+  {
+   "experiment": "experiment_1",
+   "corpus": "wikitext",
+   "setting": "order 3 / 200000",
+   "quantity": "BPE lead order 3 at 200k",
+   "expected": "0.035",
+   "value": 0.0367938368775504,
+   "claimed_by": "report"
+  },
+  {
+   "experiment": "exp2",
+   "corpus": "gutenberg",
+   "setting": "order2_50k band 100+",
+   "quantity": "I_part",
+   "expected": "-0.127",
+   "value": -0.1264814964626199,
+   "claimed_by": "review"
+  },
+  {
+   "experiment": "exp1",
+   "corpus": "gutenberg",
+   "setting": "best_B20000",
+   "quantity": "G at matched compressed bytes",
+   "expected": "-0.35",
+   "value": -0.3449026719759882,
+   "claimed_by": "review"
+  }
+ ]
+}

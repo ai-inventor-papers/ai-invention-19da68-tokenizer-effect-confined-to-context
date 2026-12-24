@@ -1,0 +1,36 @@
+status,corpus,setting,set,metric,r0,r1,r2,r3,r4,mean,ci95_lo,ci95_hi,n_reps
+descriptive secondary,wikitext,order2_50k,H,share_identical_types,0.237864,0.235379,0.267191,0.222222,0.24271,0.241073,0.220643,0.261503,5
+descriptive secondary,wikitext,order2_50k,Im,share_identical_types,0.243025,0.239482,0.261773,0.227568,0.243125,0.242994,0.22775,0.258239,5
+descriptive secondary,gutenberg,order2_50k,H,share_identical_types,0.197116,0.20377,0.206829,0.211208,0.20621,0.205026,0.198604,0.211449,5
+descriptive secondary,gutenberg,order2_50k,Im,share_identical_types,0.193229,0.209246,0.206044,0.202276,0.199161,0.201991,0.194289,0.209694,5
+descriptive secondary,wikitext,order2_50k,H,share_identical_tokens,0.278889,0.273,0.28965,0.253538,0.260489,0.271113,0.253234,0.288992,5
+descriptive secondary,wikitext,order2_50k,Im,share_identical_tokens,0.21603,0.215378,0.235158,0.20524,0.196838,0.213729,0.195901,0.231556,5
+descriptive secondary,gutenberg,order2_50k,H,share_identical_tokens,0.212715,0.195135,0.201859,0.203112,0.218238,0.206212,0.194795,0.217628,5
+descriptive secondary,gutenberg,order2_50k,Im,share_identical_tokens,0.230191,0.217376,0.266744,0.235083,0.234334,0.236746,0.214133,0.259358,5
+descriptive secondary,wikitext,order2_50k,H,V_nearest_bpe,1000,1000,1000,1000,1000,1000,1000,1000,5
+descriptive secondary,wikitext,order2_50k,Im,V_nearest_bpe,1000,1000,1000,1000,1000,1000,1000,1000,5
+descriptive secondary,gutenberg,order2_50k,H,V_nearest_bpe,2200,2200,2200,2200,2200,2200,2200,2200,5
+descriptive secondary,gutenberg,order2_50k,Im,V_nearest_bpe,2200,2200,2200,2200,2200,2200,2200,2200,5
+descriptive secondary,wikitext,order2_50k,H,pieces_per_word_types_bpe,4.09511,4.08817,4.06305,4.06015,4.083,4.0779,4.05863,4.09717,5
+descriptive secondary,wikitext,order2_50k,Im,pieces_per_word_types_bpe,4.09061,4.06001,4.0456,4.05072,4.07116,4.06362,4.04133,4.08591,5
+descriptive secondary,gutenberg,order2_50k,H,pieces_per_word_types_bpe,3.44262,3.42766,3.41484,3.42266,3.39879,3.42131,3.40124,3.44139,5
+descriptive secondary,gutenberg,order2_50k,Im,pieces_per_word_types_bpe,3.38976,3.38512,3.38919,3.39426,3.36701,3.38507,3.3719,3.39824,5
+descriptive secondary,wikitext,order2_50k,H,pieces_per_word_tokens_bpe,3.25908,3.23271,3.28288,3.2286,3.19451,3.23956,3.19812,3.28099,5
+descriptive secondary,wikitext,order2_50k,Im,pieces_per_word_tokens_bpe,3.1791,3.17268,3.17008,3.15367,3.12736,3.16058,3.13475,3.18641,5
+descriptive secondary,gutenberg,order2_50k,H,pieces_per_word_tokens_bpe,2.73804,2.73147,2.71358,2.6793,2.71161,2.7148,2.68642,2.74318,5
+descriptive secondary,gutenberg,order2_50k,Im,pieces_per_word_tokens_bpe,2.32915,2.381,2.35928,2.3022,2.3873,2.35179,2.30727,2.3963,5
+descriptive secondary,wikitext,order2_50k,H,V_nearest_unigram,1500,1500,1500,1500,1500,1500,1500,1500,5
+descriptive secondary,wikitext,order2_50k,Im,V_nearest_unigram,1500,1500,1500,1500,1500,1500,1500,1500,5
+descriptive secondary,gutenberg,order2_50k,H,V_nearest_unigram,3300,3300,3300,3300,3300,3300,3300,3300,5
+descriptive secondary,gutenberg,order2_50k,Im,V_nearest_unigram,3300,3300,3300,3300,3300,3300,3300,3300,5
+descriptive secondary,wikitext,order2_50k,H,pieces_per_word_types_unigram,4.06681,4.07578,4.03608,4.07632,4.06246,4.06349,4.04309,4.08388,5
+descriptive secondary,wikitext,order2_50k,Im,pieces_per_word_types_unigram,4.04238,4.04159,4.01655,4.06117,4.02866,4.03807,4.01733,4.05881,5
+descriptive secondary,gutenberg,order2_50k,H,pieces_per_word_types_unigram,3.59954,3.57527,3.54487,3.58848,3.53295,3.56822,3.53294,3.6035,5
+descriptive secondary,gutenberg,order2_50k,Im,pieces_per_word_types_unigram,3.49536,3.48867,3.45382,3.50018,3.44536,3.47668,3.44534,3.50802,5
+descriptive secondary,wikitext,order2_50k,H,pieces_per_word_tokens_unigram,3.29317,3.33963,3.32828,3.352,3.24058,3.31073,3.25494,3.36653,5
+descriptive secondary,wikitext,order2_50k,Im,pieces_per_word_tokens_unigram,2.84646,2.96488,2.92725,2.96064,2.81776,2.9034,2.81964,2.98716,5
+descriptive secondary,gutenberg,order2_50k,H,pieces_per_word_tokens_unigram,2.93573,2.86778,2.85748,2.89544,2.87417,2.88612,2.84761,2.92463,5
+descriptive secondary,gutenberg,order2_50k,Im,pieces_per_word_tokens_unigram,2.23779,2.26999,2.19986,2.24936,2.20853,2.23311,2.19714,2.26907,5
+# source: experiment_2/results/secondary_tokenizer_overlap.csv
+# columns: set H = withheld test half, Im = matched in-training; share_identical_types = share of types with identical piece sequences
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled

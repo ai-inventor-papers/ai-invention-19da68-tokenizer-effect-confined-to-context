@@ -1,0 +1,10 @@
+corpus,contrast,original_grid_mean_gap_bits,original_grid_ci95_low,original_grid_ci95_high,original_grid_verdict,all_units_mean_gap_bits,all_units_ci95_low,all_units_ci95_high,all_units_verdict,mean_gap_difference_bits,status
+wikitext,fixed_n2_B20000,-0.0622198,-0.112702,-0.011738,BPE better,-0.0868312,-0.142322,-0.0313401,BPE better,-0.0246114,post hoc
+wikitext,fixed_n2_B50000,0.136247,0.107985,0.164508,unigram tokenizer better,0.144902,0.115604,0.1742,unigram tokenizer better,0.00865529,post hoc
+wikitext,fixed_n3_B200000,-0.0392961,-0.0483925,-0.0301997,BPE better,-0.0367938,-0.0468659,-0.0267217,BPE better,0.00250227,post hoc
+gutenberg,fixed_n2_B20000,0.016995,-0.0361469,0.070137,undecided,-0.017784,-0.0987615,0.0631935,undecided,-0.034779,post hoc
+gutenberg,fixed_n2_B50000,0.174221,0.157937,0.190504,unigram tokenizer better,0.174221,0.157937,0.190504,unigram tokenizer better,0,post hoc
+gutenberg,fixed_n3_B200000,,,,incomplete,,,,incomplete,,post hoc
+# source: experiment_1/results/interp_sensitivity.csv
+# columns: original_grid_* = without added midpoints; all_units_* = with them; difference = with - without
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled

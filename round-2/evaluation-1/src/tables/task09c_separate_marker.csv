@@ -1,0 +1,15 @@
+status,corpus,replicate,contrast,gap_bits_dollar_separate,gap_bits_main,dollar_separate_minus_main_bits
+"secondary, one replicate, no interval",wikitext,0,fixed_n2_B20000,0.404195,-0.0587047,0.462899
+"secondary, one replicate, no interval",wikitext,0,fixed_n2_B50000,0.477805,0.17121,0.306595
+"secondary, one replicate, no interval",wikitext,0,fixed_n3_B200000,-0.12434,-0.0423958,-0.0819441
+"secondary, one replicate, no interval",wikitext,0,best_B20000,-0.526029,-0.608871,0.0828419
+"secondary, one replicate, no interval",wikitext,0,best_B50000,0.48192,-0.973593,1.45551
+"secondary, one replicate, no interval",wikitext,0,best_B200000,-0.129435,0.024082,-0.153517
+"secondary, one replicate, no interval",gutenberg,0,fixed_n2_B20000,0.178075,-0.0659906,0.244065
+"secondary, one replicate, no interval",gutenberg,0,fixed_n2_B50000,0.201489,0.155258,0.0462307
+"secondary, one replicate, no interval",gutenberg,0,fixed_n3_B200000,-0.0333312,,
+"secondary, one replicate, no interval",gutenberg,0,best_B20000,0.0621618,-0.665272,0.727434
+"secondary, one replicate, no interval",gutenberg,0,best_B50000,0.200474,-0.435699,0.636174
+"secondary, one replicate, no interval",gutenberg,0,best_B200000,-0.0205503,-0.00854551,-0.0120048
+# source: experiment_1/results/dsep.csv
+# columns: status, corpus, replicate, contrast, gap_bits_dollar_separate, gap_bits_main, dollar_separate_minus_main_bits

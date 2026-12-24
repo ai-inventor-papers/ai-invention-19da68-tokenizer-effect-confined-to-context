@@ -1,0 +1,178 @@
+[1] exp1 G wikitext order 2 at 20000 | published -0.08683 [-0.14232, -0.03134] | derived -0.08683 [-0.14232, -0.03134] | match yes
+[1] exp1 G wikitext order 2 at 50000 | published +0.14490 [+0.11560, +0.17420] | derived +0.14490 [+0.11560, +0.17420] | match yes
+[1] exp1 G wikitext order 3 at 200000 | published -0.03679 [-0.04687, -0.02672] | derived -0.03679 [-0.04687, -0.02672] | match yes
+[1] exp1 G gutenberg order 2 at 20000 | published -0.01778 [-0.09876, +0.06319] | derived -0.01778 [-0.09876, +0.06319] | match yes
+[1] exp1 G gutenberg order 2 at 50000 | published +0.17422 [+0.15794, +0.19050] | derived +0.17422 [+0.15794, +0.19050] | match yes
+[1] exp1 G gutenberg order 3 at 200000 | published not evaluable | derived unattainable (largest BPE S 189083) | match yes
+[2] exp2 wikitext order2_20k interaction I | published +0.00400 [-0.03241, +0.04042] | derived +0.00400 [-0.03241, +0.04042] | match yes
+[2] exp2 wikitext order2_50k G on matched withheld words | published -0.00616 [-0.02835, +0.01603] | derived -0.00616 [-0.02835, +0.01603] | match yes
+[2] exp2 wikitext order2_50k G on matched in-training words | published +0.12359 [+0.08906, +0.15813] | derived +0.12359 [+0.08906, +0.15813] | match yes
+[2] exp2 wikitext order2_50k interaction I | published -0.12976 [-0.18361, -0.07590] | derived -0.12976 [-0.18361, -0.07590] | match yes
+[2] exp2 wikitext order3_200k G on matched withheld words | published +0.07218 [+0.03530, +0.10905] | derived +0.07218 [+0.03530, +0.10905] | match yes
+[2] exp2 wikitext order3_200k G on matched in-training words | published -0.02375 [-0.03716, -0.01034] | derived -0.02375 [-0.03716, -0.01034] | match yes
+[2] exp2 wikitext order3_200k interaction I | published +0.09593 [+0.05575, +0.13610] | derived +0.09593 [+0.05575, +0.13610] | match yes
+[2] exp2 gutenberg order2_20k interaction I | published -0.00524 [-0.05029, +0.03981] | derived -0.00524 [-0.05029, +0.03981] | match yes
+[2] exp2 gutenberg order2_50k G on matched withheld words | published +0.00469 [-0.02148, +0.03087] | derived +0.00469 [-0.02148, +0.03087] | match yes
+[2] exp2 gutenberg order2_50k G on matched in-training words | published +0.08957 [+0.05600, +0.12314] | derived +0.08957 [+0.05600, +0.12314] | match yes
+[2] exp2 gutenberg order2_50k interaction I | published -0.08488 [-0.12262, -0.04713] | derived -0.08488 [-0.12262, -0.04713] | match yes
+[3] exp3 lost mass bpe wikitext order 2 at 20000 | published 0.00041238 | derived 0.00041238 | match yes
+[3] exp3 lost mass unigram wikitext order 2 at 20000 | published 0.0372224 | derived 0.0372224 | match yes
+[3] exp3 lost mass bpe wikitext order 2 at 50000 | published 0.00122056 | derived 0.00122056 | match yes
+[3] exp3 lost mass unigram wikitext order 2 at 50000 | published 0.0305335 | derived 0.0305335 | match yes
+[3] exp3 lost mass bpe wikitext order 3 at 200000 | published 0.00110842 | derived 0.00110842 | match yes
+[3] exp3 lost mass unigram wikitext order 3 at 200000 | published 0.00393043 | derived 0.00393043 | match yes
+[3] exp3 lost mass bpe gutenberg order 2 at 20000 | published 0.000370007 | derived 0.000370007 | match yes
+[3] exp3 lost mass unigram gutenberg order 2 at 20000 | published 0.0229355 | derived 0.0229355 | match yes
+[3] exp3 lost mass bpe gutenberg order 2 at 50000 | published 0.00125884 | derived 0.00125884 | match yes
+[3] exp3 lost mass unigram gutenberg order 2 at 50000 | published 0.0143521 | derived 0.0143521 | match yes
+[3] exp3 lost mass bpe gutenberg order 3 at 200000 | published not evaluable | derived not reached | match yes
+[3] exp3 lost mass unigram gutenberg order 3 at 200000 | published not evaluable | derived not reached | match yes
+[4] CE lookup table wikitext 20000 | published 12.8057 | derived 12.8057 | match yes
+[4] CE best BPE wikitext 20000 | published 12.7094 | derived 12.7094 | match yes
+[4] CE best unigram wikitext 20000 | published 13.348 | derived 13.348 | match yes
+[4] CE char largest order wikitext 20000 | published 17.0496 | derived 17.0496 | match yes
+[4] CE char interpolated wikitext 20000 | published 16.2721 | derived 16.2721 | match yes
+[4] lookup beats both subword models wikitext 20000 (0/5 replicates; 0/5 vs Witten-Bell subword) | published False | derived False | match yes
+[4] CE lookup table wikitext 50000 | published 11.7557 | derived 11.7557 | match yes
+[4] CE best BPE wikitext 50000 | published 12.0871 | derived 12.0871 | match yes
+[4] CE best unigram wikitext 50000 | published 13.0996 | derived 13.0996 | match yes
+[4] CE char largest order wikitext 50000 | published 17.0496 | derived 17.0496 | match yes
+[4] CE char interpolated wikitext 50000 | published 14.8881 | derived 14.8881 | match yes
+[4] lookup beats both subword models wikitext 50000 (5/5 replicates; 5/5 vs Witten-Bell subword) | published True | derived True | match yes
+[4] CE lookup table wikitext 200000 | published 11.4768 | derived 11.4768 | match yes
+[4] CE best BPE wikitext 200000 | published 11.4507 | derived 11.4507 | match yes
+[4] CE best unigram wikitext 200000 | published 11.4243 | derived 11.4243 | match yes
+[4] CE char largest order wikitext 200000 | published 14.1684 | derived 14.1684 | match yes
+[4] CE char interpolated wikitext 200000 | published 12.7299 | derived 12.7299 | match yes
+[4] lookup beats both subword models wikitext 200000 (0/5 replicates; 2/5 vs Witten-Bell subword) | published False | derived False | match yes
+[4] CE lookup table gutenberg 20000 | published 11.1319 | derived 11.1319 | match yes
+[4] CE best BPE gutenberg 20000 | published 11.247 | derived 11.247 | match yes
+[4] CE best unigram gutenberg 20000 | published 11.9157 | derived 11.9157 | match yes
+[4] CE char largest order gutenberg 20000 | published 14.5236 | derived 14.5236 | match yes
+[4] CE char interpolated gutenberg 20000 | published 13.4533 | derived 13.4533 | match yes
+[4] lookup beats both subword models gutenberg 20000 (5/5 replicates; 5/5 vs Witten-Bell subword) | published True | derived True | match yes
+[4] CE lookup table gutenberg 50000 | published 10.5662 | derived 10.5662 | match yes
+[4] CE best BPE gutenberg 50000 | published 10.8008 | derived 10.8008 | match yes
+[4] CE best unigram gutenberg 50000 | published 11.2516 | derived 11.2516 | match yes
+[4] CE char largest order gutenberg 50000 | published 14.5236 | derived 14.5236 | match yes
+[4] CE char interpolated gutenberg 50000 | published 12.287 | derived 12.287 | match yes
+[4] lookup beats both subword models gutenberg 50000 (5/5 replicates; 5/5 vs Witten-Bell subword) | published True | derived True | match yes
+[4] CE lookup table gutenberg 200000 | published 10.4842 | derived 10.4842 | match yes
+[4] CE best BPE gutenberg 200000 | published 10.4166 | derived 10.4166 | match yes
+[4] CE best unigram gutenberg 200000 | published 10.4232 | derived 10.4232 | match yes
+[4] CE char largest order gutenberg 200000 | published 10.9864 | derived 10.9864 | match yes
+[4] CE char interpolated gutenberg 200000 | published 10.8267 | derived 10.8267 | match yes
+[4] lookup beats both subword models gutenberg 200000 (0/5 replicates; 0/5 vs Witten-Bell subword) | published False | derived False | match yes
+[5] training counts identical, hashed here: exp1 word counts vs exp3 per-document counts summed (of 10) | published 10 | derived 10 | match yes
+[5] no SentencePiece training option differs (8 constant keywords read from both sources) | published 0 | derived 0 | match yes
+[6] max |CE exp1 - CE exp3| at V=150 over 120 model pairs | published 1.71e-13 | derived 1.71e-13 | match yes
+[6] largest shift of an experiment's mean gap when grids are pooled (5 cells) | published 0.0229 | derived 0.0229 | match yes
+[6] cells whose exp3-exp1 95% interval includes zero (of 5) | published 5 | derived 5 | match yes
+[7] number of checked values | published 226 | derived 226 | match yes
+[7] number reproduced, strict last-digit rule | published 219 | derived 219 | match yes
+[7] number reproduced with those three rounded figures at half a thousand | published 222 | derived 222 | match yes
+[8] corrections.md: report sentences | published 33 | derived 33 | match yes
+[8] corrections.md: wrong | published 9 | derived 9 | match yes
+[8] corrections.md: partly wrong | published 17 | derived 17 | match yes
+[8] corrections.md: confirmed | published 7 | derived 7 | match yes
+[8] corrections.md: missing passages | published 12 | derived 12 | match yes
+[9] I has sign opposite to same-order gap, wikitext order2_50k (5/5 replicates) | published opposite | derived I -0.12976 [-0.18361, -0.07590]; gap +0.14490 [+0.11560, +0.17420] | match yes
+[9] I has sign opposite to same-order gap, wikitext order3_200k (5/5 replicates) | published opposite | derived I +0.09593 [+0.05575, +0.13610]; gap -0.03679 [-0.04687, -0.02672] | match yes
+[9] I has sign opposite to same-order gap, gutenberg order2_50k (5/5 replicates) | published opposite | derived I -0.08488 [-0.12262, -0.04713]; gap +0.17422 [+0.15794, +0.19050] | match yes
+[9] direct comparison possible at only one vocabulary size | published 150 | derived [150] | match yes
+[9] type weighting applied to training and tuning, not to evaluation (discount tuning only: the score exponent is fitted to token counts y) | published yes | derived True | match yes
+[9] all kept files are under 1 MB (run logs not counted) | published yes | derived yes | match yes
+[9] README 'How to run' matches the code (EXP1_DIR no longer used) | published absent | derived absent | match yes
+[9] README 'How to run' matches the code (iter_1 no longer used) | published absent | derived absent | match yes
+
+Notes
+claim 1: per_word columns missing for 0 model reads (ce_test from npz used): []
+claim 2: exp2 wikitext order2_20k G on matched withheld words = +0.00321 [-0.01899, +0.02541] (not published in this folder)
+claim 2: exp2 wikitext order2_20k G on matched in-training words = -0.00080 [-0.02495, +0.02336] (not published in this folder)
+claim 2: exp2 gutenberg order2_20k G on matched withheld words = +0.00751 [-0.02504, +0.04006] (not published in this folder)
+claim 2: exp2 gutenberg order2_20k G on matched in-training words = +0.01275 [-0.01141, +0.03691] (not published in this folder)
+claim 2: gutenberg order3_200k not evaluable (no bracketing pair in some replicate)
+claim 2: G_Im recomputed per word from the stored test-half log2q differs from the grid interpolation by at most 6.47e-15 bits
+claim 4: wikitext 20000 max |lookup per_word - yardstick_per_replicate| 2.34e-08
+claim 4: wikitext 50000 max |lookup per_word - yardstick_per_replicate| 3.29e-08
+claim 4: wikitext 200000 max |lookup per_word - yardstick_per_replicate| 4.11e-08
+claim 4: gutenberg 20000 max |lookup per_word - yardstick_per_replicate| 2.53e-08
+claim 4: gutenberg 50000 max |lookup per_word - yardstick_per_replicate| 3.50e-08
+claim 4: gutenberg 200000 max |lookup per_word - yardstick_per_replicate| 2.33e-08
+claim 4: cells where the lookup table beats both (means): wikitext 50000, gutenberg 20000, gutenberg 50000
+claim 4: wikitext 20000: lookup beats char largest order; lookup beats char interpolated; subword beats char largest: True
+claim 4: wikitext 50000: lookup beats char largest order; lookup beats char interpolated; subword beats char largest: True
+claim 4: wikitext 200000: lookup beats char largest order; lookup beats char interpolated; subword beats char largest: True
+claim 4: gutenberg 20000: lookup beats char largest order; lookup beats char interpolated; subword beats char largest: True
+claim 4: gutenberg 50000: lookup beats char largest order; lookup beats char interpolated; subword beats char largest: True
+claim 4: gutenberg 200000: lookup beats char largest order; lookup beats char interpolated; subword beats char largest: True
+claim 6: wikitext order 2 at 20000: exp1 -0.08683 [-0.14232, -0.03134], exp3 -0.06472 [-0.14014, +0.01070], pooled -0.08758 [-0.14493, -0.03024]; exp3-exp1 +0.02211 [-0.00274, +0.04697]; shifts 0.0007/0.0229
+claim 6: wikitext order 2 at 50000: exp1 +0.14490 [+0.11560, +0.17420], exp3 +0.16283 [+0.13587, +0.18979], pooled +0.14707 [+0.11126, +0.18289]; exp3-exp1 +0.01793 [-0.01353, +0.04939]; shifts 0.0022/0.0158
+claim 6: wikitext order 3 at 200000: exp1 -0.03679 [-0.04687, -0.02672], exp3 -0.03406 [-0.03944, -0.02868], pooled -0.03683 [-0.04737, -0.02629]; exp3-exp1 +0.00274 [-0.00374, +0.00921]; shifts 0.0000/0.0028
+claim 6: wikitext order 3 at 150000: exp1 -0.06348 [-0.08740, -0.03955], exp3 -0.05977 [-0.08349, -0.03604], pooled -0.06348 [-0.08741, -0.03956]; exp3-exp1 +0.00371 [-0.00486, +0.01228]; shifts 0.0000/0.0037
+claim 6: exploratory cell wikitext 150k largest shift 0.0037
+claim 6: gutenberg order 2 at 20000: exp1 -0.01778 [-0.09876, +0.06319], exp3 -0.02289 [-0.08599, +0.04020], pooled -0.01531 [-0.08937, +0.05875]; exp3-exp1 -0.00511 [-0.03321, +0.02300]; shifts 0.0025/0.0076
+claim 6: gutenberg order 2 at 50000: exp1 +0.17422 [+0.15794, +0.19050], exp3 +0.17532 [+0.15645, +0.19419], pooled +0.17367 [+0.15807, +0.18928]; exp3-exp1 +0.00110 [-0.00423, +0.00644]; shifts 0.0005/0.0017
+claim 6: gutenberg order 3 at 150000: exp1 -0.01225 [-0.01617, -0.00833], exp3 -0.01258 [-0.01597, -0.00919], pooled -0.01272 [-0.01638, -0.00906]; exp3-exp1 -0.00033 [-0.00214, +0.00148]; shifts 0.0005/0.0001
+claim 6: exploratory cell gutenberg 150k largest shift 0.0005
+claim 7: not reproduced (both): experiment_2 | wikitext | order2_50k | type minus token CE_H, unigram expected +0.15 got 0.1449853272269216
+claim 7: verdict differs: experiment_1 | wikitext | order 2, all points | last budget before the change expected 24000 got 23713.737056616552; published 1, here 0
+claim 7: verdict differs: experiment_1 | wikitext | order 2, all points | first budget after the change expected 32000 got 31622.776601683792; published 1, here 0
+claim 7: not reproduced (both): experiment_1 | wikitext | order 3 / 200000 | BPE lead order 3 at 200k expected 0.035 got 0.0367938368775504
+claim 7: not reproduced (both): exp2 | gutenberg | order2_50k band 100+ | I_part expected -0.127 got -0.1264814964626199
+claim 7: not reproduced (both): exp1 | gutenberg | best_B20000 | G at matched compressed bytes expected -0.35 got -0.3449026719759882
+claim 7: verdict differs: exp1 | gutenberg | order 3 BPE main, largest V | max stored n-grams over replicates expected 188000 got 187880; published 1, here 0
+claim 9: README sha256 c5243a43c9364f75
+claim 9: wikitext order2_20k (not named by the report): I +0.00400 [-0.03241, +0.04042]; gap -0.08683 [-0.14232, -0.03134]; same sign: False
+claim 9: gutenberg order2_20k (not named by the report): I -0.00524 [-0.05029, +0.03981]; gap -0.01778 [-0.09876, +0.06319]; same sign: True
+
+Placebos
+{
+ "a_token_swap": {
+  "wikitext 2 20000": {
+   "share_excluding_zero": 0.047,
+   "observed": "-0.08683 [-0.14232, -0.03134]",
+   "observed_excludes_zero": true,
+   "max_abs_placebo_mean": 0.04584150421110086
+  },
+  "wikitext 2 50000": {
+   "share_excluding_zero": 0.047,
+   "observed": "+0.14490 [+0.11560, +0.17420]",
+   "observed_excludes_zero": true,
+   "max_abs_placebo_mean": 0.03265183772996662
+  },
+  "wikitext 3 200000": {
+   "share_excluding_zero": 0.053,
+   "observed": "-0.03679 [-0.04687, -0.02672]",
+   "observed_excludes_zero": true,
+   "max_abs_placebo_mean": 0.009834707851553508
+  },
+  "gutenberg 2 20000": {
+   "share_excluding_zero": 0.056,
+   "observed": "-0.01778 [-0.09876, +0.06319]",
+   "observed_excludes_zero": false,
+   "max_abs_placebo_mean": 0.03400875657659071
+  },
+  "gutenberg 2 50000": {
+   "share_excluding_zero": 0.063,
+   "observed": "+0.17422 [+0.15794, +0.19050]",
+   "observed_excludes_zero": true,
+   "max_abs_placebo_mean": 0.017350410565014112
+  }
+ },
+ "b_shuffled_expected": {
+  "reproduced": 4,
+  "of": 226,
+  "share": 0.017699115044247787
+ },
+ "c_mismatched_grid": {
+  "matching_training_tables": 0,
+  "of": 10,
+  "max_abs_ce_diff_v150": 0.1959481997118644,
+  "model_pairs": 120,
+  "tables_test_fails": true,
+  "v150_test_fails": true
+ }
+}
+
+86 claims, 0 do not match

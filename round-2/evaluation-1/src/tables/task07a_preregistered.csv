@@ -1,0 +1,23 @@
+corpus,contrast,status,mean,ci95_lo,ci95_hi,holm_p,verdict,n
+wikitext,G_H_order2_20k,pre-registered,0.00333435,-0.0191355,0.0258042,1,undecided,5
+wikitext,G_H_order2_50k,pre-registered,-0.00566169,-0.0282372,0.0169138,1,undecided,5
+wikitext,G_H_order3_200k,pre-registered,0.0719212,0.0350604,0.108782,0.0393899,unigram tokenizer better,5
+wikitext,G_H_best_20k,pre-registered,0.0473763,0.00174833,0.0930042,0.269311,undecided,5
+wikitext,G_H_best_50k,pre-registered,-0.0452458,-0.101198,0.0107059,0.440566,undecided,5
+wikitext,G_H_best_200k,pre-registered,-0.00956427,-0.0510916,0.0319631,1,undecided,5
+wikitext,I_order2_20k,pre-registered,0.00400457,-0.0324126,0.0404218,1,undecided,5
+wikitext,I_order2_50k,pre-registered,-0.129757,-0.18361,-0.0759043,0.0233706,significantly negative,5
+wikitext,I_order3_200k,pre-registered,0.0959254,0.0557531,0.136098,0.0233706,significantly positive,5
+gutenberg,G_H_order2_20k,pre-registered,0.00807622,-0.0241995,0.0403519,1,undecided,5
+gutenberg,G_H_order2_50k,pre-registered,0.00538557,-0.0198881,0.0306593,1,undecided,5
+gutenberg,G_H_order3_200k,pre-registered,,,,,not evaluable,0
+gutenberg,G_H_best_20k,pre-registered,0.0138687,-0.0162708,0.0440083,1,undecided,5
+gutenberg,G_H_best_50k,pre-registered,0.0333104,0.00771035,0.0589104,0.157522,undecided,5
+gutenberg,G_H_best_200k,pre-registered,0.0597479,0.036397,0.0830988,0.0186666,unigram tokenizer better,5
+gutenberg,I_order2_20k,pre-registered,-0.00524014,-0.0502894,0.0398092,1,undecided,5
+gutenberg,I_order2_50k,pre-registered,-0.0848751,-0.122624,-0.0471267,0.0268468,significantly negative,5
+gutenberg,I_order3_200k,pre-registered,,,,,not evaluable,0
+# source: experiment_2/results/contrasts.csv
+# columns: corpus, contrast, status, mean, ci95_lo, ci95_hi, holm_p, verdict, n
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: variant primary; Holm over 9 per corpus; I verdicts relabelled significantly negative/positive

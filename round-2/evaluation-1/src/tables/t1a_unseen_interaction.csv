@@ -1,0 +1,25 @@
+corpus,setting,quantity,experiment,mean_bits,ci95_lo,ci95_hi,n_replicates,verdict,status
+wikitext,order2_50k,same-order gap (test tokens),experiment_1,0.144902,0.115604,0.1742,5,unigram tokenizer better,from stored results
+wikitext,order2_50k,gap on matched in-training words (G_Im),experiment_2,0.123595,0.0890579,0.158131,5,,from stored results
+wikitext,order2_50k,gap on withheld words with a matched partner (G_Hm),experiment_2,-0.00616257,-0.0283514,0.0160262,5,,from stored results
+wikitext,order2_50k,gap on all withheld words (G_H),experiment_2,-0.00566169,-0.0282372,0.0169138,5,undecided,from stored results
+wikitext,order2_50k,interaction I = G_Hm - G_Im,experiment_2,-0.129757,-0.18361,-0.0759043,5,significantly negative,from stored results
+wikitext,order3_200k,same-order gap (test tokens),experiment_1,-0.0367938,-0.0468659,-0.0267217,5,BPE better,from stored results
+wikitext,order3_200k,gap on matched in-training words (G_Im),experiment_2,-0.0237501,-0.0371627,-0.0103375,5,,from stored results
+wikitext,order3_200k,gap on withheld words with a matched partner (G_Hm),experiment_2,0.0721753,0.035304,0.109047,5,,from stored results
+wikitext,order3_200k,gap on all withheld words (G_H),experiment_2,0.0719212,0.0350604,0.108782,5,unigram tokenizer better,from stored results
+wikitext,order3_200k,interaction I = G_Hm - G_Im,experiment_2,0.0959254,0.0557531,0.136098,5,significantly positive,from stored results
+gutenberg,order2_50k,same-order gap (test tokens),experiment_1,0.174221,0.157937,0.190504,5,unigram tokenizer better,from stored results
+gutenberg,order2_50k,gap on matched in-training words (G_Im),experiment_2,0.0895682,0.0559968,0.12314,5,,from stored results
+gutenberg,order2_50k,gap on withheld words with a matched partner (G_Hm),experiment_2,0.00469306,-0.0214834,0.0308695,5,,from stored results
+gutenberg,order2_50k,gap on all withheld words (G_H),experiment_2,0.00538557,-0.0198881,0.0306593,5,undecided,from stored results
+gutenberg,order2_50k,interaction I = G_Hm - G_Im,experiment_2,-0.0848751,-0.122624,-0.0471267,5,significantly negative,from stored results
+gutenberg,order3_200k,same-order gap (test tokens),experiment_1,,,,0,incomplete,from stored results
+gutenberg,order3_200k,gap on matched in-training words (G_Im),experiment_2,,,,0,,from stored results
+gutenberg,order3_200k,gap on withheld words with a matched partner (G_Hm),experiment_2,,,,0,,from stored results
+gutenberg,order3_200k,gap on all withheld words (G_H),experiment_2,,,,0,not evaluable,from stored results
+gutenberg,order3_200k,interaction I = G_Hm - G_Im,experiment_2,,,,0,not evaluable,from stored results
+# source: experiment_1/results/primary_contrasts.csv; experiment_2/results/contrasts.csv
+# columns: mean_gap_bits/ci95_low/ci95_high (exp1); r0..r4/mean/ci95_lo/ci95_hi/verdict (exp2)
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: Gutenberg order 3 at 200k is not evaluable in experiment 2. Verdicts on I rows are relabelled as significantly negative/positive. Experiments 1 and 2 use different scoring targets.

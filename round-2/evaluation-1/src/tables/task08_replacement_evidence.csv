@@ -1,0 +1,108 @@
+block,experiment,corpus,setting,quantity,status,mean,ci95_lo,ci95_hi,n_replicates
+pilot,pilot,wikitext pilot articles,V=1000 order 2 replicate 0,"G, equal vocabulary","copied, not recomputed",-0.085,,,1
+pilot,pilot,wikitext pilot articles,V=1000 order 2 replicate 1,"G, equal vocabulary","copied, not recomputed",-0.117,,,1
+pilot,pilot,wikitext pilot articles,V=1000 order 2 replicate 2,"G, equal vocabulary","copied, not recomputed",-0.087,,,1
+pilot,pilot,wikitext pilot articles,V=1000 order 2 replicate 0,"G, equal stored n-grams","copied, not recomputed",0.143,,,1
+pilot,pilot,wikitext pilot articles,V=1000 order 2 replicate 1,"G, equal stored n-grams","copied, not recomputed",0.096,,,1
+pilot,pilot,wikitext pilot articles,V=1000 order 2 replicate 2,"G, equal stored n-grams","copied, not recomputed",0.112,,,1
+model size,exp1,wikitext,matched size order 2 B=20000,G,pre-registered,-0.0868312,-0.142322,-0.0313401,5
+model size,exp1,wikitext,matched size order 2 B=50000,G,pre-registered,0.144902,0.115604,0.1742,5
+model size,exp1,wikitext,matched size order 3 B=200000,G,pre-registered,-0.0367938,-0.0468659,-0.0267217,5
+model size,exp1,wikitext,equal V=330 order 2,G,secondary,-0.0648103,-0.111164,-0.0184562,5
+model size,exp1,wikitext,equal V=500 order 2,G,secondary,-0.0740136,-0.106519,-0.0415084,5
+model size,exp1,wikitext,equal V=1000 order 2,G,secondary,-0.0904587,-0.120079,-0.0608388,5
+model size,exp1,wikitext,equal V=2200 order 2,G,secondary,-0.0478621,-0.0679712,-0.0277529,5
+model size,exp1,wikitext,equal V=3300 order 2,G,secondary,-0.00992659,-0.023851,0.00399783,5
+order,exp1,wikitext,equal V=1000 order 3,G,secondary,-0.0707506,-0.0844021,-0.057099,5
+order,exp1,wikitext,equal V=3300 order 3,G,secondary,-0.0178816,-0.0247838,-0.0109794,5
+order,exp1,wikitext,equal V=1000 order 4,G,secondary,-0.0094309,-0.0123101,-0.0065517,5
+order,exp1,wikitext,equal V=3300 order 4,G,secondary,-0.000875946,-0.0037884,0.0020365,5
+order,exp1,wikitext,equal V=1000 order 5,G,secondary,-0.00127017,-0.00310536,0.000565013,5
+order,exp1,wikitext,equal V=3300 order 5,G,secondary,0.00124162,-0.00184674,0.00432997,5
+order,exp1,wikitext,equal V=1000 order 6,G,secondary,-0.000413097,-0.00240335,0.00157716,5
+order,exp1,wikitext,equal V=3300 order 6,G,secondary,0.00136867,-0.00186381,0.00460115,5
+model size,exp1,gutenberg,matched size order 2 B=20000,G,pre-registered,-0.017784,-0.0987615,0.0631935,5
+model size,exp1,gutenberg,matched size order 2 B=50000,G,pre-registered,0.174221,0.157937,0.190504,5
+model size,exp1,gutenberg,matched size order 3 B=200000,G,pre-registered,,,,0
+model size,exp1,gutenberg,equal V=330 order 2,G,secondary,-0.206121,-0.219141,-0.193101,5
+model size,exp1,gutenberg,equal V=500 order 2,G,secondary,-0.153463,-0.158492,-0.148433,5
+model size,exp1,gutenberg,equal V=1000 order 2,G,secondary,-0.113661,-0.123326,-0.103996,5
+model size,exp1,gutenberg,equal V=2200 order 2,G,secondary,-0.0908978,-0.103449,-0.0783467,5
+model size,exp1,gutenberg,equal V=3300 order 2,G,secondary,-0.0511848,-0.0670719,-0.0352976,5
+order,exp1,gutenberg,equal V=1000 order 3,G,secondary,-0.0796753,-0.0977498,-0.0616007,5
+order,exp1,gutenberg,equal V=3300 order 3,G,secondary,-0.037085,-0.0427105,-0.0314594,5
+order,exp1,gutenberg,equal V=1000 order 4,G,secondary,-0.0105433,-0.0136593,-0.00742728,5
+order,exp1,gutenberg,equal V=3300 order 4,G,secondary,-0.00384995,-0.00520973,-0.00249017,5
+order,exp1,gutenberg,equal V=1000 order 5,G,secondary,-0.00112466,-0.00290777,0.000658458,5
+order,exp1,gutenberg,equal V=3300 order 5,G,secondary,-0.000430073,-0.00206159,0.00120144,5
+order,exp1,gutenberg,equal V=1000 order 6,G,secondary,-5.12156e-05,-0.00178363,0.0016812,5
+order,exp1,gutenberg,equal V=3300 order 6,G,secondary,-0.000175174,-0.0018496,0.00149925,5
+remembered vs new,exp2,wikitext,order 2 20k,G on withheld words (H),pre-registered,0.00333435,-0.0191355,0.0258042,5
+remembered vs new,exp2,wikitext,order 2 20k,G on matched withheld (Hm),secondary component,0.00320791,-0.0189933,0.0254092,5
+remembered vs new,exp2,wikitext,order 2 20k,G on matched in-training (Im),secondary component,-0.000796667,-0.0249547,0.0233614,5
+remembered vs new,exp2,wikitext,order 2 20k,I = G(Hm) - G(Im),pre-registered,0.00400457,-0.0324126,0.0404218,5
+remembered vs new,exp2,wikitext,order 2 50k,G on withheld words (H),pre-registered,-0.00566169,-0.0282372,0.0169138,5
+remembered vs new,exp2,wikitext,order 2 50k,G on matched withheld (Hm),secondary component,-0.00616257,-0.0283514,0.0160262,5
+remembered vs new,exp2,wikitext,order 2 50k,G on matched in-training (Im),secondary component,0.123595,0.0890579,0.158131,5
+remembered vs new,exp2,wikitext,order 2 50k,I = G(Hm) - G(Im),pre-registered,-0.129757,-0.18361,-0.0759043,5
+remembered vs new,exp2,wikitext,order 3 200k,G on withheld words (H),pre-registered,0.0719212,0.0350604,0.108782,5
+remembered vs new,exp2,wikitext,order 3 200k,G on matched withheld (Hm),secondary component,0.0721753,0.035304,0.109047,5
+remembered vs new,exp2,wikitext,order 3 200k,G on matched in-training (Im),secondary component,-0.0237501,-0.0371627,-0.0103375,5
+remembered vs new,exp2,wikitext,order 3 200k,I = G(Hm) - G(Im),pre-registered,0.0959254,0.0557531,0.136098,5
+pilot score,exp2,wikitext,order 2 20k,"unconditional surprisal of withheld words, BPE minus unigram",post hoc,-0.113334,-0.246513,0.0198449,5
+pilot score,exp2,wikitext,order 2 50k,"unconditional surprisal of withheld words, BPE minus unigram",post hoc,-0.139929,-0.235969,-0.0438892,5
+pilot score,exp2,wikitext,order 3 200k,"unconditional surprisal of withheld words, BPE minus unigram",post hoc,0.826691,0.639005,1.01438,5
+remembered vs new,exp2,gutenberg,order 2 20k,G on withheld words (H),pre-registered,0.00807622,-0.0241995,0.0403519,5
+remembered vs new,exp2,gutenberg,order 2 20k,G on matched withheld (Hm),secondary component,0.00750772,-0.0250444,0.0400599,5
+remembered vs new,exp2,gutenberg,order 2 20k,G on matched in-training (Im),secondary component,0.0127479,-0.0114094,0.0369051,5
+remembered vs new,exp2,gutenberg,order 2 20k,I = G(Hm) - G(Im),pre-registered,-0.00524014,-0.0502894,0.0398092,5
+remembered vs new,exp2,gutenberg,order 2 50k,G on withheld words (H),pre-registered,0.00538557,-0.0198881,0.0306593,5
+remembered vs new,exp2,gutenberg,order 2 50k,G on matched withheld (Hm),secondary component,0.00469306,-0.0214834,0.0308695,5
+remembered vs new,exp2,gutenberg,order 2 50k,G on matched in-training (Im),secondary component,0.0895682,0.0559968,0.12314,5
+remembered vs new,exp2,gutenberg,order 2 50k,I = G(Hm) - G(Im),pre-registered,-0.0848751,-0.122624,-0.0471267,5
+remembered vs new,exp2,gutenberg,order 3 200k,G on withheld words (H),pre-registered,,,,0
+remembered vs new,exp2,gutenberg,order 3 200k,G on matched withheld (Hm),secondary component,,,,0
+remembered vs new,exp2,gutenberg,order 3 200k,G on matched in-training (Im),secondary component,,,,0
+remembered vs new,exp2,gutenberg,order 3 200k,I = G(Hm) - G(Im),pre-registered,,,,0
+pilot score,exp2,gutenberg,order 2 20k,"unconditional surprisal of withheld words, BPE minus unigram",post hoc,-0.046574,-0.239744,0.146596,5
+pilot score,exp2,gutenberg,order 2 50k,"unconditional surprisal of withheld words, BPE minus unigram",post hoc,-0.0971028,-0.235595,0.0413895,5
+pilot score,exp2,gutenberg,order 3 200k,"unconditional surprisal of withheld words, BPE minus unigram",post hoc,,,,0
+segmentation / scoring,exp3,wikitext,order 2 B=20000,G,secondary,-0.0647173,-0.140137,0.0107027,5
+segmentation / scoring,exp3,wikitext,order 2 B=20000,vocab_viterbi,pre-registered,0.0362803,-0.037278,0.109839,5
+segmentation / scoring,exp3,wikitext,order 2 B=20000,seg_viterbi,pre-registered,-0.100998,-0.115286,-0.0867087,5
+segmentation / scoring,exp3,wikitext,order 2 B=20000,vocab_longest,secondary,0.0986939,0.0304051,0.166983,5
+segmentation / scoring,exp3,wikitext,order 2 B=20000,seg_longest,secondary,-0.163411,-0.187733,-0.13909,5
+segmentation / scoring,exp3,wikitext,order 2 B=20000,G_all,secondary,-0.0305493,-0.105154,0.0440554,5
+segmentation / scoring,exp3,wikitext,order 2 B=20000,G_minus_Gall,pre-registered,-0.0341679,-0.0380487,-0.0302872,5
+segmentation / scoring,exp3,wikitext,order 2 B=50000,G,secondary,0.162827,0.135866,0.189789,5
+segmentation / scoring,exp3,wikitext,order 2 B=50000,vocab_viterbi,pre-registered,0.356874,0.320563,0.393185,5
+segmentation / scoring,exp3,wikitext,order 2 B=50000,seg_viterbi,pre-registered,-0.194046,-0.206859,-0.181234,5
+segmentation / scoring,exp3,wikitext,order 2 B=50000,vocab_longest,secondary,0.401817,0.3693,0.434334,5
+segmentation / scoring,exp3,wikitext,order 2 B=50000,seg_longest,secondary,-0.23899,-0.24701,-0.230969,5
+segmentation / scoring,exp3,wikitext,order 2 B=50000,G_all,secondary,0.190384,0.162209,0.218558,5
+segmentation / scoring,exp3,wikitext,order 2 B=50000,G_minus_Gall,pre-registered,-0.0275564,-0.0290722,-0.0260405,5
+segmentation / scoring,exp3,wikitext,order 3 B=200000,G,secondary,-0.0340578,-0.0394393,-0.0286762,5
+segmentation / scoring,exp3,wikitext,order 3 B=200000,vocab_viterbi,pre-registered,-0.013658,-0.0219922,-0.00532382,5
+segmentation / scoring,exp3,wikitext,order 3 B=200000,seg_viterbi,pre-registered,-0.0203998,-0.0249179,-0.0158817,5
+segmentation / scoring,exp3,wikitext,order 3 B=200000,vocab_longest,secondary,0.00015974,-0.00765764,0.00797712,5
+segmentation / scoring,exp3,wikitext,order 3 B=200000,seg_longest,secondary,-0.0342175,-0.0400607,-0.0283743,5
+segmentation / scoring,exp3,wikitext,order 3 B=200000,G_all,secondary,-0.0315996,-0.0380353,-0.0251639,5
+segmentation / scoring,exp3,wikitext,order 3 B=200000,G_minus_Gall,pre-registered,-0.00245813,-0.00507462,0.000158363,5
+segmentation / scoring,exp3,gutenberg,order 2 B=20000,G,secondary,-0.0228911,-0.0859852,0.040203,5
+segmentation / scoring,exp3,gutenberg,order 2 B=20000,vocab_viterbi,pre-registered,0.0804916,0.0211262,0.139857,5
+segmentation / scoring,exp3,gutenberg,order 2 B=20000,seg_viterbi,pre-registered,-0.103383,-0.108902,-0.0978635,5
+segmentation / scoring,exp3,gutenberg,order 2 B=20000,vocab_longest,secondary,0.0850196,0.0364175,0.133622,5
+segmentation / scoring,exp3,gutenberg,order 2 B=20000,seg_longest,secondary,-0.107911,-0.126615,-0.0892067,5
+segmentation / scoring,exp3,gutenberg,order 2 B=20000,G_all,secondary,-0.00379113,-0.0654144,0.0578321,5
+segmentation / scoring,exp3,gutenberg,order 2 B=20000,G_minus_Gall,pre-registered,-0.0191,-0.0214395,-0.0167605,5
+segmentation / scoring,exp3,gutenberg,order 2 B=50000,G,secondary,0.175325,0.156455,0.194195,5
+segmentation / scoring,exp3,gutenberg,order 2 B=50000,vocab_viterbi,pre-registered,0.26508,0.247038,0.283122,5
+segmentation / scoring,exp3,gutenberg,order 2 B=50000,seg_viterbi,pre-registered,-0.0897548,-0.0955038,-0.0840057,5
+segmentation / scoring,exp3,gutenberg,order 2 B=50000,vocab_longest,secondary,0.268951,0.258234,0.279668,5
+segmentation / scoring,exp3,gutenberg,order 2 B=50000,seg_longest,secondary,-0.0936264,-0.106036,-0.0812165,5
+segmentation / scoring,exp3,gutenberg,order 2 B=50000,G_all,secondary,0.185631,0.16856,0.202701,5
+segmentation / scoring,exp3,gutenberg,order 2 B=50000,G_minus_Gall,pre-registered,-0.0103059,-0.0128386,-0.00777317,5
+# source: experiment_1/results/primary_contrasts.csv; experiment_1/results/equal_V_gap.csv; experiment_2/results/contrasts.csv; experiment_3/results/decomposition.csv; experiment_2/results/exploratory_equal_vocabulary.csv; pilot values copied from the planner
+# columns: block, experiment, corpus, setting, quantity, status, mean, ci95_lo, ci95_hi, n_replicates
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: pilot rows are copied, not recomputed

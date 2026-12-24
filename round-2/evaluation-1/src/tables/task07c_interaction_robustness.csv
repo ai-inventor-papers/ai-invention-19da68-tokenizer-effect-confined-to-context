@@ -1,0 +1,17 @@
+corpus,variant,status,I,ci95_lo,ci95_hi,p_raw,holm_p,ci95_excludes_zero,holm_below_0.05
+wikitext,primary,pre-registered,-0.129757,-0.18361,-0.0759043,0.00259674,0.0233706,True,True
+gutenberg,primary,pre-registered,-0.0848751,-0.122624,-0.0471267,0.00335585,0.0268468,True,True
+wikitext,witten_bell,sensitivity,-0.126903,-0.181543,-0.0722624,0.00297684,0.0267915,True,True
+gutenberg,witten_bell,sensitivity,-0.0702337,-0.113944,-0.026524,0.0111496,0.100346,True,False
+wikitext,y_devtest,sensitivity,-0.0716016,-0.107281,-0.0359218,0.00508444,0.04576,True,True
+gutenberg,y_devtest,sensitivity,-0.0294662,-0.0764075,0.0174751,0.156318,1,False,False
+wikitext,doc_count,sensitivity,-0.10097,-0.15485,-0.0470889,0.00650316,0.0520253,True,False
+gutenberg,doc_count,sensitivity,-0.0959915,-0.125979,-0.0660037,0.000885626,0.00797064,True,True
+wikitext,retuned discounts,sensitivity,-0.140206,-0.196866,-0.0835454,,,True,no Holm p stored
+gutenberg,retuned discounts,sensitivity,-0.0941138,-0.135817,-0.0524102,,,True,no Holm p stored
+wikitext,type_weighted,sensitivity,0.0123001,-0.0092867,0.0338868,0.18881,0.94405,False,False
+gutenberg,type_weighted,sensitivity,0.0536553,0.0161216,0.0911889,0.0165526,0.115868,True,False
+# source: experiment_2/results/contrasts.csv; experiment_2/results/secondary_sensitivity.csv
+# columns: corpus, variant, status, I, ci95_lo, ci95_hi, p_raw, holm_p, ci95_excludes_zero, holm_below_0.05
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: Holm p is within that variant's 9-contrast family; re-tuned discounts have intervals only

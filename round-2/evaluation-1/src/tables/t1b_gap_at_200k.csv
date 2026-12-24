@@ -1,0 +1,9 @@
+corpus,comparison,experiment,mean_bits,ci95_lo,ci95_hi,n_replicates,verdict,abs_mean_within_0.03,status
+wikitext,order 3 at 200k,experiment_1,-0.0367938,-0.0468659,-0.0267217,5,BPE better,no,from stored results
+wikitext,best model within 200k,experiment_1,0.0263426,0.0215531,0.0311321,5,unigram tokenizer better,yes,from stored results
+wikitext,order 3 at 200k,experiment_3,-0.0340578,-0.0394393,-0.0286762,5,BPE better,no,from stored results
+gutenberg,order 3 at 200k,experiment_1,,,,0,incomplete,not evaluable,from stored results
+gutenberg,best model within 200k,experiment_1,-0.00658768,-0.00917864,-0.00399672,5,equivalent (significant sign: BPE lower CE),yes,from stored results
+# source: experiment_1/results/primary_contrasts.csv; experiment_3/results/decomposition.csv
+# columns: contrast/mean_gap_bits/ci95 (exp1); comparison=matched_size, n=3, budget_or_V=200000, quantity=G, smoothing=kn (exp3)
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled

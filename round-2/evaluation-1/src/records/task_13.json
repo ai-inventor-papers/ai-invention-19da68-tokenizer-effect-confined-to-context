@@ -1,0 +1,313 @@
+{
+ "task": 13,
+ "slug": "traceability",
+ "values": [
+  {
+   "experiment": "exp1",
+   "corpus": "both",
+   "setting": "frozen prediction file",
+   "quantity": "sha256",
+   "value": "5bb29cb81a02efec605819204f88b81495c00cfbcda13d92a37a11d5deb2d079",
+   "expected": "5bb29cb81a02efec605819204f88b81495c00cfbcda13d92a37a11d5deb2d079",
+   "report": "not reported",
+   "source_file": "experiment_1/results/predictions_frozen.md",
+   "columns": "file bytes",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp2",
+   "corpus": "both",
+   "setting": "frozen prediction file",
+   "quantity": "sha256",
+   "value": "df727bca3c36e7f2056abb795bc912b84bc06c3a484cdcfb6f1959626ba2568e",
+   "expected": "df727bca3c36e7f2056abb795bc912b84bc06c3a484cdcfb6f1959626ba2568e",
+   "report": "not reported",
+   "source_file": "experiment_2/frozen_predictions_2026-12-23.json",
+   "columns": "file bytes",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp3",
+   "corpus": "both",
+   "setting": "frozen prediction file",
+   "quantity": "sha256",
+   "value": "267c29e6f5b3ef5aee55ad4033d77a6887001e5fbc2848abbfe06bc7d3c6bd27",
+   "expected": "267c29e6f5b3ef5aee55ad4033d77a6887001e5fbc2848abbfe06bc7d3c6bd27",
+   "report": "not reported",
+   "source_file": "experiment_3/results/predictions_frozen.md",
+   "columns": "file bytes",
+   "reproduced": 1,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp3",
+   "corpus": "wikitext",
+   "setting": "reserved text",
+   "quantity": "number of reserved ids",
+   "value": 11665,
+   "expected": "11665",
+   "report": "not reported",
+   "source_file": "experiment_3/data/reserved_wikitext_ids.json",
+   "columns": "list",
+   "reproduced": 1,
+   "abs_diff": 0.0,
+   "tol": 0
+  },
+  {
+   "experiment": "exp3",
+   "corpus": "wikitext",
+   "setting": "reserved text",
+   "quantity": "number of distinct reserved ids",
+   "value": 11665,
+   "expected": "11665",
+   "report": "not reported",
+   "source_file": "experiment_3/data/reserved_wikitext_ids.json",
+   "columns": "list",
+   "reproduced": 1,
+   "abs_diff": 0.0,
+   "tol": 0
+  },
+  {
+   "experiment": "exp3",
+   "corpus": "gutenberg",
+   "setting": "reserved text",
+   "quantity": "number of reserved ids",
+   "value": 694,
+   "expected": "694",
+   "report": "not reported",
+   "source_file": "experiment_3/data/reserved_gutenberg_ids.json",
+   "columns": "list",
+   "reproduced": 1,
+   "abs_diff": 0.0,
+   "tol": 0
+  },
+  {
+   "experiment": "exp3",
+   "corpus": "gutenberg",
+   "setting": "reserved text",
+   "quantity": "number of distinct reserved ids",
+   "value": 694,
+   "expected": "694",
+   "report": "not reported",
+   "source_file": "experiment_3/data/reserved_gutenberg_ids.json",
+   "columns": "list",
+   "reproduced": 1,
+   "abs_diff": 0.0,
+   "tol": 0
+  },
+  {
+   "experiment": "exp1",
+   "corpus": "wikitext",
+   "setting": "reserved ids vs ids used",
+   "quantity": "overlap",
+   "value": 0,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "id lists",
+   "columns": "ids",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp2",
+   "corpus": "wikitext",
+   "setting": "reserved ids vs ids used",
+   "quantity": "overlap",
+   "value": 0,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "id lists",
+   "columns": "ids",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp3",
+   "corpus": "wikitext",
+   "setting": "reserved ids vs ids used",
+   "quantity": "overlap",
+   "value": 0,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "id lists",
+   "columns": "ids",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp1",
+   "corpus": "gutenberg",
+   "setting": "reserved ids vs ids used",
+   "quantity": "overlap",
+   "value": 0,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "id lists",
+   "columns": "ids",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp2",
+   "corpus": "gutenberg",
+   "setting": "reserved ids vs ids used",
+   "quantity": "overlap",
+   "value": 0,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "id lists",
+   "columns": "ids",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp3",
+   "corpus": "gutenberg",
+   "setting": "reserved ids vs ids used",
+   "quantity": "overlap",
+   "value": 0,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "id lists",
+   "columns": "ids",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp1 pilot list",
+   "corpus": "wikitext",
+   "setting": "reserved ids vs ids used",
+   "quantity": "overlap",
+   "value": 0,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "id lists",
+   "columns": "ids",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp2 pilot list",
+   "corpus": "wikitext",
+   "setting": "reserved ids vs ids used",
+   "quantity": "overlap",
+   "value": 0,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "id lists",
+   "columns": "ids",
+   "reproduced": null,
+   "abs_diff": null
+  },
+  {
+   "experiment": "exp3 pilot list",
+   "corpus": "wikitext",
+   "setting": "reserved ids vs ids used",
+   "quantity": "overlap",
+   "value": 0,
+   "expected": null,
+   "report": "not reported",
+   "source_file": "id lists",
+   "columns": "ids",
+   "reproduced": null,
+   "abs_diff": null
+  }
+ ],
+ "sentences": [
+  {
+   "key": "traceability",
+   "section": 13,
+   "report_sentence": null,
+   "status": "missing content",
+   "level": "value",
+   "facts": [
+    "exp1: frozen prediction file SHA-256 5bb29cb81a02efec605819204f88b81495c00cfbcda13d92a37a11d5deb2d079 matches the expected value (from evaluation brief).",
+    "exp2: frozen prediction file SHA-256 df727bca3c36e7f2056abb795bc912b84bc06c3a484cdcfb6f1959626ba2568e matches the expected value (from evaluation brief).",
+    "exp3: frozen prediction file SHA-256 267c29e6f5b3ef5aee55ad4033d77a6887001e5fbc2848abbfe06bc7d3c6bd27 matches the expected value (from results/predictions_frozen.sha256).",
+    "A matching hash shows the file is the one referred to; it does not by itself prove when it was written.",
+    "Reserved, unused text: 11,665 WikiText-103 articles and 694 Gutenberg books.",
+    "Id scheme, checked in the three preparation scripts: a WikiText id is the 0-based article index in heading order over the two raw training files (same heading pattern); a Gutenberg id is the dataset's text_id. The schemes are comparable (experiment 3's script does not pin the dataset revisions that experiments 1 and 2 pin; the article count 29,443 is asserted).",
+    "exp1, wikitext: 11,369 ids, 0 of them in the reserved list.",
+    "exp2, wikitext: 11,369 ids, 0 of them in the reserved list.",
+    "exp3, wikitext: 11,369 ids, 0 of them in the reserved list.",
+    "exp1, gutenberg: 3,250 ids, 0 of them in the reserved list.",
+    "exp2, gutenberg: 3,250 ids, 0 of them in the reserved list.",
+    "exp3, gutenberg: 3,250 ids, 0 of them in the reserved list.",
+    "exp1 pilot list, wikitext: 6,409 ids, 0 of them in the reserved list.",
+    "exp2 pilot list, wikitext: 6,409 ids, 0 of them in the reserved list.",
+    "exp3 pilot list, wikitext: 6,409 ids, 0 of them in the reserved list.",
+    "Experiments 1 and 3 used identical document id sets.",
+    "The WikiText reserved list is identical to the unused lists of experiments 1 and 2.",
+    "The later (round-2) experiments are the ones that consume this reserved text; this evaluation read only the id lists."
+   ],
+   "tables": [
+    "tables/task13_prediction_hashes.csv",
+    "tables/task13_reserved_overlap.csv"
+   ],
+   "sources": [
+    "experiment_1/results/predictions_frozen.md",
+    "experiment_2/frozen_predictions_2026-12-23.json",
+    "experiment_3/results/predictions_frozen.md",
+    "experiment_3/data/reserved_wikitext_ids.json",
+    "experiment_3/data/reserved_gutenberg_ids.json"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "table": "tables/task13_prediction_hashes.csv",
+   "sources": [
+    "experiment_1/results/predictions_frozen.md",
+    "experiment_2/frozen_predictions_2026-12-23.json",
+    "experiment_3/results/predictions_frozen.md"
+   ],
+   "columns": "experiment, file, sha256, expected_sha256, expected_from, match, status"
+  },
+  {
+   "table": "tables/task13_reserved_overlap.csv",
+   "sources": [
+    "experiment_3/data/reserved_*_ids.json",
+    "experiment_1/results/data_manifest.json",
+    "experiment_1/data/docs_*.parquet",
+    "experiment_2/data/doc_ids.json",
+    "experiment_3/data/splits.json"
+   ],
+   "columns": "experiment, corpus, n_ids_used, n_reserved, n_overlap, status"
+  }
+ ],
+ "disagreements": [],
+ "missing": [],
+ "metrics": {
+  "n_prediction_hashes_matching": 3
+ },
+ "extra": {},
+ "max_recompute_diff": 0.0,
+ "inputs": {
+  "experiment_3/results/predictions_frozen.sha256": "40ccd08f6d341a4240d8b58a421d4644c58e14c4cfb0090c1f286659b3d3d03f",
+  "experiment_1/results/predictions_frozen.md": "5bb29cb81a02efec605819204f88b81495c00cfbcda13d92a37a11d5deb2d079",
+  "experiment_2/frozen_predictions_2026-12-23.json": "df727bca3c36e7f2056abb795bc912b84bc06c3a484cdcfb6f1959626ba2568e",
+  "experiment_3/results/predictions_frozen.md": "267c29e6f5b3ef5aee55ad4033d77a6887001e5fbc2848abbfe06bc7d3c6bd27",
+  "experiment_1/prep_data.py": "9ecf62e7da4b56cf414cfa2da83e440eaa0fc4556cce1bad26089df2913fac27",
+  "experiment_2/prep_data.py": "a85fc267e4689f31061d77108a3a044daf4a1af5318f058233341586770358d1",
+  "experiment_3/src/prepare_data.py": "3b5a8eb0655f8f65dcb17899ff899ead2468de9d068a88886eb25d0bfbb46e99",
+  "experiment_1/config.py": "d2eac09e01b596bd0e4a30112edcf47f46bdea1eb7764ceceedfa54a3af2a583",
+  "experiment_3/data/reserved_wikitext_ids.json": "5a05f9e8b4ec2c4f1bad969c4b9735d65531fdcfed6c0c07e976bac35f4fc48a",
+  "experiment_3/data/reserved_gutenberg_ids.json": "20c50505387758f33ae2ec5a5392a00c5662dba6850255cee1e902afd07a8c71",
+  "experiment_1/results/data_manifest.json": "4d6abcc66b1c5dd9fcc38a59c3d870c6b92518b06280e84fbf5c20829263c9aa",
+  "experiment_2/data/doc_ids.json": "198bb1a1b42ac4286368ccfeae4beddedc9af2b58e0a69aa7c70af72c97c1396",
+  "experiment_3/data/splits.json": "d08ad49acebc0b7d3a27d1cb5fa4478644a809096f7eb071dae0d2199c876934",
+  "experiment_1/data/docs_wikitext_r0.parquet": "0bc320c6d13119ed2c5c62dea1e27e798ba3509a921baf65756bd6850706696a",
+  "experiment_1/data/docs_wikitext_r1.parquet": "4619dbd82261da4c85079f6b3ee86d280a286f3d771908a3da819da93969fd2b",
+  "experiment_1/data/docs_wikitext_r2.parquet": "caa2a25a09c73a992df0cbc745d082591f4c5f00b6f35a0a6256e4fb2208a8d5",
+  "experiment_1/data/docs_wikitext_r3.parquet": "8c54b3d81681d9457c038ee33247dd7ce97f3e6daac0ce8849e7f04e4a5c50e2",
+  "experiment_1/data/docs_wikitext_r4.parquet": "ee66d24b9eb6bd9861ba41f1f357c4bb7be1b926ac3337d1008b3c3ff3be182f",
+  "experiment_1/data/docs_gutenberg_r0.parquet": "83a76521df450e10620103e0f3aa801cba113e452f8beba4a1052b6c79e5efcb",
+  "experiment_1/data/docs_gutenberg_r1.parquet": "18ef7345c95c748c3e258d3d77db6c15a05e23ecdf559321aabe6c4db0d02e9c",
+  "experiment_1/data/docs_gutenberg_r2.parquet": "2b8ec76e2018e7c341e8c50cf2f5b85ddb8f715f2cb1b917770c95c3f0c0ea38",
+  "experiment_1/data/docs_gutenberg_r3.parquet": "89ae0291f194cbfc375c2405fc58be7ff024c67cc87f01c4e208638992525b5a",
+  "experiment_1/data/docs_gutenberg_r4.parquet": "575de14fcc8337f9d1598cef7e878a9ba340f20c511ea703522c3db126b4f1c3",
+  "experiment_3/data/pilot_wikitext_ids.json": "ae8bbf5477db65ffa7a488a907b566062aa6fc99133e0ec1f21e8d341068e71c"
+ }
+}

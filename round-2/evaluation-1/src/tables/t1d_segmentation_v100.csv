@@ -1,0 +1,14 @@
+corpus,replicate,pieces_used_bpe,pieces_used_unigram,pieces_shared,test_word_types,share_types_segmented_identically,status
+wikitext,0,100,100,78,44426,0.466461,exploratory
+wikitext,1,100,100,77,45874,0.441971,exploratory
+wikitext,2,100,100,78,45080,0.481167,exploratory
+wikitext,3,100,100,78,45743,0.490348,exploratory
+wikitext,4,100,100,80,45971,0.491462,exploratory
+gutenberg,0,100,100,69,36486,0.406622,exploratory
+gutenberg,1,100,100,70,34570,0.455887,exploratory
+gutenberg,2,100,100,72,32776,0.462473,exploratory
+gutenberg,3,100,100,71,34774,0.443636,exploratory
+gutenberg,4,100,100,67,33176,0.445925,exploratory
+# source: experiment_1/results/units/{corpus}_r{0-4}_{bpe,unigram}_V100_main.npz
+# columns: seg (split on newline, then spaces)
+# note: The end-of-word marker '$' is fused to pieces (e.g. a$) or stands alone; each such string is counted as its own piece. Counts are of pieces used on test word types.

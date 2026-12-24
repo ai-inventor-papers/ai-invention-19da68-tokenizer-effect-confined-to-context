@@ -1,0 +1,29 @@
+corpus,setting,tokenizer,mean,ci95_lo,ci95_hi,n,status
+wikitext,order2_20k,bpe,0.189169,0.177643,0.200696,5,from stored results
+wikitext,order2_20k,unigram,0.187053,0.173954,0.200152,5,from stored results
+wikitext,order2_50k,bpe,0.15089,0.125496,0.176283,5,from stored results
+wikitext,order2_50k,unigram,0.144985,0.126555,0.163415,5,from stored results
+wikitext,order3_200k,bpe,-0.0136239,-0.0421532,0.0149055,5,from stored results
+wikitext,order3_200k,unigram,0.0201952,-0.00844331,0.0488336,5,from stored results
+wikitext,best_20k,bpe,0.113162,0.0849029,0.141422,5,from stored results
+wikitext,best_20k,unigram,0.0361779,0.00125775,0.0710981,5,from stored results
+wikitext,best_50k,bpe,0.170533,0.143296,0.197769,5,from stored results
+wikitext,best_50k,unigram,0.0372996,-0.00584974,0.080449,5,from stored results
+wikitext,best_200k,bpe,0.107669,0.0594837,0.155854,5,from stored results
+wikitext,best_200k,unigram,0.0843179,0.0410528,0.127583,5,from stored results
+gutenberg,order2_20k,bpe,0.104559,0.0802375,0.128881,5,from stored results
+gutenberg,order2_20k,unigram,0.1159,0.0755902,0.15621,5,from stored results
+gutenberg,order2_50k,bpe,0.0664484,0.0482882,0.0846086,5,from stored results
+gutenberg,order2_50k,unigram,0.030361,0.00954395,0.0511782,5,from stored results
+gutenberg,order3_200k,bpe,,,,0,from stored results
+gutenberg,order3_200k,unigram,,,,0,from stored results
+gutenberg,best_20k,bpe,0.0974816,0.0778773,0.117086,5,from stored results
+gutenberg,best_20k,unigram,0.005731,-0.0176471,0.0291091,5,from stored results
+gutenberg,best_50k,bpe,0.13665,0.119661,0.153639,5,from stored results
+gutenberg,best_50k,unigram,0.121316,0.0848746,0.157757,5,from stored results
+gutenberg,best_200k,bpe,0.0392131,0.021143,0.0572832,5,from stored results
+gutenberg,best_200k,unigram,0.0942205,0.0539116,0.134529,5,from stored results
+# source: experiment_2/results/contrasts.csv
+# columns: variant=components, type_minus_token_CE_H_{bpe,unigram}_{setting}: mean, ci95_lo, ci95_hi, n
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: Positive = type weighting raises cross-entropy on withheld words (worse).

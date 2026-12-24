@@ -1,0 +1,16 @@
+corpus,contrast,kn_gap,wb_gap,abs_difference,kn_verdict,wb_verdict,verdict_differs,status
+wikitext,fixed_n2_B20000,-0.0868312,-0.0869566,0.000125403,BPE better,BPE better,False,from stored results
+wikitext,fixed_n2_B50000,0.144902,0.143357,0.00154464,unigram tokenizer better,unigram tokenizer better,False,from stored results
+wikitext,fixed_n3_B200000,-0.0367938,-0.0359392,0.000854665,BPE better,BPE better,False,from stored results
+wikitext,best_B20000,-0.638661,-0.63872,5.92628e-05,BPE better,BPE better,False,from stored results
+wikitext,best_B50000,-1.01243,-1.01237,6.21461e-05,BPE better,BPE better,False,from stored results
+wikitext,best_B200000,0.0263426,0.0371619,0.0108192,unigram tokenizer better,unigram tokenizer better,False,from stored results
+gutenberg,fixed_n2_B20000,-0.017784,-0.0178604,7.64045e-05,undecided,undecided,False,from stored results
+gutenberg,fixed_n2_B50000,0.174221,0.17292,0.00130019,unigram tokenizer better,unigram tokenizer better,False,from stored results
+gutenberg,fixed_n3_B200000,,,,incomplete,incomplete,False,from stored results
+gutenberg,best_B20000,-0.668622,-0.668703,8.14053e-05,BPE better,BPE better,False,from stored results
+gutenberg,best_B50000,-0.450843,-0.456858,0.00601523,BPE better,BPE better,False,from stored results
+gutenberg,best_B200000,-0.00658768,-0.00542348,0.00116421,equivalent (significant sign: BPE lower CE),equivalent,True,from stored results
+# source: experiment_1/results/primary_contrasts.csv
+# columns: mean_gap_bits and verdict for smoother=kn and smoother=wb, every contrast
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled

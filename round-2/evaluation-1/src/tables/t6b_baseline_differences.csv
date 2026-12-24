@@ -1,0 +1,40 @@
+corpus,budget,difference,mean_bits,ci95_lo,ci95_hi,n_replicates,status
+wikitext,20000,BPE - char (largest order),-4.34022,-4.36966,-4.31079,5,post hoc
+wikitext,20000,unigram - char (largest order),-3.70156,-3.74534,-3.65779,5,post hoc
+wikitext,20000,BPE - char (interpolated),-3.56269,-3.59497,-3.53041,5,post hoc
+wikitext,20000,unigram - char (interpolated),-2.92403,-2.97601,-2.87206,5,post hoc
+wikitext,20000,BPE - lookup,-0.0962771,-0.111421,-0.0811335,5,post hoc
+wikitext,20000,unigram - lookup,0.542384,0.49717,0.587597,5,post hoc
+wikitext,50000,BPE - char (largest order),-4.96246,-4.99726,-4.92765,5,post hoc
+wikitext,50000,unigram - char (largest order),-3.95003,-3.99781,-3.90224,5,post hoc
+wikitext,50000,BPE - char (interpolated),-2.80099,-2.83597,-2.76601,5,post hoc
+wikitext,50000,unigram - char (interpolated),-1.78856,-1.84138,-1.73574,5,post hoc
+wikitext,50000,BPE - lookup,0.331394,0.317848,0.344939,5,post hoc
+wikitext,50000,unigram - lookup,1.34382,1.29,1.39764,5,post hoc
+wikitext,200000,BPE - char (largest order),-2.7177,-2.75251,-2.6829,5,post hoc
+wikitext,200000,unigram - char (largest order),-2.74405,-2.77585,-2.71225,5,post hoc
+wikitext,200000,BPE - char (interpolated),-1.27927,-1.30236,-1.25619,5,post hoc
+wikitext,200000,unigram - char (interpolated),-1.30562,-1.3247,-1.28654,5,post hoc
+wikitext,200000,BPE - lookup,-0.0261774,-0.0326778,-0.019677,5,post hoc
+wikitext,200000,unigram - lookup,-0.05252,-0.0609565,-0.0440835,5,post hoc
+gutenberg,20000,BPE - char (largest order),-3.27657,-3.39312,-3.16002,5,post hoc
+gutenberg,20000,unigram - char (largest order),-2.60795,-2.68716,-2.52873,5,post hoc
+gutenberg,20000,BPE - char (interpolated),-2.20624,-2.28617,-2.1263,5,post hoc
+gutenberg,20000,unigram - char (interpolated),-1.53761,-1.5975,-1.47773,5,post hoc
+gutenberg,20000,BPE - lookup,0.115143,0.0974417,0.132845,5,post hoc
+gutenberg,20000,unigram - lookup,0.783765,0.726975,0.840556,5,post hoc
+gutenberg,50000,BPE - char (largest order),-3.72285,-3.84676,-3.59894,5,post hoc
+gutenberg,50000,unigram - char (largest order),-3.27201,-3.36729,-3.17672,5,post hoc
+gutenberg,50000,BPE - char (interpolated),-1.48625,-1.54757,-1.42494,5,post hoc
+gutenberg,50000,unigram - char (interpolated),-1.03541,-1.07666,-0.994162,5,post hoc
+gutenberg,50000,BPE - lookup,0.234588,0.225286,0.24389,5,post hoc
+gutenberg,50000,unigram - lookup,0.685431,0.655622,0.71524,5,post hoc
+gutenberg,200000,BPE - char (largest order),-0.569804,-0.591137,-0.548471,5,post hoc
+gutenberg,200000,unigram - char (largest order),-0.563216,-0.582781,-0.543652,5,post hoc
+gutenberg,200000,BPE - char (interpolated),-0.410141,-0.427598,-0.392684,5,post hoc
+gutenberg,200000,unigram - char (interpolated),-0.403553,-0.421224,-0.385883,5,post hoc
+gutenberg,200000,BPE - lookup,-0.0676339,-0.0773575,-0.0579103,5,post hoc
+gutenberg,200000,unigram - lookup,-0.0610462,-0.0708861,-0.0512064,5,post hoc
+# source: experiment_1/results/yardstick_per_replicate.csv
+# columns: per-replicate differences of ce_* columns, smoother=kn
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled

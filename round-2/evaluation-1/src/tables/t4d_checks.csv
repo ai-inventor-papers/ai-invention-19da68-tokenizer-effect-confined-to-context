@@ -1,0 +1,28 @@
+check,passed,value,limit,status
+wikitext_article_count,True,29443,29443,from stored results
+wikitext_word_count,True,83681267,83681267,from stored results
+wikitext_rest_size,True,23034,23034,from stored results
+gutenberg_eligible_books,True,3944,3250,from stored results
+replicate_targets_met,True,30,30,from stored results
+train500k_exact,True,10,10,from stored results
+pairwise_disjointness,True,0,0,from stored results
+unsmoothed_max_err,True,7.105427357601002e-15,1e-09,from stored results
+dsep_assertions,True,68,None,from stored results
+hard_vocab_limit_false_count,True,6,None,from stored results
+tune_failures,True,0,0,from stored results
+kn_dev_worse_than_wb,False,0.0747,0.05,from stored results
+predictions_frozen_before_units,True,5bb29cb81a02efec605819204f88b81495c00cfbcda13d92a37a11d5deb2d079,None,from stored results
+failed_units,True,0,0,from stored results
+runtime_cut_rule,True,177.6,180,from stored results
+tuning_check,True,0.00011533953852982393,0.002,from stored results
+determinism,True,0,0,from stored results
+interpolation_endpoints,True,0.0,1e-12,from stored results
+decomposition_additivity,True,2.220446049250313e-16,1e-09,from stored results
+pilot_sanity,True,0.12686253456868357,0.5,from stored results
+incomplete_contrasts,False,2,0,from stored results
+test_run_schema_validation,True,PASSED,PASSED,from stored results
+interpolation_check,False,0.05525977233142143,0.01,from stored results
+full_output_schema_validation,True,PASSED,PASSED,from stored results
+full_output_size_mb,True,62.3,100,from stored results
+# source: experiment_1/results/checks.json
+# columns: key, pass, value, limit

@@ -1,0 +1,9 @@
+corpus,contrast,test,status,share_p<0.05,share_p<0.05/9,share_abs_mean_ge_observed,observed_mean,max_abs_placebo_mean
+wikitext,I_order2_50k,swap withheld label within pairs,audit (not pre-registered),0.048,0.004,0,-0.129757,0.0533176
+gutenberg,I_order2_50k,swap withheld label within pairs,audit (not pre-registered),0.042,0.008,0,-0.0848751,0.0560678
+wikitext,G_H_order2_50k,swap tokenizer label word by word,audit (not pre-registered),0.036,0.004,0.612,-0.00566169,0.0385893
+wikitext,G_H_order3_200k,swap tokenizer label word by word,audit (not pre-registered),0.06,0.006,0,0.0719211,0.0469945
+gutenberg,G_H_best_200k,swap tokenizer label word by word,audit (not pre-registered),0.062,0.008,0,0.0597479,0.0367723
+# source: experiment_2/results/audit_headline.json
+# columns: corpus, contrast, test, status, share_p<0.05, share_p<0.05/9, share_abs_mean_ge_observed, observed_mean, max_abs_placebo_mean
+# note: rates as stored; 500 draws each according to the experiment README

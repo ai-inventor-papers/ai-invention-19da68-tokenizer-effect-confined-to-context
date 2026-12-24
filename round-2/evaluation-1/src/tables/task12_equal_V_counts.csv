@@ -1,0 +1,33 @@
+status,experiment,words,corpus,order,n_cells,G_positive,G_negative,interval_above_zero,interval_below_zero,V_min,V_max
+post hoc,exp1,all test words,gutenberg,1,18,11,7,11,7,60,32000
+post hoc,exp1,all test words,gutenberg,2,18,5,13,3,12,60,32000
+post hoc,exp1,all test words,gutenberg,3,18,0,18,0,18,60,32000
+post hoc,exp1,all test words,gutenberg,4,18,0,18,0,15,60,32000
+post hoc,exp1,all test words,gutenberg,5,18,2,16,0,10,60,32000
+post hoc,exp1,all test words,gutenberg,6,18,3,15,0,9,60,32000
+post hoc,exp1,all test words,wikitext,1,21,16,5,16,5,60,32000
+post hoc,exp1,all test words,wikitext,2,21,8,13,7,12,60,32000
+post hoc,exp1,all test words,wikitext,3,21,3,18,1,11,60,32000
+post hoc,exp1,all test words,wikitext,4,21,6,15,1,7,60,32000
+post hoc,exp1,all test words,wikitext,5,21,7,14,1,8,60,32000
+post hoc,exp1,all test words,wikitext,6,21,9,12,1,7,60,32000
+post hoc,exp2,withheld words (post hoc),gutenberg,1,13,4,9,2,3,100,12000
+post hoc,exp2,withheld words (post hoc),gutenberg,2,13,9,4,3,0,100,12000
+post hoc,exp2,withheld words (post hoc),gutenberg,3,13,13,0,11,0,100,12000
+post hoc,exp2,withheld words (post hoc),gutenberg,4,13,13,0,13,0,100,12000
+post hoc,exp2,withheld words (post hoc),gutenberg,5,13,13,0,13,0,100,12000
+post hoc,exp2,withheld words (post hoc),wikitext,1,13,7,6,3,1,100,12000
+post hoc,exp2,withheld words (post hoc),wikitext,2,13,7,6,3,0,100,12000
+post hoc,exp2,withheld words (post hoc),wikitext,3,13,11,2,10,0,100,12000
+post hoc,exp2,withheld words (post hoc),wikitext,4,13,13,0,13,0,100,12000
+post hoc,exp2,withheld words (post hoc),wikitext,5,13,13,0,13,0,100,12000
+post hoc,exp3,all test words,gutenberg,1,9,6,3,6,3,150,9000
+post hoc,exp3,all test words,gutenberg,2,9,1,8,1,8,150,9000
+post hoc,exp3,all test words,gutenberg,3,9,0,9,0,9,150,9000
+post hoc,exp3,all test words,wikitext,1,8,7,1,7,1,150,6000
+post hoc,exp3,all test words,wikitext,2,8,1,7,1,6,150,6000
+post hoc,exp3,all test words,wikitext,3,8,0,8,0,6,150,6000
+# source: experiment_1/results/equal_V_gap.csv; experiment_3/results/decomposition.csv; experiment_2/results/exploratory_equal_vocabulary.csv
+# columns: status, experiment, words, corpus, order, n_cells, G_positive, G_negative, interval_above_zero, interval_below_zero, V_min, V_max
+# intervals: per-replicate values, mean +/- t(0.975, n-1)*sd/sqrt(n) (95%; t=2.776 for n=5) and t(0.95, n-1) (90%; t=2.132), sd with ddof 1; corpora are never pooled
+# note: counts of equal-vocabulary cells; G = BPE - unigram, positive = unigram better; interval = 95% t
