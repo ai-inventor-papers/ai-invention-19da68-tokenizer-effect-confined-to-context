@@ -1,0 +1,690 @@
+{
+  "title": "Novelty check: end-of-word markers in tokenizer comparisons",
+  "answer": "Claim 1 (marker convention changes the cross-entropy gap): PARTLY REPORTED, high confidence for partial overlap, moderate confidence that no single work has the full crossing. Smit et al. 2021 [1] varied marker styles with Morfessor units, n-gram models and perplexity in Finnish; in their Table 3(c) the Morfessor setting with the lowest perplexity changes with marker style (our reading, not their claim, and only approximately comparable). Land and Meister 2026 [3] compared BPE and MinGram under boundary marker schemes with a neural model. Neither work combines all four ingredients: marker convention varied, BPE vs unigram tokenizer, count-based n-gram model and held-out likelihood. Jacobs and Pinter 2022 [4] tested word-initial vs word-final marking with a bigram model but only for the unigram tokenizer. If the concurrent experiment confirms the claim, safe wording is: marker convention is known to matter in subword n-gram modelling for speech recognition and in tokenizer studies; what was not found is a measurement of how the BPE-versus-unigram cross-entropy gap under count-based n-gram models depends on it.\n\nClaim 2 (lone-marker rates): PARTLY REPORTED, moderate-low confidence. The SentencePiece README [12] shows one example where a unigram model emits a lone marker, and Uzan et al. 2024 [7] show a segmentation where the boundary symbol stands apart. No work found in the searches listed counts how often unigram vs BPE emits a lone marker by word types or word tokens.\n\nClaim 3 (greedy longest match beats both tokenizers at equal stored n-grams): PARTLY REPORTED, moderate confidence. Uzan et al. [7] found that greedy inference methods work well on intrinsic measures for a UnigramLM vocabulary, but trained no language model. JOLT (Singh et al. 2026 [26], abstract only) learns vocabularies for greedy longest match and reports compression only. No work found in the searches listed measured held-out likelihood under an n-gram model for this segmentation.\n\nClaim 4 (equal vocabulary and equal stored n-grams give opposite winners): PARTLY REPORTED, moderate confidence. Varjokallio et al. 2013 [8] showed that the ranking of segmenters changes with model size in Finnish. Smit et al. 2017 [2] matched about 40 million n-gram contexts across segmenters. The specific reversal between equal-vocabulary matching and equal-stored-n-gram matching for BPE vs unigram was not found.\n\nClaim 5 (gap is small relative to the gain over a character model): PARTLY REPORTED, moderate-high confidence. Smit et al. 2021 [1] state that \"the actual segmentation method has only a minor effect on the speech recognition performance\" when language model size and context length are tuned to a comparable level. Yavuz et al. [5] show small absolute differences in bits per byte between BPE and UnigramLM but give no character baseline. No work found in the searches listed states a share-of-gain figure.\n\nThe convention table (section 3 of the report) documents how tools and papers mark word boundaries, covering SentencePiece [12][13], GPT-2 [15], BERT [16], GNMT [17], subword-nmt [10][11] and Hugging Face tokenizers [18]. Sennrich et al. 2016 / subword-nmt before version 0.2 [10][11] matches the study's optional word-final marker exactly; SentencePiece's treat_whitespace_as_suffix option [12] is the closest other match (that it can merge is our inference).\n\nCorrections that matter for the study: cite BPE merging to Sennrich et al. 2016 [10] and Gage 1994 [30], not Bostrom and Durrett; Bostrom and Durrett [20] say the unigram method \"matches or outperforms\" BPE, not that it is strictly better; Hirsimäki et al. 2006 [19] write \"#\" for word breaks, not a tag; and Erdogan et al. [36] is one paper, not two.\n\nNot read: Smit's 2019 Aalto doctoral thesis (bot check), Gage 1994, smoothing papers [31][32][33]. Read as abstracts or little more: [22][24][26][28][34][40][45]. Records only: [30][31][32][33][35]. Searches were in English; forward citations were screened by title only.\n\nNot checked: a passage quoted from [2] (Improved Subword Modeling for WFST-Based Speech Recognition) and [3] (Explicit Boundary Markers for Subword Vocabularies) and [6] (Improving Tokenisation by Alternative Treatment of Spaces) and [7] (Greed is All You Need: An Evaluation of Tokenizer Inference Methods) and [9] (Analysis of Morph-Based Speech Recognition and the Modeling of Out-of-Vocabulary Words Across Languages) was not found there, so what rests on those sources alone is unconfirmed.",
+  "sources": [
+    {
+      "index": 1,
+      "url": "https://acris.aalto.fi/ws/portalfiles/portal/52484122/ELEC_Smit_Advances_in_Subword_based_CSL.pdf",
+      "title": "Advances in subword-based HMM-DNN speech recognition across languages",
+      "summary": "Smit, Virpioja and Kurimo 2021. Subword speech recognition across languages with varied marker styles and Morfessor/character n-gram models. Full text.",
+      "authors": [
+        "Peter Smit",
+        "Sami Virpioja",
+        "Mikko Kurimo"
+      ],
+      "year": 2021,
+      "supporting_passages": [
+        {
+          "quote": "When we compare the speech recognition results with the perplexity values on the same development set (Table 3c), we see that they do not follow the same pattern.",
+          "locator": "sec. 3.2, Table 3(c)"
+        },
+        {
+          "quote": "The language model perplexities reported in the experiments are normalized on the number of words",
+          "locator": "sec. 3.1.4"
+        },
+        {
+          "quote": "the actual segmentation method has only a minor effect on the speech recognition performance",
+          "locator": "sec. 2"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "url": "https://www.isca-archive.org/interspeech_2017/smit17_interspeech.pdf",
+      "title": "Improved Subword Modeling for WFST-Based Speech Recognition",
+      "summary": "Smit, Virpioja and Kurimo 2017. Subword speech recognition comparing BPE, Morfessor and others at matched n-gram context sizes. Full text.",
+      "authors": [
+        "Peter Smit",
+        "Sami Virpioja",
+        "Mikko Kurimo"
+      ],
+      "year": 2017,
+      "supporting_passages": []
+    },
+    {
+      "index": 3,
+      "url": "https://arxiv.org/abs/2608.08847",
+      "title": "Explicit Boundary Markers for Subword Vocabularies",
+      "summary": "Land and Meister 2026. Boundary marker schemes for BPE and MinGram with a neural model, three seeds, English/Korean/Russian. Full text.",
+      "authors": [
+        "Sander Land",
+        "Clara Meister"
+      ],
+      "year": 2026,
+      "supporting_passages": []
+    },
+    {
+      "index": 4,
+      "url": "https://arxiv.org/abs/2208.01561",
+      "title": "Lost in Space Marking",
+      "summary": "Jacobs and Pinter 2022. Word-initial vs word-final marking for the unigram tokenizer with a bigram model and perplexity. Full text.",
+      "authors": [
+        "Cassandra L. Jacobs",
+        "Yuval Pinter"
+      ],
+      "year": 2022,
+      "supporting_passages": [
+        {
+          "quote": "a Unigram LM tokenizer trained on pre-tokenized English text is better off marking the word-initial token, while one trained on raw text benefits from marking word ends.",
+          "locator": "abstract"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "url": "https://arxiv.org/abs/2609.19145",
+      "title": "Objective vs. Search: Decomposing What Makes a Good Tokeniser",
+      "summary": "Yavuz, Meister and Pimentel 2026. Objective vs search for tokenizers; Llama-style models up to 1B parameters; BPE beats UnigramLM in English bits per byte. Full text.",
+      "authors": [
+        "Ahmetcan Yavuz",
+        "Clara Meister",
+        "Tiago Pimentel"
+      ],
+      "year": 2026,
+      "supporting_passages": [
+        {
+          "quote": "the search procedure—not the objective—is the dominant factor",
+          "locator": "abstract"
+        },
+        {
+          "quote": "All four are trained with an identical preprocessing pipeline",
+          "locator": "sec. 6"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "url": "https://aclanthology.org/2022.emnlp-main.786",
+      "title": "Improving Tokenisation by Alternative Treatment of Spaces",
+      "summary": "Gow-Smith et al. 2022. Spaces as always-separate tokens for BPE and unigram; transformer downstream tasks, no perplexity. Full text searched.",
+      "authors": [
+        "Edward Gow-Smith",
+        "Harish Tayyar Madabushi",
+        "Carolina Scarton",
+        "Aline Villavicencio"
+      ],
+      "year": 2022,
+      "supporting_passages": []
+    },
+    {
+      "index": 7,
+      "url": "https://aclanthology.org/2024.acl-short.73",
+      "title": "Greed is All You Need: An Evaluation of Tokenizer Inference Methods",
+      "summary": "Uzan, Schmidt, Tanner and Pinter 2024. Greedy and other inference methods on UnigramLM vocabularies; intrinsic measures only, no language model. Full text.",
+      "authors": [
+        "Omri Uzan",
+        "Craig W. Schmidt",
+        "Chris Tanner",
+        "Yuval Pinter"
+      ],
+      "year": 2024,
+      "supporting_passages": []
+    },
+    {
+      "index": 8,
+      "url": "http://users.ics.aalto.fi/svirpioj/online-papers/varjokallio2013asru.pdf",
+      "title": "Learning a subword vocabulary based on unigram likelihood",
+      "summary": "Varjokallio, Kurimo and Virpioja 2013. Unigram likelihood as vocabulary criterion; segmenter ranking changes with model size; Finnish. Full text.",
+      "authors": [
+        "Matti Varjokallio",
+        "Mikko Kurimo",
+        "Sami Virpioja"
+      ],
+      "year": 2013,
+      "supporting_passages": [
+        {
+          "quote": "G1G and Morfessor LW perform better than baseline Morfessor method except for the smallest models.",
+          "locator": "sec. 3.4"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "url": "https://aclanthology.org/N07-1048",
+      "title": "Analysis of Morph-Based Speech Recognition and the Modeling of Out-of-Vocabulary Words Across Languages",
+      "summary": "Creutz et al. 2007. Morph-based speech recognition across languages; morph n-gram models at roughly matched parameter budgets. Full text.",
+      "authors": [
+        "Mathias Creutz",
+        "Teemu Hirsimäki",
+        "Mikko Kurimo",
+        "Antti Puurula",
+        "Janne Pylkkönen",
+        "Vesa Siivola",
+        "Matti Varjokallio",
+        "Ebru Arisoy",
+        "Murat Saraçlar",
+        "Andreas Stolcke"
+      ],
+      "year": 2007,
+      "supporting_passages": []
+    },
+    {
+      "index": 10,
+      "url": "https://aclanthology.org/P16-1162",
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "summary": "Sennrich, Haddow and Birch 2016. BPE for neural machine translation; introduced the word-final end-of-word symbol. Full text searched.",
+      "authors": [
+        "Rico Sennrich",
+        "Barry Haddow",
+        "Alexandra Birch"
+      ],
+      "year": 2016,
+      "supporting_passages": []
+    },
+    {
+      "index": 11,
+      "url": "https://github.com/rsennrich/subword-nmt",
+      "title": "subword-nmt repository README",
+      "summary": "subword-nmt repository README. Documents the end-of-word token and its change from separate to fused in version 0.2. Full text.",
+      "authors": null,
+      "year": null,
+      "supporting_passages": []
+    },
+    {
+      "index": 12,
+      "url": "https://github.com/google/sentencepiece",
+      "title": "SentencePiece repository README and training options",
+      "summary": "SentencePiece repository README and options. Documents the default word-initial meta symbol and treat_whitespace_as_suffix option. Full text.",
+      "authors": null,
+      "year": null,
+      "supporting_passages": [
+        {
+          "quote": "['▁I', '▁saw', '▁a', '▁girl', '▁with', '▁a', '▁', 'te', 'le', 's', 'c', 'o', 'pe', '.']",
+          "locator": "README.md, line 54"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "url": "https://aclanthology.org/D18-2012",
+      "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
+      "summary": "Kudo and Richardson 2018. SentencePiece library paper describing whitespace escaping and subword tokenization. Full text.",
+      "authors": [
+        "Taku Kudo",
+        "John Richardson"
+      ],
+      "year": 2018,
+      "supporting_passages": []
+    },
+    {
+      "index": 14,
+      "url": "https://aclanthology.org/P18-1007",
+      "title": "Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates",
+      "summary": "Kudo 2018. Unigram tokenizer and subword regularization; vocabulary built by iterative pruning. Full text, relevant section.",
+      "authors": [
+        "Taku Kudo"
+      ],
+      "year": 2018,
+      "supporting_passages": []
+    },
+    {
+      "index": 15,
+      "url": "https://github.com/openai/gpt-2/blob/master/src/encoder.py",
+      "title": "GPT-2 encoder.py",
+      "summary": "GPT-2 encoder.py. Source code showing byte-level word-initial marking with the GPT-2 regex. Source code read.",
+      "authors": null,
+      "year": null,
+      "supporting_passages": []
+    },
+    {
+      "index": 16,
+      "url": "https://github.com/google-research/bert/blob/master/tokenization.py",
+      "title": "BERT tokenization.py",
+      "summary": "BERT tokenization.py. Source code showing the \"##\" continuation prefix for WordPiece. Source code read.",
+      "authors": null,
+      "year": null,
+      "supporting_passages": []
+    },
+    {
+      "index": 17,
+      "url": "https://arxiv.org/abs/1609.08144",
+      "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+      "summary": "Wu et al. 2016 (GNMT). Word-initial underscore marking described in the neural machine translation system. Full text, relevant section.",
+      "authors": [
+        "Yonghui Wu",
+        "Mike Schuster",
+        "Zhifeng Chen",
+        "Quoc V. Le",
+        "Mohammad Norouzi",
+        "Wolfgang Macherey",
+        "Maxim Krikun",
+        "Yuan Cao",
+        "Qin Gao",
+        "Klaus Macherey",
+        "Jeff Klingner",
+        "Apurva Shah",
+        "Melvin Johnson",
+        "Xiaobing Liu",
+        "Łukasz Kaiser",
+        "Stephan Gouws",
+        "Yoshikiyo Kato",
+        "Taku Kudo",
+        "Hideto Kazawa",
+        "Keith Stevens",
+        "George Kurian",
+        "Nishant Patil",
+        "Wei Wang",
+        "Cliff Young",
+        "Jason Smith",
+        "Jason Riesa",
+        "Alex Rudnick",
+        "Oriol Vinyals",
+        "Greg Corrado",
+        "Macduff Hughes",
+        "Jeffrey Dean"
+      ],
+      "year": 2016,
+      "supporting_passages": []
+    },
+    {
+      "index": 18,
+      "url": "https://github.com/huggingface/tokenizers/tree/v0.21.0",
+      "title": "Hugging Face tokenizers source code, tag v0.21.0",
+      "summary": "Hugging Face tokenizers v0.21.0 source. Boundary options: end_of_word_suffix, continuing_subword_prefix, ByteLevel, Metaspace. Source code read.",
+      "authors": null,
+      "year": null,
+      "supporting_passages": []
+    },
+    {
+      "index": 19,
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/b9490c4e-2504-417e-a2d8-0081ad2704c7/content",
+      "title": "Unlimited vocabulary speech recognition with morph language models applied to Finnish",
+      "summary": "Hirsimäki et al. 2006. Word boundaries as separate \"#\" units in morph n-gram models for Finnish speech recognition. Full text.",
+      "authors": [
+        "Teemu Hirsimäki",
+        "Mathias Creutz",
+        "Vesa Siivola",
+        "Mikko Kurimo",
+        "Sami Virpioja",
+        "Janne Pylkkönen"
+      ],
+      "year": 2006,
+      "supporting_passages": []
+    },
+    {
+      "index": 20,
+      "url": "https://aclanthology.org/2020.findings-emnlp.414",
+      "title": "Byte Pair Encoding is Suboptimal for Language Model Pretraining",
+      "summary": "Bostrom and Durrett 2020. Unigram tokenization matches or outperforms BPE on fine-tuned downstream tasks. Full text.",
+      "authors": [
+        "Kaj Bostrom",
+        "Greg Durrett"
+      ],
+      "year": 2020,
+      "supporting_passages": []
+    },
+    {
+      "index": 21,
+      "url": "https://aclanthology.org/2024.cawl-1.4",
+      "title": "Tokenization via Language Modeling: the Role of Preceding Text",
+      "summary": "Hronsky and Keuleers 2024. Count-based n-gram models over word, Morfessor and BPE segmentations in English, Turkish, Chinese. Full text.",
+      "authors": [
+        "Rastislav Hronsky",
+        "Emmanuel Keuleers"
+      ],
+      "year": 2024,
+      "supporting_passages": []
+    },
+    {
+      "index": 22,
+      "url": "https://aclanthology.org/2024.emnlp-main.202",
+      "title": "Leading Whitespaces of Language Models' Subword Vocabulary Pose a Confound for Calculating Word Probabilities",
+      "summary": "Oh and Schuler 2024. Leading whitespaces make word probabilities ill-defined under subword models. Abstract only.",
+      "authors": [
+        "Byung-Doh Oh",
+        "William Schuler"
+      ],
+      "year": 2024,
+      "supporting_passages": []
+    },
+    {
+      "index": 23,
+      "url": "https://aclanthology.org/2024.emnlp-main.1020",
+      "title": "How to Compute the Probability of a Word",
+      "summary": "Pimentel and Meister 2024. Correcting word probability computation affects measured outcomes in comprehension studies. Full text, relevant section.",
+      "authors": [
+        "Tiago Pimentel",
+        "Clara Meister"
+      ],
+      "year": 2024,
+      "supporting_passages": []
+    },
+    {
+      "index": 24,
+      "url": "https://colala.berkeley.edu/papers/mahowald2018word.pdf",
+      "title": "Word Forms Are Structured for Efficient Use",
+      "summary": "Mahowald et al. 2018. More frequent word forms are more orthographically well-formed across 96 languages. Abstract only.",
+      "authors": [
+        "Kyle Mahowald",
+        "Isabelle Dautriche",
+        "Edward Gibson",
+        "Steven T. Piantadosi"
+      ],
+      "year": 2018,
+      "supporting_passages": []
+    },
+    {
+      "index": 25,
+      "url": "https://cocosci.princeton.edu/papers/Meylan2024a.pdf",
+      "title": "Word Forms Reflect Trade-Offs Between Speaker Effort and Robust Listener Recognition",
+      "summary": "Meylan and Griffiths 2024. Phonotactic probability correlates with word frequency more than word length across 13 languages. Full text, relevant parts.",
+      "authors": [
+        "Stephan C. Meylan",
+        "Thomas L. Griffiths"
+      ],
+      "year": 2024,
+      "supporting_passages": []
+    },
+    {
+      "index": 26,
+      "url": "https://arxiv.org/abs/2607.23362",
+      "title": "Joint Optimization for Greedy Longest-match Tokenization",
+      "summary": "Singh et al. 2026 (JOLT). Learns vocabularies for greedy longest match; reports compression only. Abstract only.",
+      "authors": [
+        "Adhiraj Singh",
+        "Deepanshu Mody",
+        "Ghina Al Shdaifat",
+        "Hamza Alshamy",
+        "Adam Wiemerslage",
+        "Varshini Reddy",
+        "Craig W. Schmidt"
+      ],
+      "year": 2026,
+      "supporting_passages": []
+    },
+    {
+      "index": 27,
+      "url": "https://www.isca-archive.org/sltu_2014/tarjan14_sltu.pdf",
+      "title": "A bilingual study on the prediction of morph-based improvement",
+      "summary": "Tarján, Fegyó and Mihajlik 2014. Two boundary schemes with Morfessor and n-gram models in Hungarian and Romanian speech recognition. Full text.",
+      "authors": [
+        "Balázs Tarján",
+        "Tibor Fegyó",
+        "Péter Mihajlik"
+      ],
+      "year": 2014,
+      "supporting_passages": []
+    },
+    {
+      "index": 28,
+      "url": "https://aclanthology.org/2023.acl-long.284",
+      "title": "Tokenization and the Noiseless Channel",
+      "summary": "Zouhar et al. 2023. Rényi efficiency correlates with translation quality better than compressed length. Abstract and hypothesis section.",
+      "authors": [
+        "Vilém Zouhar",
+        "Clara Meister",
+        "Juan Gastaldi",
+        "Li Du",
+        "Mrinmaya Sachan",
+        "Ryan Cotterell"
+      ],
+      "year": 2023,
+      "supporting_passages": []
+    },
+    {
+      "index": 29,
+      "url": "https://aclanthology.org/2024.emnlp-main.40",
+      "title": "Tokenization Is More Than Compression",
+      "summary": "Schmidt et al. 2024. More compression does not give better downstream results; pre-tokenization matters. Full text searched.",
+      "authors": [
+        "Craig W. Schmidt",
+        "Varshini Reddy",
+        "Haoran Zhang",
+        "Alec Alameddine",
+        "Omri Uzan",
+        "Yuval Pinter",
+        "Chris Tanner"
+      ],
+      "year": 2024,
+      "supporting_passages": []
+    },
+    {
+      "index": 30,
+      "url": "https://ftp.math.utah.edu/pub/tex/bib/idx/cccuj/12/2/23_z.html",
+      "title": "A New Algorithm for Data Compression",
+      "summary": "Gage 1994. Original BPE data compression algorithm. Index record only.",
+      "authors": [
+        "Philip Gage"
+      ],
+      "year": 1994,
+      "supporting_passages": []
+    },
+    {
+      "index": 31,
+      "url": "https://doi.org/10.1006/csla.1999.0128",
+      "title": "An empirical study of smoothing techniques for language modeling",
+      "summary": "Chen and Goodman 1999. Empirical study of smoothing techniques for language modelling. Record only.",
+      "authors": [
+        "Stanley F. Chen",
+        "Joshua Goodman"
+      ],
+      "year": 1999,
+      "supporting_passages": []
+    },
+    {
+      "index": 32,
+      "url": "https://doi.org/10.1109/icassp.1995.479394",
+      "title": "Improved backing-off for M-gram language modeling",
+      "summary": "Kneser and Ney 1995. Improved backing-off for n-gram language modelling. Record only.",
+      "authors": [
+        "R. Kneser",
+        "H. Ney"
+      ],
+      "year": 1995,
+      "supporting_passages": []
+    },
+    {
+      "index": 33,
+      "url": "https://doi.org/10.1109/18.87000",
+      "title": "The zero-frequency problem: estimating the probabilities of novel events in adaptive text compression",
+      "summary": "Witten and Bell 1991. The zero-frequency problem in adaptive text compression. Record only.",
+      "authors": [
+        "I. H. Witten",
+        "T. C. Bell"
+      ],
+      "year": 1991,
+      "supporting_passages": []
+    },
+    {
+      "index": 34,
+      "url": "https://arxiv.org/abs/1609.07843",
+      "title": "Pointer Sentinel Mixture Models",
+      "summary": "Merity et al. 2016. Pointer sentinel mixture models; introduced the WikiText dataset. Abstract only.",
+      "authors": [
+        "Stephen Merity",
+        "Caiming Xiong",
+        "James Bradbury",
+        "Richard Socher"
+      ],
+      "year": 2016,
+      "supporting_passages": []
+    },
+    {
+      "index": 35,
+      "url": "https://arxiv.org/abs/2112.10508",
+      "title": "Between words and characters: A Brief History of Open-Vocabulary Modeling and Tokenization in NLP",
+      "summary": "Mielke et al. 2021. Survey of open-vocabulary modelling and tokenization in NLP. Record only.",
+      "authors": [
+        "Sabrina J. Mielke",
+        "Zaid Alyafeai",
+        "Elizabeth Salesky",
+        "Colin Raffel",
+        "Manan Dey",
+        "Matthias Gallé",
+        "Arun Raja",
+        "Chenglei Si",
+        "Wilson Y. Lee",
+        "Benoît Sagot",
+        "Samson Tan"
+      ],
+      "year": 2021,
+      "supporting_passages": []
+    },
+    {
+      "index": 36,
+      "url": "https://arxiv.org/abs/2601.09039",
+      "title": "An Information-Theoretic Perspective on LLM Tokenizers",
+      "summary": "Erdogan et al. 2026. Information-theoretic analysis of tokenizer behaviour; token-context entropies for BPE, Unigram, WordPiece. Full text of preprint.",
+      "authors": [
+        "Mete Erdogan",
+        "Abhiram Gorle",
+        "Shubham Chandak",
+        "Mert Pilanci",
+        "Tsachy Weissman"
+      ],
+      "year": 2026,
+      "supporting_passages": []
+    },
+    {
+      "index": 37,
+      "url": "https://arxiv.org/abs/2605.13485",
+      "title": "Effective Context in Transformers: An Analysis of Fragmentation and Tokenization",
+      "summary": "Fesharaki, Rami and Tchamkerten 2026. Splitting symbols can hurt finite-context prediction; tokenization can extend effective context. Full text.",
+      "authors": [
+        "Amirmehdi Jafari Fesharaki",
+        "Mohammadamin Rami",
+        "Aslan Tchamkerten"
+      ],
+      "year": 2026,
+      "supporting_passages": []
+    },
+    {
+      "index": 38,
+      "url": "https://arxiv.org/abs/2404.08335",
+      "title": "Toward a Theory of Tokenization in LLMs",
+      "summary": "Rajaraman et al. 2024. Unigram models over tokens can be near optimal on Markov sources (proved); character-level result observed. Full text.",
+      "authors": [
+        "Nived Rajaraman",
+        "Jiantao Jiao",
+        "Kannan Ramchandran"
+      ],
+      "year": 2024,
+      "supporting_passages": []
+    },
+    {
+      "index": 39,
+      "url": "https://proceedings.mlr.press/v267/vieira25b.html",
+      "title": "Language Models over Canonical Byte-Pair Encodings",
+      "summary": "Vieira et al. 2025. Fixing non-canonical BPE token strings improves held-out likelihood. Full text.",
+      "authors": [
+        "Tim Vieira",
+        "Tianyu Liu",
+        "Clemente Pasti",
+        "Yahya Emara",
+        "Brian DuSell",
+        "Benjamin LeBrun",
+        "Mario Giulianelli",
+        "Juan Luis Gastaldi",
+        "Timothy J. O'Donnell",
+        "Ryan Cotterell"
+      ],
+      "year": 2025,
+      "supporting_passages": []
+    },
+    {
+      "index": 40,
+      "url": "https://aclanthology.org/2021.emnlp-main.161",
+      "title": "You should evaluate your language model on marginal likelihood over tokenisations",
+      "summary": "Cao and Rimell 2021. Language models should be evaluated on marginal likelihood over tokenisations. Abstract only.",
+      "authors": [
+        "Kris Cao",
+        "Laura Rimell"
+      ],
+      "year": 2021,
+      "supporting_passages": []
+    },
+    {
+      "index": 41,
+      "url": "https://aclanthology.org/2026.findings-acl.316",
+      "title": "Which Pieces Does Unigram Tokenization Really Need?",
+      "summary": "Land and Pinter 2026. Guide to unigram training; a simpler variant trades training loss for compression. Preprint read.",
+      "authors": [
+        "Sander Land",
+        "Yuval Pinter"
+      ],
+      "year": 2026,
+      "supporting_passages": []
+    },
+    {
+      "index": 42,
+      "url": "http://users.ics.aalto.fi/vsiivola/papers/vari_lehti.pdf",
+      "title": "On Growing and Pruning Kneser-Ney Smoothed N-Gram Models",
+      "summary": "Siivola, Hirsimäki and Virpioja 2007. Growing and pruning Kneser-Ney n-gram models. Full text searched.",
+      "authors": [
+        "Vesa Siivola",
+        "Teemu Hirsimäki",
+        "Sami Virpioja"
+      ],
+      "year": 2007,
+      "supporting_passages": []
+    },
+    {
+      "index": 43,
+      "url": "https://huggingface.co/datasets/sedthh/gutenberg_english",
+      "title": "Project Gutenberg eBooks in English (Hugging Face dataset card)",
+      "summary": "sedthh Gutenberg English dataset card on Hugging Face. Last modified 2023. Dataset card.",
+      "authors": [
+        "sedthh"
+      ],
+      "year": null,
+      "supporting_passages": []
+    },
+    {
+      "index": 44,
+      "url": "https://arxiv.org/abs/2309.11197",
+      "title": "The Languini Kitchen: Enabling Language Modelling Research at Different Scales of Compute",
+      "summary": "Stanić et al. 2023 (Languini kitchen). No significant difference in language modelling between unigram and BPE at vocabulary 32,768. Full text, relevant section.",
+      "authors": [
+        "Aleksandar Stanić",
+        "Dylan Ashley",
+        "Oleg Serikov",
+        "Louis Kirsch",
+        "Francesco Faccio",
+        "Jürgen Schmidhuber",
+        "Thomas Hofmann",
+        "Imanol Schlag"
+      ],
+      "year": 2023,
+      "supporting_passages": []
+    },
+    {
+      "index": 45,
+      "url": "https://arxiv.org/abs/2607.05691",
+      "title": "Where to cut, how deep: BPE and Unigram-LM on chemistry SMILES",
+      "summary": "Heidenreich 2026. BPE vs unigram under two boundary policies on chemistry SMILES; trains no language models. Abstract only.",
+      "authors": [
+        "Hunter Heidenreich"
+      ],
+      "year": 2026,
+      "supporting_passages": []
+    },
+    {
+      "index": 46,
+      "url": "https://arxiv.org/abs/2612.11146",
+      "title": "Morpheme Boundary Marker Placement in Korean-English Neural Machine Translation",
+      "summary": "Ha, An and Choi 2026. Marker placement with BPE in Korean-English translation; BLEU differences at most 0.24 points. Full text.",
+      "authors": [
+        "Jimin Ha",
+        "Sumin An",
+        "Heeyoul Choi"
+      ],
+      "year": 2026,
+      "supporting_passages": []
+    },
+    {
+      "index": 47,
+      "url": "https://github.com/google/sentencepiece/issues/575",
+      "title": "SentencePiece issue 575 (user report)",
+      "summary": "SentencePiece issue 575 (2020). User report that forcing a separate marker doubled token count and gave worse results. Issue thread.",
+      "authors": null,
+      "year": 2020,
+      "supporting_passages": []
+    }
+  ],
+  "summary": "This web-only novelty check examined five claims from a small NLP study that compares BPE and unigram tokenizers under count-based n-gram models on isolated English words, varying the end-of-word marker convention. The study asks whether the choice of tokenizer measurably changes how well a subword n-gram baseline predicts English word frequencies, and whether the marker convention can reverse which tokenizer wins.\n\nAll five claims received the verdict \"partly reported\". Claim 1 (the marker convention changes the cross-entropy gap and can reverse the winner) has high confidence of being at least partly reported and moderate confidence that no single work has the full crossing of marker convention, BPE vs unigram, count-based n-gram model and held-out likelihood. The closest work is Smit et al. 2021 [1], which varied marker styles with Morfessor and character units in Finnish speech recognition, and Land and Meister 2026 [3], which compared BPE and a unigram-type trainer under boundary marker schemes with a neural model. Claim 2 (lone-marker rates differ sharply between tokenizers) is partly reported at moderate-low confidence, with only single examples and no measured rates found in the searches listed. Claim 3 (greedy longest match on a unigram vocabulary beats both standard tokenizers at equal stored n-grams) is partly reported at moderate confidence, because Uzan et al. 2024 [7] tested greedy inference on intrinsic measures but no work found in the searches listed measured held-out likelihood under an n-gram model. Claim 4 (equal vocabulary and equal stored n-grams give opposite winners) is partly reported at moderate confidence, because Varjokallio et al. 2013 [8] showed that segmenter ranking changes with model size but not for BPE vs unigram. Claim 5 (the gap is small next to the gain over a character model) is partly reported at moderate-high confidence, because Smit et al. 2021 [1] state the segmentation method has a minor effect on speech recognition, though they give no share-of-gain figure.\n\nSeveral corrections to the study's earlier citations were needed: BPE merging should be cited to Sennrich et al. 2016 [10] and Gage 1994 [30], not to Bostrom and Durrett; Hirsimäki et al. 2006 [19] write word breaks as \"#\", not as a tag; and the Erdogan et al. arXiv preprint and IEEE ISIT paper are one work [36].\n\nThe check ran in English only, screened forward citations by title, and did not read Smit's 2019 doctoral thesis (bot check on the repository), the Gage 1994 article itself or the smoothing papers [31][32][33]. Sources [22][24][26][28][34][40][45] were read as abstracts or little more, and [30][31][32][33][35] as records only. Not checked: a passage quoted from [2] (Improved Subword Modeling for WFST-Based Speech Recognition) and [3] (Explicit Boundary Markers for Subword Vocabularies) and [6] (Improving Tokenisation by Alternative Treatment of Spaces) and [7] (Greed is All You Need: An Evaluation of Tokenizer Inference Methods) and [9] (Analysis of Morph-Based Speech Recognition and the Modeling of Out-of-Vocabulary Words Across Languages) was not found there, so what rests on those sources alone is unconfirmed.",
+  "follow_up_questions": [
+    "Does the marker convention change the BPE-versus-unigram ranking under a neural language model at matched parameter budgets?",
+    "How often does the unigram tokenizer emit a lone end-of-word marker compared with BPE, measured across vocabulary sizes and languages?",
+    "Does greedy longest match on a unigram vocabulary improve held-out likelihood under models larger than count-based n-gram models?"
+  ]
+}

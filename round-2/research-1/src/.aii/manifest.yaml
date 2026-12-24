@@ -1,0 +1,4 @@
+entries:
+  - path: scratch/
+    delete: redownloadable
+    source: "bash restore_sources.sh"

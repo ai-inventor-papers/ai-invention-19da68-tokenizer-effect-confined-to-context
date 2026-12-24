@@ -1,0 +1,103 @@
+{
+  "valid": true,
+  "file_errors": [],
+  "schema_errors": [],
+  "content_warnings": [
+    "research_out.json: Sources with uncited indices: [6, 9, 14, 21, 23, 25, 27, 29, 37, 38, 39, 41, 42, 43, 44, 46, 47]",
+    "structured_output: Sources with uncited indices: [6, 9, 14, 21, 23, 25, 27, 29, 37, 38, 39, 41, 42, 43, 44, 46, 47]",
+    "Source [1]: a passage not found at https://acris.aalto.fi/ws/portalfiles/portal/52484122/ELEC_Smit_Advances_in_Subword_based_CSL.pdf was removed.",
+    "Source [2]: a passage not found at https://www.isca-archive.org/interspeech_2017/smit17_interspeech.pdf was removed.",
+    "Source [3]: a passage not found at https://arxiv.org/abs/2608.08847 was removed.",
+    "Source [6]: a passage not found at https://aclanthology.org/2022.emnlp-main.786 was removed.",
+    "Source [7]: a passage not found at https://aclanthology.org/2024.acl-short.73 was removed.",
+    "Source [7]: a passage not found at https://aclanthology.org/2024.acl-short.73 was removed.",
+    "Source [9]: a passage not found at https://aclanthology.org/N07-1048 was removed."
+  ],
+  "files_found": {
+    "research_out.json": {
+      "exists": true,
+      "path": "research_out.json",
+      "source_count": 47,
+      "size": 33232
+    }
+  },
+  "source_count": 47,
+  "checked_at": "2026-12-24T02:42:51.329623+00:00",
+  "passage_check_scope": "Case/whitespace-normalized text occurrence at the source URL (or archive fallback). Not claim entailment, locator verification, or author/year verification. status=error means unverified, not a misquotation.",
+  "passages": [
+    {
+      "source_index": 1,
+      "source_url": "https://acris.aalto.fi/ws/portalfiles/portal/52484122/ELEC_Smit_Advances_in_Subword_based_CSL.pdf",
+      "quote": "When we compare the speech recognition results with the perplexity values on the same development set (Table 3c), we see that they do not follow the same pattern.",
+      "locator": "sec. 3.2, Table 3(c)",
+      "status": "valid",
+      "context": "...e character model is performing similarly to the word model, having only a 1% relative degradation. when we compare the speech recognition results with the perplexity values on the same development set (table 3c), we see that they do not follow the same pattern. we calculated the perplexity values also for the other languages and observed similarly that they d...",
+      "match_type": "exact"
+    },
+    {
+      "source_index": 1,
+      "source_url": "https://acris.aalto.fi/ws/portalfiles/portal/52484122/ELEC_Smit_Advances_in_Subword_based_CSL.pdf",
+      "quote": "The language model perplexities reported in the experiments are normalized on the number of words",
+      "locator": "sec. 3.1.4",
+      "status": "valid",
+      "context": ".... (2015). we further optimized the number of parameters in the deep model. 3.1.4. evaluation scores the language model perplexities reported in the experiments are normalized on the number of words, so that the values are comparable across different language modeling units. for models using a sep...",
+      "match_type": "exact"
+    },
+    {
+      "source_index": 1,
+      "source_url": "https://acris.aalto.fi/ws/portalfiles/portal/52484122/ELEC_Smit_Advances_in_Subword_based_CSL.pdf",
+      "quote": "the actual segmentation method has only a minor effect on the speech recognition performance",
+      "locator": "sec. 2",
+      "status": "valid",
+      "context": "...at if the parameters and context length for the language model are optimized to a comparable level, the actual segmentation method has only a minor effect on the speech recognition performance. 2 p. smit et al. / computer speech & language 66 (2021) 101158 not only do these systems need a su...",
+      "match_type": "exact"
+    },
+    {
+      "source_index": 4,
+      "source_url": "https://arxiv.org/abs/2208.01561",
+      "quote": "a Unigram LM tokenizer trained on pre-tokenized English text is better off marking the word-initial token, while one trained on raw text benefits from marking word ends.",
+      "locator": "abstract",
+      "status": "valid",
+      "context": "...ce-level considerations of efficiency and cohesion, as well as morphological coverage, we find that a unigram lm tokenizer trained on pre-tokenized english text is better off marking the word-initial token, while one trained on raw text benefits from marking word ends. our findings generalize across domains. comments: | submission to sigmorphon 2021 ---|--- subjects:...",
+      "match_type": "exact"
+    },
+    {
+      "source_index": 5,
+      "source_url": "https://arxiv.org/abs/2609.19145",
+      "quote": "the search procedure—not the objective—is the dominant factor",
+      "locator": "abstract",
+      "status": "valid",
+      "context": "...izes, and domain (english-only vs. multilingual). evaluating models on bits-per- byte, we find that the search procedure—not the objective—is the dominant factor: bottom-up tokenisers consistently achieve lower bits-per- byte in most settings. evaluating models...",
+      "match_type": "exact",
+      "looked_in": "https://arxiv.org/pdf/2609.19145"
+    },
+    {
+      "source_index": 5,
+      "source_url": "https://arxiv.org/abs/2609.19145",
+      "quote": "All four are trained with an identical preprocessing pipeline",
+      "locator": "sec. 6",
+      "status": "valid",
+      "context": "...imental setup we will now compare our four tokenisers: bpe, bottomupll, topdowncomp, and unigramlm. all four are trained with an identical preprocessing pipeline (nfc normalisation followed by a byte- level pretokeniser using the gpt-2 regex) and on the same co...",
+      "match_type": "exact",
+      "looked_in": "https://arxiv.org/pdf/2609.19145"
+    },
+    {
+      "source_index": 8,
+      "source_url": "http://users.ics.aalto.fi/svirpioj/online-papers/varjokallio2013asru.pdf",
+      "quote": "G1G and Morfessor LW perform better than baseline Morfessor method except for the smallest models.",
+      "locator": "sec. 3.4",
+      "status": "valid",
+      "context": ".... word entropy was mea- sured as a function of the n-gram model sizes. the results are in figure 3. g1g and morfessor lw perform better than baseline morfessor method except for the smallest models. the entropy curves were found to be quite invariant to even large changes in vocabulary size. 10 20...",
+      "match_type": "exact"
+    },
+    {
+      "source_index": 12,
+      "source_url": "https://github.com/google/sentencepiece",
+      "quote": "['▁I', '▁saw', '▁a', '▁girl', '▁with', '▁a', '▁', 'te', 'le', 's', 'c', 'o', 'pe', '.']",
+      "locator": "README.md, line 54",
+      "status": "valid",
+      "context": "...(text, return_type=str) ids = sp.encode(text, return_type=int) print(f\"pieces: {pieces}\") # output: ['▁i', '▁saw', '▁a', '▁girl', '▁with', '▁a', '▁', 'te', 'le', 's', 'c', 'o', 'pe', '.'] print(f\"ids: {ids}\") # output: [9, 459, 11, 939, 44, 11, 4, 142, 82, 8, 28, 21, 132, 6] # 4. decode...",
+      "match_type": "exact"
+    }
+  ]
+}
